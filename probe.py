@@ -20,7 +20,7 @@ from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from bs4 import BeautifulSoup
-from sites import SITES, STATE_LABELS
+from sites import ENGLISH_SITE_NAMES, ENGLISH_SITE_ROLES, ENGLISH_STATE_LABELS, SITES, STATE_LABELS
 
 ROOT = Path(__file__).resolve().parent
 STATUS_URL = "https://aa.bence.gay/api/history?range=24h"
@@ -513,30 +513,48 @@ def query_batch(sites, query, code, seconds):
     return results
 
 
-def write_status_table(path, observations):
+def render_status_table(original, observations, *, language="zh"):
     start, end = "<!-- SOURCE_STATUS:START -->", "<!-- SOURCE_STATUS:END -->"
-    original = path.read_text(encoding="utf-8")
     if original.count(start) != 1 or original.count(end) != 1 or original.index(start) > original.index(end):
         raise ValueError("README 的状态表标记缺失或重复。")
     before, tail = original.split(start, 1)
     _, after = tail.split(end, 1)
-    checked_at = max(result["checked_at"] for result in observations)
+    checked_at = max(result["checked_at"] for result in observations).replace("T", " ").replace("+00:00", " UTC")
+    english = language == "en"
+    methods = (
+        {"search": "Sample search", "page": "Page response", "data": "Data API"}
+        if english else {"search": "样例检索", "page": "页面响应", "data": "数据接口"}
+    )
+    labels = ENGLISH_STATE_LABELS if english else STATE_LABELS
+    time_note = (
+        f"Last checked {checked_at} from the network running the probe."
+        if english else f"最近一次实测 {checked_at}。状态来自运行探测的网络。"
+    )
+    headings = "| Source | Check | Observed status | Purpose |" if english else "| 来源 | 检测方式 | 实测状态 | 用途 |"
     lines = [
-        f"最近一次实测 {checked_at.replace('T', ' ').replace('+00:00', ' UTC')}。状态来自运行探测的网络。",
-        "", "| 来源 | 检测方式 | 实测状态 | 用途 |", "| --- | --- | --- | --- |",
+        time_note, "", headings, "| --- | --- | --- | --- |",
     ]
     for item in observations:
-        method = {"search": "样例检索", "page": "页面响应", "data": "数据接口"}[item["method"]]
+        method = methods[item["method"]]
         if item["method"] == "search" and item.get("endpoint") not in (None, urlsplit(item["url"]).hostname,
                                                                          urlsplit(item["url"]).hostname.removeprefix("www.")):
-            method += f"（{item['endpoint']}）"
-        state = STATE_LABELS[item["state"]]
+            endpoint = item["endpoint"]
+            method += f" ({endpoint.replace('LibriVox 馆藏', 'LibriVox collection')})" if english else f"（{endpoint}）"
+        state = labels[item["state"]]
+        count = item["count"]
         if item["state"] == "matched":
-            state += f"（{item['count']} 条）"
+            state += f" ({count} {'record' if count == 1 else 'records'})" if english else f"（{count} 条）"
         elif item["state"] == "data":
-            state += f"（{item['count']} 个观测点）"
-        lines.append(f"| [{item['source']}]({item['url']}) | {method} | {state} | {item['role']} |")
-    path.write_text(before + start + "\n\n" + "\n".join(lines) + "\n\n" + end + after, encoding="utf-8")
+            state += f" ({count} {'point' if count == 1 else 'points'})" if english else f"（{count} 个观测点）"
+        name = ENGLISH_SITE_NAMES.get(item["source"], item["source"]) if english else item["source"]
+        role = ENGLISH_SITE_ROLES.get(item["role"], item["role"]) if english else item["role"]
+        lines.append(f"| [{name}]({item['url']}) | {method} | {state} | {role} |")
+    return before + start + "\n\n" + "\n".join(lines) + "\n\n" + end + after
+
+
+def write_status_table(path, observations, *, language="zh"):
+    updated = render_status_table(path.read_text(encoding="utf-8"), observations, language=language)
+    path.write_text(updated, encoding="utf-8", newline="\n")
 
 
 def author_key(name):
@@ -688,11 +706,16 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description="启动 Anna’s Rebirth 本地查询")
     parser.add_argument("--port", type=int, default=8765)
-    parser.add_argument("--refresh-readme", action="store_true", help="检测公开来源并刷新 README 状态表")
+    parser.add_argument("--refresh-readme", action="store_true", help="检测公开来源并刷新中英文 README 状态表")
     args = parser.parse_args()
     if args.refresh_readme:
+        documents = [(lang, ROOT / name) for lang, name in (("zh", "README.md"), ("en", "README.en.md"))]
+        originals = [(lang, path, path.read_text(encoding="utf-8")) for lang, path in documents]
         observations = check_sources()
-        write_status_table(ROOT / "README.md", observations)
+        updates = [(path, render_status_table(original, observations, language=lang))
+                   for lang, path, original in originals]
+        for path, updated in updates:
+            path.write_text(updated, encoding="utf-8", newline="\n")
         print(json.dumps(observations, ensure_ascii=False))
         return
     with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:

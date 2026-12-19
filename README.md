@@ -1,6 +1,13 @@
-# Anna’s Rebirth
-
-**让愿意帮忙的人找到参与方式，让找资料的人找到可核对的入口。**
+<p align="center">
+  <img src="docs/assets/hero-zh.png" width="100%" alt="Anna’s Rebirth · 安娜的档案保存与跨源查询">
+</p>
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+<p align="center">
+  <a href="docs/anna-archive-seeding.md"><strong>做种入门</strong></a> ·
+  <a href="#查询资料与镜像">本地查询</a> · <a href="#来源与可用状态">来源状态</a> ·
+  <a href="#贡献者与贡献">贡献记录</a>
+</p>
+<p align="center"><code>Python 3.10+</code> · <a href="LICENSE">MIT</a></p>
 
 Anna’s Rebirth 是围绕安娜的档案保存与恢复的社区项目。我们汇集做种教程和社区保存项目，也整理可查书目、公开文本和镜像状态的入口。
 
@@ -11,22 +18,9 @@ Anna’s Rebirth 是围绕安娜的档案保存与恢复的社区项目。我们
 >
 > 先按可用空间挑选合适的种子，再用 qBittorrent 确认任务是否开始做种。
 
-[查询资料与镜像](#查询资料与镜像) · [来源与可用状态](#来源与可用状态) · [查看贡献者与贡献](#贡献者与贡献) · [提交贡献](CONTRIBUTING.md)
-
 ## 参与保存
 
-```mermaid
-flowchart TD
-    Start["我想参与保存"] --> Disk["我有闲置硬盘"]
-    Start --> Doc["我能核对资料"]
-    Disk --> Pick["按可用空间筛选种子"]
-    Pick --> Check["在客户端确认已开始做种"]
-    Doc --> Share["补充教程或报告失效入口"]
-    classDef entry fill:#193b37,stroke:#193b37,color:#ffffff
-    classDef action fill:#e5f1eb,stroke:#538371,color:#163d34
-    class Start entry
-    class Check,Share action
-```
+![参与保存有两种方式。用闲置硬盘做种，或者核对教程、来源和失效链接。](docs/assets/participation-zh.png)
 
 | 我现在想做什么 | 从哪里开始 |
 | --- | --- |
@@ -34,6 +28,12 @@ flowchart TD
 | 看手头的硬盘能放下哪些任务 | [ATor 容量筛选](https://project-elyx.github.io/ATor/) |
 | 看哪些集合缺少完整副本 | [种子群状态与历史观测](https://aa.bence.gay/) |
 | 补充教程或报告失效入口 | [提交资料或来源报告](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml) |
+
+## 架构与目标
+
+![项目把书库与镜像接入跨源检索，用站点响应和种子群数据监测状态，通过教程和贡献入口组织社区保存。](docs/assets/project-architecture-zh.png)
+
+查询结果保留版次和阅读状态的证据。README 状态表记录检测时间，做种索引提供实际参与步骤。
 
 ## 查询资料与镜像
 
@@ -97,8 +97,7 @@ python probe.py
 
 <!-- SOURCE_STATUS:END -->
 
-在应用中点击「检查入口」可重新检测。维护者可运行 `python probe.py --refresh-readme` 更新这张表。截图里的 [Libby 原参考](https://en.wikipedia.org/wiki/Libby_(service))、[SLUM 原搜索入口](https://www.google.com/search?q=Shadow+Library+Uptime+Monitor+%28SLUM%29+open-slum) 与上表对应。截图另提到一个复活项目，公开名称和网址仍待核实。
-
+在应用中点击「检查入口」可重新检测。维护者可运行 `python probe.py --refresh-readme` 同时更新中英文状态表。截图里的 [Libby 原参考](https://en.wikipedia.org/wiki/Libby_(service))、[SLUM 原搜索入口](https://www.google.com/search?q=Shadow+Library+Uptime+Monitor+%28SLUM%29+open-slum) 与上表对应。截图另提到一个复活项目，公开名称和网址仍待核实。
 
 ## 贡献者与贡献
 
@@ -114,8 +113,6 @@ python probe.py
 
 发现了新的教程或可靠来源，可以提交[来源报告](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml)。发现同名作品、译本或版次被混淆，可以提交[版本匹配报告](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=match-report.yml)。想直接改文档或贡献代码，请看[贡献指南](CONTRIBUTING.md)。
 
-## English
-
-Anna’s Rebirth is a community project about preserving Anna’s Archive. It brings together seeding guides and preservation tools, plus a locally runnable cross-source title and ISBN search. [Start with the seeding guide](docs/anna-archive-seeding.md) · [Contribute](CONTRIBUTING.md)
+## 许可证
 
 项目代码采用 [MIT 许可证](LICENSE)。第三方来源的书目数据和内容适用各来源的许可。

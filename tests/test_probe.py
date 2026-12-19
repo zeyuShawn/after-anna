@@ -133,17 +133,24 @@ class SourceTests(unittest.TestCase):
 
     def test_status_snapshot_updates_only_its_marked_section(self):
         sample = {"source": "Example", "url": "https://example.org/", "method": "page",
-                  "role": "参考", "state": "page", "checked_at": "2026-12-19T12:00:00+00:00", "count": 0}
+                  "role": "社区讨论", "state": "page", "checked_at": "2026-12-19T12:00:00+00:00", "count": 0}
         with TemporaryDirectory() as directory:
             path = Path(directory) / "README.md"
-            path.write_text("head\n<!-- SOURCE_STATUS:START -->\nold\n<!-- SOURCE_STATUS:END -->\nend", encoding="utf-8")
+            english = Path(directory) / "README.en.md"
+            template = "head\n<!-- SOURCE_STATUS:START -->\nold\n<!-- SOURCE_STATUS:END -->\nend"
+            path.write_text(template, encoding="utf-8")
+            english.write_text(template, encoding="utf-8")
             probe.write_status_table(path, [sample])
             probe.write_status_table(path, [sample])
+            probe.write_status_table(english, [sample], language="en")
             actual = path.read_text(encoding="utf-8")
+            translated = english.read_text(encoding="utf-8")
         self.assertTrue(actual.startswith("head\n"))
         self.assertTrue(actual.endswith("\nend"))
         self.assertEqual(actual.count("[Example](https://example.org/)"), 1)
         self.assertIn("2026-12-19 12:00:00 UTC", actual)
+        self.assertIn("Last checked 2026-12-19 12:00:00 UTC", translated)
+        self.assertIn("| Page response | Page reachable | Community discussion |", translated)
 
     def test_librivox_can_use_its_internet_archive_collection(self):
         rows = [{"title": "A Sample History", "identifier": "sample_librivox", "creator": "Jane Example"}]

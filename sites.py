@@ -56,3 +56,47 @@ STATE_LABELS = {
     "unexpected": "响应无法识别",
     "skipped": "缺少作品线索",
 }
+
+
+ENGLISH_STATE_LABELS = {
+    "matched": "Sample search succeeded",
+    "empty": "Search responded with no sample match",
+    "page": "Page reachable",
+    "protected": "Access restricted or verification required",
+    "notice": "Notice page returned",
+    "limited": "Rate limited",
+    "redirected": "Redirected to another domain",
+    "timeout": "Timed out",
+    "tls": "TLS certificate verification failed",
+    "data": "Data endpoint reachable",
+    "failed": "Connection failed or upstream error",
+    "not_found": "Endpoint not found",
+    "unexpected": "Unrecognized response",
+    "skipped": "No title evidence",
+}
+
+
+ENGLISH_SITE_NAMES = {
+    "bence 做种观测": "bence swarm dashboard",
+    "bence 历史数据": "bence swarm history",
+}
+
+
+ENGLISH_SITE_ROLES = {
+    "书目记录": "Bibliographic records",
+    "站内搜索，可能要求登录或验证": "Site search may require login or verification",
+    "站内搜索，可能要求验证": "Site search may require verification",
+    "会员入口": "Membership portal",
+    "原服务域名": "Original service domain",
+    "截图中的第三方监测目录": "Third-party status index mentioned in the reference",
+    "第三方镜像监测": "Third-party mirror monitor",
+    "凭参与图书馆的借阅证查询": "Search and borrowing through participating libraries",
+    "开放电子书": "Open ebooks",
+    "有声书，兼用 Internet Archive 的 LibriVox 馆藏": "Audiobooks, with the Internet Archive LibriVox collection as a fallback",
+    "数字馆藏与借阅": "Digital holdings and lending",
+    "书目、部分阅读与借阅": "Catalog records, reading and lending where available",
+    "种子群观测与清单": "Swarm monitoring and torrent catalog",
+    "种子群历史统计": "Historical swarm data",
+    "按空间筛选种子及种子群观测": "Torrent selection by available storage and swarm monitoring",
+    "社区讨论": "Community discussion",
+}
