@@ -40,4 +40,4 @@
 
 ## 一起补充教程
 
-补充资源时，提供原链接、语言和适用系统，并用一句话说明它解决的问题。能看到内容的，记录核验日期。需要登录的资源保留入口与核验状态。遇到失效链接、版本界面变化或容量数据过期，可以通过探针的来源报告提出。 [探针来源报告](https://github.com/zeyuShawn/archive-probe/issues/new?template=source-report.yml)
+补充资源时，提供原链接、语言和适用系统，并用一句话说明它解决的问题。能看到内容的，记录核验日期。需要登录的资源保留入口与核验状态。遇到失效链接、版本界面变化或容量数据过期，可以通过项目的来源报告提出。 [项目来源报告](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml)

@@ -1,16 +1,18 @@
 # 贡献指南 · Contributing
 
-探针由社区共同维护。你可以核对书目、报告入口变化，也可以提交代码。问题和 PR 欢迎使用中文或英文。 Reports and pull requests are welcome in Chinese or English.
+Anna’s Rebirth 由社区共同维护。你可以核对书目、报告入口变化，也可以提交代码。问题和 PR 欢迎使用中文或英文。 Reports and pull requests are welcome in Chinese or English.
+
+已公开的贡献可以在[首页的贡献者与贡献](README.md#贡献者与贡献)查看。欢迎在 Issue 或 PR 里说明你补充了什么，方便其他人核对和引用。
 
 ## 报告新来源或异常入口
 
-使用[来源报告模板](https://github.com/zeyuShawn/archive-probe/issues/new?template=source-report.yml)。写明来源名称、可公开访问的入口、观测时间和实际看到的页面。若能搜索，请给一个可复核的书名、作者或 ISBN。报告域名异常时，注明它是同一来源的另一个入口，还是独立目录。归属未知时标记待核实即可。
+使用[来源报告模板](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml)。写明来源名称、可公开访问的入口、观测时间和实际看到的页面。若能搜索，请给一个可复核的书名、作者或 ISBN。报告域名异常时，注明它是同一来源的另一个入口，还是独立目录。归属未知时标记待核实即可。
 
 维护者会根据带时间的观测判断入口状态。首页有响应时，仍需用一个已知样例确认搜索功能能够返回书目记录。
 
 ## 报告版本匹配错误
 
-使用[版本匹配报告模板](https://github.com/zeyuShawn/archive-probe/issues/new?template=match-report.yml)。提供原查询和实际命中，说明正确结果应该是什么，附可公开复核的书目链接或标识。对同名书、译本或增订版，可用作者、译者、出版社或 ISBN 说明区别。若某个来源查询失败，记录当时的状态，便于区分漏匹配与入口故障。
+使用[版本匹配报告模板](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=match-report.yml)。提供原查询和实际命中，说明正确结果应该是什么，附可公开复核的书目链接或标识。对同名书、译本或增订版，可用作者、译者、出版社或 ISBN 说明区别。若某个来源查询失败，记录当时的状态，便于区分漏匹配与入口故障。
 
 ## 提交适配器或改动
 
