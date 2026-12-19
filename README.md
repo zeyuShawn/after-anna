@@ -6,15 +6,14 @@
 
 ## 一次查询会看到什么
 
-以 Jane Austen 的《傲慢与偏见》为例，输入 Penguin Classics 版 ISBN `9780141439518`。
+要找魏源《海国图志》的咸丰二年（1852）百卷本，可以输入 `魏源 海国图志 1852 百卷本`。以下用公开记录演示如何区分版次和可用内容。
 
 | 来源 | 已核验的证据 | 计划呈现 |
 | --- | --- | --- |
-| Library Genesis | 搜索返回同 ISBN 的版本记录 | 同一版本。每个镜像域名单独显示查询结果和观测时间 |
-| Open Library | ISBN 对应 Penguin Books 的书目记录 | 同一版本。有书目记录 |
-| Project Gutenberg | 收录 Jane Austen 的同一作品 | 同一作品。公版可读 |
-
-[出版方版本目录](https://www.penguin.co.uk/books/55905/pride-and-prejudice-by-austen-jane/9780141439518) · [Open Library ISBN 记录](https://openlibrary.org/isbn/9780141439518.json) · [Project Gutenberg 作品页](https://www.gutenberg.org/ebooks/1342)
+| CiNii Books | 神户大学藏古微堂 1852 年百卷本 | 目标版本。有[馆藏书目](https://ci.nii.ac.jp/ncid/BC14741083) |
+| 中国国家图书馆数字影像 | 1852 年刻本卷四十八的扫描件，收录于 Wikimedia Commons | 目标版本的部分卷册。[卷四十八影像](https://commons.wikimedia.org/wiki/File%3ANLC403-312001063009-17872_%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97_%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AB.pdf) |
+| 中央研究院数字典藏 | 1847 年扬州刻本，六十卷 | 同一作品的其他版本。[六十卷本书目](https://ccts.sinica.edu.tw/catalog/detail.php?num=0015) |
+| 维基文库 | 可阅读卷一百的在线转录 | 同一作品的转录。[卷一百文本](https://zh.wikisource.org/wiki/%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97/%E5%8D%B7100) |
 
 同一书库的多个镜像归为一个来源，每个入口的观测单独保留。探针显示查询时间和匹配依据，并区分已查询但未命中、查询失败与需要人工查询。
 
@@ -30,7 +29,7 @@
 
 ## English overview
 
-Archive Probe is a community-maintained project for finding the same work across independent catalogs and mirror sites. For Jane Austen’s *Pride and Prejudice*, ISBN `9780141439518` identifies a specific edition in Library Genesis and Open Library, while Project Gutenberg has a readable public-domain version of the same work. The first release is in planning. It will show edition evidence, per-mirror search observations, and separate archive health statistics.
+Archive Probe is a community-maintained project for finding the same work across independent catalogs and mirror sites. A search for the 1852 edition of Wei Yuan’s *Illustrated Treatise on the Maritime Kingdoms* illustrates what the results should show: a catalog record for the 100-volume edition, a scan of one volume, an earlier 60-volume edition, and an online transcription. The first release is in planning. It will show edition evidence, per-mirror search observations, and separate archive health statistics.
 
 Report a [source or mirror](https://github.com/zeyuShawn/archive-probe/issues/new?template=source-report.yml), report an [edition match](https://github.com/zeyuShawn/archive-probe/issues/new?template=match-report.yml), or see [how to contribute](CONTRIBUTING.md).
 
