@@ -1,0 +1,48 @@
+name: 来源或镜像报告
+description: 报告新目录、镜像入口变化或书目查询异常
+title: "[来源] "
+body:
+  - type: dropdown
+    id: report-kind
+    attributes:
+      label: 报告类型
+      options:
+        - 新的独立来源
+        - 已有来源的镜像
+        - 入口失效或查询异常
+        - 来源归属待核实
+    validations:
+      required: true
+  - type: input
+    id: source-name
+    attributes:
+      label: 来源名称
+      placeholder: 例如 Project Gutenberg
+    validations:
+      required: true
+  - type: input
+    id: entry-url
+    attributes:
+      label: 可公开复核的入口 URL
+      description: 使用公共页面，移除链接中的令牌与个人参数。
+    validations:
+      required: true
+  - type: input
+    id: observed-at
+    attributes:
+      label: 观测时间（含时区）
+      placeholder: "例如 2026-12-19 20:00 UTC+8"
+    validations:
+      required: true
+  - type: textarea
+    id: observed-result
+    attributes:
+      label: 看到的结果
+      description: 写明搜索是否返回逐条书目，或者描述公告页、验证页、超时等现象。若能核对归属，也请附上依据。
+    validations:
+      required: true
+  - type: textarea
+    id: reproducible-query
+    attributes:
+      label: 可复核的查询样例
+      description: 可以提供公开书名、作者、ISBN 或书目页链接。

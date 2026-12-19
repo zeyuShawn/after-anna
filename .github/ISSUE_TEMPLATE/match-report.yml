@@ -1,0 +1,37 @@
+name: 版本匹配报告
+description: 报告书目漏匹配或同名作品、译本与版次被混淆
+title: "[匹配] "
+body:
+  - type: input
+    id: query
+    attributes:
+      label: 你输入的查询
+      placeholder: 书名加作者，或 ISBN
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 涉及的来源或镜像
+      description: 如能确认，填写来源名称和公共入口。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际返回的记录或状态
+      description: 请记录实际看到的书名、作者、版本或错误状态。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果与判断依据
+      description: 请说明差异，并附可公开复核的书目链接、ISBN 或其他来源标识。
+    validations:
+      required: true
+  - type: input
+    id: observed-at
+    attributes:
+      label: 观测时间（含时区，如有）
+      placeholder: "例如 2026-12-19 20:00 UTC+8"
