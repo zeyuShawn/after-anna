@@ -1,10 +1,19 @@
-# Anna’s Rebirth
+<h1 align="center">
+  <img src="docs/assets/hero-zh.png" width="880" alt="Anna’s Rebirth · 安娜的档案保存与跨源查询">
+</h1>
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
-[来源状态 ↓](#来源与可用状态) · [查询资料 ↓](#查询资料与镜像)
+Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿者参与保存，也帮助读者从多个来源确认所查书籍的版次和馆藏。
 
-## Reddit 热帖与评论
+## 快速入口
+
+- **[参与数字档案保存](docs/anna-archive-seeding.md)**：查看保存指南，按可用硬盘空间选择任务，或提交需要核实的来源线索。
+- **[查找书目并核对版次](#查询资料与镜像)**：在本地工具输入书名或 ISBN，对照多家馆藏的书目记录；也可以先看[《海国图志》版次示例](#版次示例海国图志)。
+
+**每日监测：** 下方的 [来源状态监测](#来源状态监测)记录站点连通性、样例检索和数据接口的实测结果；[Reddit 热帖扫描](#reddit-热帖扫描)汇总三个社区的相关帖子与代表性评论。社区消息与实测结论分开记录。
+
+## Reddit 热帖扫描
 
 <!-- COMMUNITY_WATCH:START -->
 
@@ -20,7 +29,7 @@
 
 [社区观察与筛选口径](docs/community-watch.md)
 
-## 来源与可用状态
+## 来源状态监测
 
 <!-- SOURCE_STATUS:START -->
 
@@ -59,17 +68,6 @@
 <!-- SOURCE_STATUS:END -->
 
 [检测口径](docs/source-status.md) · [架构与维护](docs/architecture.md)
-
-<p align="center">
-  <img src="docs/assets/hero-zh.png" width="880" alt="Anna’s Rebirth · 安娜的档案保存与跨源查询">
-</p>
-
-社区档案保存与跨源书目核对：帮助档案多留一份副本，也帮你确认找到的是不是要查的那一版。
-
-## 先选一条路
-
-- **[参与档案保存 →](docs/anna-archive-seeding.md)**　按可用硬盘空间选择任务，也可以核对教程、提交来源报告。
-- **[核对一本书的版次 ↓](#版次示例海国图志)**　不用安装，先看书目、扫描与转录如何互相印证。
 
 ## 版次示例：《海国图志》
 

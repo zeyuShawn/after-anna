@@ -1,10 +1,19 @@
-# Anna’s Rebirth
+<h1 align="center">
+  <img src="docs/assets/hero-en.png" width="880" alt="Anna’s Rebirth · Preserve Anna’s Archive. Find the right edition.">
+</h1>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-[Source status ↓](#source-status) · [Search books ↓](#search-books-and-mirrors)
+Anna’s Rebirth helps volunteers preserve digital archives and readers verify book editions and holdings across multiple catalogs.
 
-## Reddit highlights
+## Get started
+
+- **[Help preserve digital archives](docs/anna-archive-seeding.md)**: Read the preservation guide (in Chinese), choose a task that fits your available storage, or report a source for review.
+- **[Find a book and verify its edition](#search-books-and-mirrors)**: Search by title or ISBN in the local tool and compare catalog records. To see how it works first, read the [Maritime Kingdoms edition example](#edition-example-the-maritime-kingdoms).
+
+**Daily monitoring:** [Source status monitoring](#source-status-monitoring) reports measured reachability, sample searches, and data API checks. The [Reddit digest](#reddit-digest) highlights relevant threads and comments from three communities. Community reports are kept separate from measured results.
+
+## Reddit digest
 
 <!-- COMMUNITY_WATCH:START -->
 
@@ -20,7 +29,7 @@
 
 [Community watch and selection criteria](docs/community-watch.en.md)
 
-## Source status
+## Source status monitoring
 
 <!-- SOURCE_STATUS:START -->
 
@@ -59,17 +68,6 @@ Last checked 2026-12-20 06:40:26 UTC from the network running the probe.
 <!-- SOURCE_STATUS:END -->
 
 [Source check methodology](docs/source-status.en.md) · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
-
-<p align="center">
-  <img src="docs/assets/hero-en.png" width="880" alt="Anna’s Rebirth · Preserve Anna’s Archive. Find the right edition.">
-</p>
-
-A community project for archive preservation and cross-source catalog search. Help keep another copy, or check that you’ve found the edition you need.
-
-## Choose where to start
-
-- **[Help preserve the archive →](docs/anna-archive-seeding.md)** (Chinese). Find a task that fits your disk space, verify a guide, or report a source.
-- **[Check a book’s edition ↓](#edition-example-the-maritime-kingdoms)**. See how catalog records, scans, and transcriptions differ, without installing anything.
 
 ## Edition example: The Maritime Kingdoms
 
