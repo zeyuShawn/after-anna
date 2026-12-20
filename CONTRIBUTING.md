@@ -30,4 +30,4 @@ python -m unittest discover -s tests -v
 python probe.py --refresh-readme
 ```
 
-中英文首页摘要和详情页由同一次探测生成，记录观测时间与网络范围。代码贡献使用项目的 [MIT 许可证](LICENSE)。
+中英文首页和详情页的状态表由同一次探测生成，记录观测时间与网络范围。更新两个 `docs/community-watch*.md` 的 `COMMUNITY_WATCH` 标记区后，运行 `python probe.py --sync-community`，把热帖和评论同步到双语首页，不联网。摘要内使用绝对链接或适用于两个位置的链接。代码贡献使用项目的 [MIT 许可证](LICENSE)。

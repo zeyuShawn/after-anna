@@ -84,12 +84,31 @@ def query_batch(sites, query, code, seconds):
     return results
 
 
+def split_marked_block(text, kind):
+    start, end = f"<!-- {kind}:START -->", f"<!-- {kind}:END -->"
+    if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
+        raise ValueError(f"{kind} 标记缺失、重复或顺序有误。")
+    before, tail = text.split(start, 1)
+    body, after = tail.split(end, 1)
+    return before + start, body, end + after
+
+
+def sync_community(root):
+    updates = []
+    for suffix in ("", ".en"):
+        digest = root / "docs" / f"community-watch{suffix}.md"
+        target = root / f"README{suffix}.md"
+        _, excerpt, _ = split_marked_block(digest.read_text(encoding="utf-8"), "COMMUNITY_WATCH")
+        if not excerpt.strip():
+            raise ValueError(f"{digest.name} 的热帖摘要为空。")
+        before, _, after = split_marked_block(target.read_text(encoding="utf-8"), "COMMUNITY_WATCH")
+        updates.append((target, before + excerpt + after))
+    for path, updated in updates:
+        path.write_text(updated, encoding="utf-8", newline="\n")
+
+
 def render_status_table(original, observations, *, language="zh", summary=False):
-    start, end = "<!-- SOURCE_STATUS:START -->", "<!-- SOURCE_STATUS:END -->"
-    if original.count(start) != 1 or original.count(end) != 1 or original.index(start) > original.index(end):
-        raise ValueError("状态快照标记缺失、重复或顺序有误。")
-    before, tail = original.split(start, 1)
-    _, after = tail.split(end, 1)
+    before, _, after = split_marked_block(original, "SOURCE_STATUS")
     checked_at = max(result["checked_at"] for result in observations).replace("T", " ").replace("+00:00", " UTC")
     english = language == "en"
     methods = (
@@ -118,7 +137,7 @@ def render_status_table(original, observations, *, language="zh", summary=False)
         else:
             search_note = f"{matched}/{search_count} 项样例检索返回书目" if search_count else "未做样例检索"
             note = f"共 {len(observations)} 项检测：{search_note}；另有 {page_count} 项页面检测、{data_count} 项数据接口检测。"
-        return f"{before}{start}\n\n{time_note}\n\n{note}\n\n{end}{after}"
+        return f"{before}\n\n{time_note}\n\n{note}\n\n{after}"
     headings = (
         "| Source | Connectivity | Check | Observed status | Purpose |"
         if english else "| 来源 | 连通性 | 检测方式 | 实测状态 | 用途 |"
@@ -152,7 +171,7 @@ def render_status_table(original, observations, *, language="zh", summary=False)
         name = ENGLISH_SITE_NAMES.get(item["source"], item["source"]) if english else item["source"]
         role = ENGLISH_SITE_ROLES.get(item["role"], item["role"]) if english else item["role"]
         lines.append(f"| [{name}]({item['url']}) | {connectivity} | {method} | {state} | {role} |")
-    return before + start + "\n\n" + "\n".join(lines) + "\n\n" + end + after
+    return before + "\n\n" + "\n".join(lines) + "\n\n" + after
 
 
 def write_status_table(path, observations, *, language="zh"):
@@ -275,19 +294,24 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description="启动 Anna’s Rebirth 本地查询")
     parser.add_argument("--port", type=int, default=8765)
-    parser.add_argument("--refresh-readme", action="store_true", help="检测公开来源并刷新中英文首页摘要与详细状态页")
+    updates = parser.add_mutually_exclusive_group()
+    updates.add_argument("--refresh-readme", action="store_true", help="检测公开来源并同步中英文首页与详情页的状态表")
+    updates.add_argument("--sync-community", action="store_true", help="将社区观察的最新热帖摘要同步到中英文首页，不联网")
     args = parser.parse_args()
+    if args.sync_community:
+        sync_community(ROOT)
+        return
     if args.refresh_readme:
         documents = (
-            ("zh", ROOT / "README.md", True),
-            ("en", ROOT / "README.en.md", True),
-            ("zh", ROOT / "docs" / "source-status.md", False),
-            ("en", ROOT / "docs" / "source-status.en.md", False),
+            ("zh", ROOT / "README.md"),
+            ("en", ROOT / "README.en.md"),
+            ("zh", ROOT / "docs" / "source-status.md"),
+            ("en", ROOT / "docs" / "source-status.en.md"),
         )
-        originals = [(lang, path, summary, path.read_text(encoding="utf-8")) for lang, path, summary in documents]
+        originals = [(lang, path, path.read_text(encoding="utf-8")) for lang, path in documents]
         observations = check_sources()
-        updates = [(path, render_status_table(original, observations, language=lang, summary=summary))
-                   for lang, path, summary, original in originals]
+        updates = [(path, render_status_table(original, observations, language=lang))
+                   for lang, path, original in originals]
         for path, updated in updates:
             path.write_text(updated, encoding="utf-8", newline="\n")
         print(json.dumps(observations, ensure_ascii=False))
