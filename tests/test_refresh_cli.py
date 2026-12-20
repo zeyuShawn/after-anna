@@ -64,6 +64,21 @@ class RefreshCliTests(unittest.TestCase):
                     self.assertIn(label, page)
                     self.assertNotIn("| [Open Library]", page)
 
+    def test_connectivity_is_separate_from_service_observation(self):
+        observations = [
+            {**SAMPLE, "method": "page", "state": state, "count": 0,
+             "source": state, "url": "https://example.org/"}
+            for state in ("notice", "empty", "protected", "timeout", "redirected")
+        ]
+        for lang, heading in (("zh", "连通性"), ("en", "Connectivity")):
+            with self.subTest(lang=lang):
+                page = probe.render_status_table(FIXTURE, observations, language=lang)
+                self.assertIn(f"| {heading} |", page)
+                for state, dot in (("notice", "🟢"), ("empty", "🟢"), ("protected", "🟡"),
+                                   ("timeout", "🔴"), ("redirected", "🟡")):
+                    self.assertIn(f"| [{state}](https://example.org/) | {dot}", page)
+                self.assertIn("返回公告页" if lang == "zh" else "Notice page returned", page)
+
     def test_invalid_last_page_leaves_all_pages_untouched(self):
         invalid = PAGES[-1]
         (self.root / invalid).write_text(FIXTURE.replace(END, ""), encoding="utf-8")

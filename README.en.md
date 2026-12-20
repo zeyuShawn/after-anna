@@ -39,13 +39,17 @@ Open the [local search interface](http://127.0.0.1:8765). Try `The Federalist Pa
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-19 15:20:17 UTC from the network running the probe.
+Last checked 2026-12-20 06:40:26 UTC from the network running the probe.
 
-24 checks: 7/7 sample searches returned records; 16 page checks, 1 data API check.
+25 checks: 7/7 sample searches returned records; 17 page checks, 1 data API check.
 
 <!-- SOURCE_STATUS:END -->
 
 A page response shows reachability only, not search or lending access. **[See full source status](docs/source-status.en.md)** · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
+
+## Community watch
+
+[Read the Reddit threads and comment digest](docs/community-watch.en.md). Community reports are kept separate from measured status.
 
 ## Contributors and contributions
 
