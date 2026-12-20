@@ -1,37 +1,26 @@
 <p align="center">
-  <img src="docs/assets/hero-en.png" width="100%" alt="Anna’s Rebirth · Preserve Anna’s Archive. Find the right edition.">
+  <img src="docs/assets/hero-en.png" width="880" alt="Anna’s Rebirth · Preserve Anna’s Archive. Find the right edition.">
 </p>
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
-<p align="center">
-  <a href="#help-preserve-the-archive"><strong>Start seeding</strong></a> ·
-  <a href="#search-books-and-mirrors">Local search</a> · <a href="#source-status">Source status</a> ·
-  <a href="#contributors-and-contributions">Contributions</a>
-</p>
-<p align="center"><code>Python 3.10+</code> · <a href="LICENSE">MIT</a></p>
 
-Anna’s Rebirth is a community project focused on preserving Anna’s Archive and helping people find material again. It brings together seeding guides and community preservation tools. The local search compares catalog records, public texts and mirror responses.
+A community project for archive preservation and cross-source catalog search. Help keep another copy, or check that you’ve found the edition you need.
 
-> [!TIP]
-> **Have spare storage? Help preserve another copy.**
+## Choose where to start
+
+- **[Help preserve the archive →](docs/anna-archive-seeding.md)** (Chinese). Find a task that fits your disk space, verify a guide, or report a source.
+- **[Check a book’s edition ↓](#edition-example-the-maritime-kingdoms)**. See how catalog records, scans, and transcriptions differ, without installing anything.
+
+## Edition example: The Maritime Kingdoms
+
+> **Target edition: Wei Yuan’s *Illustrated Treatise on the Maritime Kingdoms* · 1852 · 100 volumes**
 >
-> Pick a torrent that fits your available space, then use qBittorrent to confirm that it is seeding. See the [seeding guide and resource index (Chinese)](docs/anna-archive-seeding.md).
+> **Catalog record:** [Kobe University holding](https://ci.nii.ac.jp/ncid/BC14741083) establishes the date and volume count.
+>
+> **Surviving scan:** [National Library of China, volume 48](https://commons.wikimedia.org/wiki/File%3ANLC403-312001063009-17872_%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97_%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AB.pdf) documents one volume, not the complete set.
+>
+> **Online transcription:** [Wikisource, volume 100](https://zh.wikisource.org/wiki/%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97/%E5%8D%B7100) provides readable text, not scans of that printing.
 
-## Help preserve the archive
-
-![Two ways to help preserve the archive. Seed with spare storage, or verify tutorials and report broken links.](docs/assets/participation-en.png)
-
-| What you want to do | Where to start |
-| --- | --- |
-| Seed for the first time | [Seeding guide and resource index (Chinese)](docs/anna-archive-seeding.md) |
-| Find torrents that fit your available disk space | [ATor storage filter](https://project-elyx.github.io/ATor/) |
-| See which collections lack complete copies | [Swarm health and history](https://aa.bence.gay/) |
-| Add a tutorial or report a broken link | [Submit a resource or source report](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml) |
-
-## Architecture and goals
-
-![Public catalogs feed cross-source search. Site responses and torrent observations feed status checks. Community guides and feedback help more people participate in preservation.](docs/assets/project-architecture-en.png)
-
-Search results retain the evidence for each edition and show what can be read or borrowed. The status table records when each source was checked. The seeding guide explains how to take part.
+**A different edition:** [Academia Sinica catalogs the 1847 edition in 60 volumes](https://ccts.sinica.edu.tw/catalog/detail.php?num=0015). Same title, different edition.
 
 ## Search books and mirrors
 
@@ -46,56 +35,17 @@ python probe.py
 
 Open the [local search interface](http://127.0.0.1:8765). Try `The Federalist Papers` or use `9780451528810` to look up the Signet edition. The app uses your computer’s network. A source timeout is shown alongside results that did return.
 
-<details>
-<summary>Edition verification example. The 1852 edition of Wei Yuan’s Illustrated Treatise on the Maritime Kingdoms</summary>
-
-| What the source provides | Evidence |
-| --- | --- |
-| Catalog record for the 1852 edition in 100 volumes | [Kobe University holding](https://ci.nii.ac.jp/ncid/BC14741083) |
-| Scan of one volume from the 1852 printing | [National Library of China scan of volume 48](https://commons.wikimedia.org/wiki/File%3ANLC403-312001063009-17872_%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97_%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AB.pdf) |
-| A different edition from 1847 in 60 volumes | [Academia Sinica catalog](https://ccts.sinica.edu.tw/catalog/detail.php?num=0015) |
-| Online transcription of volume 100 | [Wikisource text](https://zh.wikisource.org/wiki/%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97/%E5%8D%B7100) |
-
-</details>
-
 ## Source status
-
-The table covers catalogs, lending platforms and community preservation projects. A sample search checks whether a source returns individual records. A page response only verifies that the tested page is reachable from the probe’s network. Search and borrowing permissions may vary.
 
 <!-- SOURCE_STATUS:START -->
 
 Last checked 2026-12-19 15:20:17 UTC from the network running the probe.
 
-| Source | Check | Observed status | Purpose |
-| --- | --- | --- | --- |
-| [LibGen — .bz](https://libgen.bz/) | Sample search | Sample search succeeded (8 records) | Bibliographic records |
-| [LibGen — .vg](https://libgen.vg/) | Sample search | Sample search succeeded (8 records) | Bibliographic records |
-| [Z-Library](https://z-library.sk/) | Page response | Connection failed or upstream error | Site search may require login or verification |
-| [WeLib](https://welib.gl/) | Page response | Page reachable | Site search may require verification |
-| [My Anonamouse](https://www.myanonamouse.net/) | Page response | Page reachable | Membership portal |
-| [Anna’s Archive](https://annas-archive.gl/) | Page response | Notice page returned | Original service domain |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | Page response | Notice page returned | Original service domain |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | Page response | Notice page returned | Original service domain |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | Page response | Page reachable | Third-party status index mentioned in the reference |
-| [Open SLUM](https://open-slum.org/) | Page response | Page reachable | Third-party mirror monitor |
-| [Open SLUM 2.0](https://open-slum.pages.dev/) | Page response | Unrecognized response | Third-party mirror monitor |
-| [Libmirror](https://libmirror.com/) | Page response | Page reachable | Third-party mirror monitor |
-| [Libby](https://libbyapp.com/) | Page response | Page reachable | Search and borrowing through participating libraries |
-| [BorrowBox](https://www.borrowbox.com/) | Page response | Page reachable | Search and borrowing through participating libraries |
-| [Project Gutenberg](https://www.gutenberg.org/) | Sample search (gutendex.com) | Sample search succeeded (3 records) | Open ebooks |
-| [LibriVox](https://librivox.org/) | Sample search (archive.org · LibriVox collection) | Sample search succeeded (8 records) | Audiobooks, with the Internet Archive LibriVox collection as a fallback |
-| [Standard Ebooks](https://standardebooks.org/ebooks) | Sample search | Sample search succeeded (1 record) | Open ebooks |
-| [Internet Archive](https://archive.org/) | Sample search | Sample search succeeded (8 records) | Digital holdings and lending |
-| [Open Library](https://openlibrary.org/) | Sample search | Sample search succeeded (8 records) | Catalog records, reading and lending where available |
-| [bence swarm dashboard](https://aa.bence.gay/) | Page response | Redirected to another domain | Swarm monitoring and torrent catalog |
-| [bence swarm history](https://aa.bence.gay/api/history?range=24h) | Data API | Data endpoint reachable (96 points) | Historical swarm data |
-| [ATor](https://project-elyx.github.io/ATor/) | Page response | Page reachable | Torrent selection by available storage and swarm monitoring |
-| [r/trackers](https://www.reddit.com/r/trackers/) | Page response | Page reachable | Community discussion |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | Page response | Page reachable | Community discussion |
+Checked 24 sources; 7 returned records in the sample search.
 
 <!-- SOURCE_STATUS:END -->
 
-Use the local app’s source check to test from your network. Maintainers can run `python probe.py --refresh-readme` to refresh both language versions. The original references included [Libby](https://en.wikipedia.org/wiki/Libby_(service)) and a [search link for SLUM](https://www.google.com/search?q=Shadow+Library+Uptime+Monitor+%28SLUM%29+open-slum). The name and URL of another preservation project mentioned in the reference remain unverified.
+A page response shows reachability only, not search or lending access. **[See full source status](docs/source-status.en.md)** · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
 
 ## Contributors and contributions
 

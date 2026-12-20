@@ -1,39 +1,26 @@
 <p align="center">
-  <img src="docs/assets/hero-zh.png" width="100%" alt="Anna’s Rebirth · 安娜的档案保存与跨源查询">
+  <img src="docs/assets/hero-zh.png" width="880" alt="Anna’s Rebirth · 安娜的档案保存与跨源查询">
 </p>
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
-<p align="center">
-  <a href="docs/anna-archive-seeding.md"><strong>做种入门</strong></a> ·
-  <a href="#查询资料与镜像">本地查询</a> · <a href="#来源与可用状态">来源状态</a> ·
-  <a href="#贡献者与贡献">贡献记录</a>
-</p>
-<p align="center"><code>Python 3.10+</code> · <a href="LICENSE">MIT</a></p>
 
-Anna’s Rebirth 是围绕安娜的档案保存与恢复的社区项目。我们汇集做种教程和社区保存项目，也整理可查书目、公开文本和镜像状态的入口。
+社区档案保存与跨源书目核对：帮助档案多留一份副本，也帮你确认找到的是不是要查的那一版。
 
-> [!TIP]
-> **有闲置硬盘，想帮安娜的档案多留一份副本？**
+## 先选一条路
+
+- **[参与档案保存 →](docs/anna-archive-seeding.md)**　按可用硬盘空间选择任务，也可以核对教程、提交来源报告。
+- **[核对一本书的版次 ↓](#版次示例海国图志)**　不用安装，先看书目、扫描与转录如何互相印证。
+
+## 版次示例：《海国图志》
+
+> **目标版本：魏源《海国图志》 · 1852 年 · 百卷本**
 >
-> **[从做种入门与资源索引开始 →](docs/anna-archive-seeding.md)**
+> **馆藏书目**：[神户大学藏本记录](https://ci.nii.ac.jp/ncid/BC14741083)，用于核对出版年份和卷数。
 >
-> 先按可用空间挑选合适的种子，再用 qBittorrent 确认任务是否开始做种。
+> **现存扫描**：[中国国家图书馆藏卷四十八](https://commons.wikimedia.org/wiki/File%3ANLC403-312001063009-17872_%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97_%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AB.pdf)，只证明该卷可查，不是整套扫描。
+>
+> **在线转录**：[维基文库卷一百](https://zh.wikisource.org/wiki/%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97/%E5%8D%B7100)，是可查阅的正文，不当作同一刻本的影像。
 
-## 参与保存
-
-![参与保存有两种方式。用闲置硬盘做种，或者核对教程、来源和失效链接。](docs/assets/participation-zh.png)
-
-| 我现在想做什么 | 从哪里开始 |
-| --- | --- |
-| 第一次做种，想按步骤操作 | [做种入门与资源索引](docs/anna-archive-seeding.md) |
-| 看手头的硬盘能放下哪些任务 | [ATor 容量筛选](https://project-elyx.github.io/ATor/) |
-| 看哪些集合缺少完整副本 | [种子群状态与历史观测](https://aa.bence.gay/) |
-| 补充教程或报告失效入口 | [提交资料或来源报告](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml) |
-
-## 架构与目标
-
-![项目把书库与镜像接入跨源检索，用站点响应和种子群数据监测状态，通过教程和贡献入口组织社区保存。](docs/assets/project-architecture-zh.png)
-
-查询结果保留版次和阅读状态的证据。README 状态表记录检测时间，做种索引提供实际参与步骤。
+**另一个版次：** [中央研究院著录的 1847 年六十卷本](https://ccts.sinica.edu.tw/catalog/detail.php?num=0015)。同名不等于同版。
 
 ## 查询资料与镜像
 
@@ -48,56 +35,17 @@ python probe.py
 
 打开[本地查询界面](http://127.0.0.1:8765)。试搜 `The Federalist Papers`，再输入 `9780451528810` 核对 Signet 版。查询会使用运行电脑的网络。单个来源超时会单独标记，已返回的结果仍可查看。
 
-<details>
-<summary>看一个版次核对示例：《海国图志》1852 年百卷本</summary>
-
-| 查到的内容 | 核对来源 |
-| --- | --- |
-| 1852 年百卷本馆藏书目 | [神户大学藏本记录](https://ci.nii.ac.jp/ncid/BC14741083) |
-| 同年刻本的一卷扫描 | [中国国家图书馆藏卷四十八](https://commons.wikimedia.org/wiki/File%3ANLC403-312001063009-17872_%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97_%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AB.pdf) |
-| 1847 年六十卷本 | [中央研究院书目](https://ccts.sinica.edu.tw/catalog/detail.php?num=0015) |
-| 卷一百在线转录 | [维基文库正文](https://zh.wikisource.org/wiki/%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97/%E5%8D%B7100) |
-
-</details>
-
 ## 来源与可用状态
-
-下表涵盖原先提供的书库、借阅渠道和社区项目。「样例检索」会验证该来源能否返回逐条记录。「页面响应」只反映指定页面的可达性，站内检索或借阅权限需要另行核对。
 
 <!-- SOURCE_STATUS:START -->
 
 最近一次实测 2026-12-19 15:20:17 UTC。状态来自运行探测的网络。
 
-| 来源 | 检测方式 | 实测状态 | 用途 |
-| --- | --- | --- | --- |
-| [LibGen — .bz](https://libgen.bz/) | 样例检索 | 样例查询成功（8 条） | 书目记录 |
-| [LibGen — .vg](https://libgen.vg/) | 样例检索 | 样例查询成功（8 条） | 书目记录 |
-| [Z-Library](https://z-library.sk/) | 页面响应 | 连接失败或上游错误 | 站内搜索，可能要求登录或验证 |
-| [WeLib](https://welib.gl/) | 页面响应 | 页面可达 | 站内搜索，可能要求验证 |
-| [My Anonamouse](https://www.myanonamouse.net/) | 页面响应 | 页面可达 | 会员入口 |
-| [Anna’s Archive](https://annas-archive.gl/) | 页面响应 | 返回公告页 | 原服务域名 |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 页面响应 | 返回公告页 | 原服务域名 |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 页面响应 | 返回公告页 | 原服务域名 |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 页面响应 | 页面可达 | 截图中的第三方监测目录 |
-| [Open SLUM](https://open-slum.org/) | 页面响应 | 页面可达 | 第三方镜像监测 |
-| [Open SLUM 2.0](https://open-slum.pages.dev/) | 页面响应 | 响应无法识别 | 第三方镜像监测 |
-| [Libmirror](https://libmirror.com/) | 页面响应 | 页面可达 | 第三方镜像监测 |
-| [Libby](https://libbyapp.com/) | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
-| [BorrowBox](https://www.borrowbox.com/) | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
-| [Project Gutenberg](https://www.gutenberg.org/) | 样例检索（gutendex.com） | 样例查询成功（3 条） | 开放电子书 |
-| [LibriVox](https://librivox.org/) | 样例检索（archive.org · LibriVox 馆藏） | 样例查询成功（8 条） | 有声书，兼用 Internet Archive 的 LibriVox 馆藏 |
-| [Standard Ebooks](https://standardebooks.org/ebooks) | 样例检索 | 样例查询成功（1 条） | 开放电子书 |
-| [Internet Archive](https://archive.org/) | 样例检索 | 样例查询成功（8 条） | 数字馆藏与借阅 |
-| [Open Library](https://openlibrary.org/) | 样例检索 | 样例查询成功（8 条） | 书目、部分阅读与借阅 |
-| [bence 做种观测](https://aa.bence.gay/) | 页面响应 | 跨域跳转 | 种子群观测与清单 |
-| [bence 历史数据](https://aa.bence.gay/api/history?range=24h) | 数据接口 | 数据接口可用（96 个观测点） | 种子群历史统计 |
-| [ATor](https://project-elyx.github.io/ATor/) | 页面响应 | 页面可达 | 按空间筛选种子及种子群观测 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 页面响应 | 页面可达 | 社区讨论 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 页面响应 | 页面可达 | 社区讨论 |
+观察 24 个来源；其中 7 个通过样例检索返回书目。
 
 <!-- SOURCE_STATUS:END -->
 
-在应用中点击「检查入口」可重新检测。维护者可运行 `python probe.py --refresh-readme` 同时更新中英文状态表。截图里的 [Libby 原参考](https://en.wikipedia.org/wiki/Libby_(service))、[SLUM 原搜索入口](https://www.google.com/search?q=Shadow+Library+Uptime+Monitor+%28SLUM%29+open-slum) 与上表对应。截图另提到一个复活项目，公开名称和网址仍待核实。
+页面响应仅代表入口可达，不代表可搜索或可借阅。 **[查看完整来源状态](docs/source-status.md)** · [架构与维护](docs/architecture.md)
 
 ## 贡献者与贡献
 
