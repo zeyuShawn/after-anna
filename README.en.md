@@ -41,7 +41,7 @@ Open the [local search interface](http://127.0.0.1:8765). Try `The Federalist Pa
 
 Last checked 2026-12-19 15:20:17 UTC from the network running the probe.
 
-Checked 24 sources; 7 returned records in the sample search.
+24 checks: 7/7 sample searches returned records; 16 page checks, 1 data API check.
 
 <!-- SOURCE_STATUS:END -->
 

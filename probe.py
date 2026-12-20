@@ -531,12 +531,22 @@ def render_status_table(original, observations, *, language="zh", summary=False)
         if english else f"最近一次实测 {checked_at}。状态来自运行探测的网络。"
     )
     if summary:
-        matched = sum(item["method"] == "search" and item["state"] == "matched" for item in observations)
-        count = len(observations)
-        note = (
-            f"Checked {count} sources; {matched} returned records in the sample search."
-            if english else f"观察 {count} 个来源；其中 {matched} 个通过样例检索返回书目。"
-        )
+        search_checks = [item for item in observations if item["method"] == "search"]
+        matched = sum(item["state"] == "matched" for item in search_checks)
+        search_count = len(search_checks)
+        page_count = sum(item["method"] == "page" for item in observations)
+        data_count = sum(item["method"] == "data" for item in observations)
+        if english:
+            search_note = (
+                f"{matched}/{search_count} sample searches returned records"
+                if search_count else "no sample searches"
+            )
+            page_label = "page check" if page_count == 1 else "page checks"
+            data_label = "data API check" if data_count == 1 else "data API checks"
+            note = f"{len(observations)} checks: {search_note}; {page_count} {page_label}, {data_count} {data_label}."
+        else:
+            search_note = f"{matched}/{search_count} 项样例检索返回书目" if search_count else "未做样例检索"
+            note = f"共 {len(observations)} 项检测：{search_note}；另有 {page_count} 项页面检测、{data_count} 项数据接口检测。"
         return f"{before}{start}\n\n{time_note}\n\n{note}\n\n{end}{after}"
     headings = "| Source | Check | Observed status | Purpose |" if english else "| 来源 | 检测方式 | 实测状态 | 用途 |"
     lines = [

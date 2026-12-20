@@ -160,8 +160,8 @@ class SourceTests(unittest.TestCase):
             {"checked_at": "2026-12-20T01:02:00+00:00", "method": "page", "state": "page"},
         ]
         for language, expected in (
-            ("zh", "观察 3 个来源；其中 1 个通过样例检索返回书目。"),
-            ("en", "Checked 3 sources; 1 returned records in the sample search."),
+            ("zh", "共 3 项检测：1/2 项样例检索返回书目；另有 1 项页面检测、0 项数据接口检测。"),
+            ("en", "3 checks: 1/2 sample searches returned records; 1 page check, 0 data API checks."),
         ):
             with self.subTest(language=language):
                 result = probe.render_status_table(original, records, language=language, summary=True)
@@ -170,6 +170,15 @@ class SourceTests(unittest.TestCase):
                 self.assertTrue(result.startswith("Intro\n<!-- SOURCE_STATUS:START -->"))
                 self.assertTrue(result.endswith("<!-- SOURCE_STATUS:END -->\nTail\n"))
                 self.assertNotIn("|", result)
+
+    def test_status_summary_with_no_search_checks_omits_fraction(self):
+        original = "<!-- SOURCE_STATUS:START -->\n<!-- SOURCE_STATUS:END -->"
+        records = [{"checked_at": "2026-12-20T01:02:00+00:00", "method": "page", "state": "page"}]
+        for language, expected in (("zh", "未做样例检索"), ("en", "no sample searches")):
+            with self.subTest(language=language):
+                result = probe.render_status_table(original, records, language=language, summary=True)
+                self.assertIn(expected, result)
+                self.assertNotIn("0/0", result)
 
     def test_librivox_can_use_its_internet_archive_collection(self):
         rows = [{"title": "A Sample History", "identifier": "sample_librivox", "creator": "Jane Example"}]
