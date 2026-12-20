@@ -30,4 +30,4 @@ python -m unittest discover -s tests -v
 python probe.py --refresh-readme
 ```
 
-状态表记录本次探测所用的网络和时间。代码贡献使用项目的 [MIT 许可证](LICENSE)。
+中英文首页摘要和详情页由同一次探测生成，记录观测时间与网络范围。代码贡献使用项目的 [MIT 许可证](LICENSE)。

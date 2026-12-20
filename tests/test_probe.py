@@ -152,6 +152,34 @@ class SourceTests(unittest.TestCase):
         self.assertIn("Last checked 2026-12-19 12:00:00 UTC", translated)
         self.assertIn("| Page response | Page reachable | Community discussion |", translated)
 
+    def test_status_summary_uses_same_snapshot_as_detail_table(self):
+        original = "Intro\n<!-- SOURCE_STATUS:START -->\nold\n<!-- SOURCE_STATUS:END -->\nTail\n"
+        records = [
+            {"checked_at": "2026-12-20T01:00:00+00:00", "method": "search", "state": "matched"},
+            {"checked_at": "2026-12-20T01:01:00+00:00", "method": "search", "state": "empty"},
+            {"checked_at": "2026-12-20T01:02:00+00:00", "method": "page", "state": "page"},
+        ]
+        for language, expected in (
+            ("zh", "共 3 项检测：1/2 项样例检索返回书目；另有 1 项页面检测、0 项数据接口检测。"),
+            ("en", "3 checks: 1/2 sample searches returned records; 1 page check, 0 data API checks."),
+        ):
+            with self.subTest(language=language):
+                result = probe.render_status_table(original, records, language=language, summary=True)
+                self.assertIn(expected, result)
+                self.assertIn("2026-12-20 01:02:00 UTC", result)
+                self.assertTrue(result.startswith("Intro\n<!-- SOURCE_STATUS:START -->"))
+                self.assertTrue(result.endswith("<!-- SOURCE_STATUS:END -->\nTail\n"))
+                self.assertNotIn("|", result)
+
+    def test_status_summary_with_no_search_checks_omits_fraction(self):
+        original = "<!-- SOURCE_STATUS:START -->\n<!-- SOURCE_STATUS:END -->"
+        records = [{"checked_at": "2026-12-20T01:02:00+00:00", "method": "page", "state": "page"}]
+        for language, expected in (("zh", "未做样例检索"), ("en", "no sample searches")):
+            with self.subTest(language=language):
+                result = probe.render_status_table(original, records, language=language, summary=True)
+                self.assertIn(expected, result)
+                self.assertNotIn("0/0", result)
+
     def test_librivox_can_use_its_internet_archive_collection(self):
         rows = [{"title": "A Sample History", "identifier": "sample_librivox", "creator": "Jane Example"}]
         with patch("probe.librivox_catalog", side_effect=probe.UpstreamError("not_found")), patch(
