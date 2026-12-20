@@ -119,9 +119,16 @@ def render_status_table(original, observations, *, language="zh", summary=False)
             search_note = f"{matched}/{search_count} 项样例检索返回书目" if search_count else "未做样例检索"
             note = f"共 {len(observations)} 项检测：{search_note}；另有 {page_count} 项页面检测、{data_count} 项数据接口检测。"
         return f"{before}{start}\n\n{time_note}\n\n{note}\n\n{end}{after}"
-    headings = "| Source | Check | Observed status | Purpose |" if english else "| 来源 | 检测方式 | 实测状态 | 用途 |"
+    headings = (
+        "| Source | Connectivity | Check | Observed status | Purpose |"
+        if english else "| 来源 | 连通性 | 检测方式 | 实测状态 | 用途 |"
+    )
+    legend = (
+        "🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works."
+        if english else "🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。"
+    )
     lines = [
-        time_note, "", headings, "| --- | --- | --- | --- |",
+        time_note, "", legend, "", headings, "| --- | --- | --- | --- | --- |",
     ]
     for item in observations:
         method = methods[item["method"]]
@@ -129,7 +136,14 @@ def render_status_table(original, observations, *, language="zh", summary=False)
                                                                          urlsplit(item["url"]).hostname.removeprefix("www.")):
             endpoint = item["endpoint"]
             method += f" ({endpoint.replace('LibriVox 馆藏', 'LibriVox collection')})" if english else f"（{endpoint}）"
-        state = labels[item["state"]]
+        state_key = item["state"]
+        state = labels[state_key]
+        if state_key in {"matched", "empty", "page", "notice", "data"}:
+            connectivity = "🟢 Responded" if english else "🟢 有响应"
+        elif state_key in {"failed", "timeout", "tls", "not_found"}:
+            connectivity = "🔴 Failed" if english else "🔴 检测失败"
+        else:
+            connectivity = "🟡 Inconclusive" if english else "🟡 未确认"
         count = item["count"]
         if item["state"] == "matched":
             state += f" ({count} {'record' if count == 1 else 'records'})" if english else f"（{count} 条）"
@@ -137,7 +151,7 @@ def render_status_table(original, observations, *, language="zh", summary=False)
             state += f" ({count} {'point' if count == 1 else 'points'})" if english else f"（{count} 个观测点）"
         name = ENGLISH_SITE_NAMES.get(item["source"], item["source"]) if english else item["source"]
         role = ENGLISH_SITE_ROLES.get(item["role"], item["role"]) if english else item["role"]
-        lines.append(f"| [{name}]({item['url']}) | {method} | {state} | {role} |")
+        lines.append(f"| [{name}]({item['url']}) | {connectivity} | {method} | {state} | {role} |")
     return before + start + "\n\n" + "\n".join(lines) + "\n\n" + end + after
 
 

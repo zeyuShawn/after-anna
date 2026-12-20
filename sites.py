@@ -37,6 +37,7 @@ SITES = (
     Site("ATor", "https://project-elyx.github.io/ATor/", "按空间筛选种子及种子群观测"),
     Site("r/trackers", "https://www.reddit.com/r/trackers/", "社区讨论"),
     Site("r/Piracy", "https://www.reddit.com/r/Piracy/", "社区讨论"),
+    Site("r/Annas_Archive", "https://www.reddit.com/r/Annas_Archive/", "社区讨论"),
 )
 
 
