@@ -40,4 +40,4 @@ Last checked 2026-12-20 06:40:26 UTC from the network running the probe.
 
 <!-- SOURCE_STATUS:END -->
 
-Use the local app to check from your network. Maintainers can run `python probe.py --refresh-readme` to refresh both language versions and README summaries together.
+Use the local app to check from your network. Maintainers can run `python probe.py --refresh-readme` to refresh both language versions with the same tables in both READMEs.

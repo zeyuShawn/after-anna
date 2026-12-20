@@ -40,4 +40,4 @@
 
 <!-- SOURCE_STATUS:END -->
 
-可在本地应用中重新检测。维护者可运行 `python probe.py --refresh-readme` 同步更新中英文详情页和首页摘要。
+可在本地应用中重新检测。维护者可运行 `python probe.py --refresh-readme` 同步更新中英文详情页和首页状态表。

@@ -1,7 +1,68 @@
+# Anna’s Rebirth
+
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
+
+[Source status ↓](#source-status) · [Search books ↓](#search-books-and-mirrors)
+
+## Reddit highlights
+
+<!-- COMMUNITY_WATCH:START -->
+
+### First edition · 2026-12-20 (Beijing time)
+
+| Community | Threads and notable comments | Assessment |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | A [December 16 thread](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/) reposted a notice saying the operators had lost access to their servers. A commenter worried that hard-to-find works might become inaccessible. | [Trade press](https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/) also reported the notice. It does not establish recovery, and the comment does not establish permanent loss. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | A [December 16 thread](https://www.reddit.com/r/Piracy/comments/1ymmldn/annas_archive_is_down_now_is_not_the_time_for/) discussed community preservation. [One comment](https://www.reddit.com/r/Piracy/comments/1ymmldn/comment/19u8fjm0ruy75/) noted that an older inventory is a snapshot, not an indication of which copies are available now. | Background, not a new development. Date snapshots and do not present them as live status. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | Checked for relevant recent threads and the outage discussion entry point; the public index did not surface a verifiable new lead. | Omit unrelated threads and distinguish gaps in coverage from an absence of news. |
+
+<!-- COMMUNITY_WATCH:END -->
+
+[Community watch and selection criteria](docs/community-watch.en.md)
+
+## Source status
+
+<!-- SOURCE_STATUS:START -->
+
+Last checked 2026-12-20 06:40:26 UTC from the network running the probe.
+
+🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
+
+| Source | Connectivity | Check | Observed status | Purpose |
+| --- | --- | --- | --- | --- |
+| [LibGen — .bz](https://libgen.bz/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Bibliographic records |
+| [LibGen — .vg](https://libgen.vg/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Bibliographic records |
+| [Z-Library](https://z-library.sk/) | 🔴 Failed | Page response | Connection failed or upstream error | Site search may require login or verification |
+| [WeLib](https://welib.gl/) | 🟢 Responded | Page response | Page reachable | Site search may require verification |
+| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Membership portal |
+| [Anna’s Archive](https://annas-archive.gl/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟢 Responded | Page response | Page reachable | Third-party status index mentioned in the reference |
+| [Open SLUM](https://open-slum.org/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
+| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Page response | Unrecognized response | Third-party mirror monitor |
+| [Libmirror](https://libmirror.com/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
+| [Libby](https://libbyapp.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
+| [BorrowBox](https://www.borrowbox.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
+| [Project Gutenberg](https://www.gutenberg.org/) | 🟢 Responded | Sample search | Sample search succeeded (3 records) | Open ebooks |
+| [LibriVox](https://librivox.org/) | 🟢 Responded | Sample search (archive.org · LibriVox collection) | Sample search succeeded (8 records) | Audiobooks, with the Internet Archive LibriVox collection as a fallback |
+| [Standard Ebooks](https://standardebooks.org/ebooks) | 🟢 Responded | Sample search | Sample search succeeded (1 record) | Open ebooks |
+| [Internet Archive](https://archive.org/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Digital holdings and lending |
+| [Open Library](https://openlibrary.org/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Catalog records, reading and lending where available |
+| [bence swarm dashboard](https://aa.bence.gay/) | 🟡 Inconclusive | Page response | Redirected to another domain | Swarm monitoring and torrent catalog |
+| [bence swarm history](https://aa.bence.gay/api/history?range=24h) | 🟢 Responded | Data API | Data endpoint reachable (96 points) | Historical swarm data |
+| [ATor](https://project-elyx.github.io/ATor/) | 🟢 Responded | Page response | Page reachable | Torrent selection by available storage and swarm monitoring |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Page response | Page reachable | Community discussion |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Page response | Page reachable | Community discussion |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Page response | Page reachable | Community discussion |
+
+<!-- SOURCE_STATUS:END -->
+
+[Source check methodology](docs/source-status.en.md) · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
+
 <p align="center">
   <img src="docs/assets/hero-en.png" width="880" alt="Anna’s Rebirth · Preserve Anna’s Archive. Find the right edition.">
 </p>
-<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 A community project for archive preservation and cross-source catalog search. Help keep another copy, or check that you’ve found the edition you need.
 
@@ -34,22 +95,6 @@ python probe.py
 ```
 
 Open the [local search interface](http://127.0.0.1:8765). Try `The Federalist Papers` or use `9780451528810` to look up the Signet edition. The app uses your computer’s network. A source timeout is shown alongside results that did return.
-
-## Source status
-
-<!-- SOURCE_STATUS:START -->
-
-Last checked 2026-12-20 06:40:26 UTC from the network running the probe.
-
-25 checks: 7/7 sample searches returned records; 17 page checks, 1 data API check.
-
-<!-- SOURCE_STATUS:END -->
-
-A page response shows reachability only, not search or lending access. **[See full source status](docs/source-status.en.md)** · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
-
-## Community watch
-
-[Read the Reddit threads and comment digest](docs/community-watch.en.md). Community reports are kept separate from measured status.
 
 ## Contributors and contributions
 

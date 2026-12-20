@@ -1,7 +1,68 @@
+# Anna’s Rebirth
+
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
+[来源状态 ↓](#来源与可用状态) · [查询资料 ↓](#查询资料与镜像)
+
+## Reddit 热帖与评论
+
+<!-- COMMUNITY_WATCH:START -->
+
+### 首期观察 · 2026-12-20（北京时间）
+
+| 社区 | 帖子与值得关注的评论 | 判读 |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | [12 月 16 日热帖](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/)转贴运营方公告，称已无法访问服务器；[评论](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/)担心部分难以找到的文献会随服务中断而失去访问途径。 | [行业媒体](https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/)也报道了公告。公告不是恢复证明，评论也不能证明有资料永久丢失。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 16 日热帖](https://www.reddit.com/r/Piracy/comments/1ymmldn/annas_archive_is_down_now_is_not_the_time_for/)讨论社区保存。[一条评论](https://www.reddit.com/r/Piracy/comments/1ymmldn/comment/19u8fjm0ruy75/)指出：旧清单是历史快照，不能说明当下哪些资料还有可用副本。 | 这是旧帖背景。记录快照时间，但不要把它当作当前状态。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 检索了近期相关讨论和社区故障汇总入口；公开索引未提供足以核实的新线索。 | 不拿无关热帖凑数，也不把未检索到写成没有发生。 |
+
+<!-- COMMUNITY_WATCH:END -->
+
+[社区观察与筛选口径](docs/community-watch.md)
+
+## 来源与可用状态
+
+<!-- SOURCE_STATUS:START -->
+
+最近一次实测 2026-12-20 06:40:26 UTC。状态来自运行探测的网络。
+
+🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
+
+| 来源 | 连通性 | 检测方式 | 实测状态 | 用途 |
+| --- | --- | --- | --- | --- |
+| [LibGen — .bz](https://libgen.bz/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 书目记录 |
+| [LibGen — .vg](https://libgen.vg/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 书目记录 |
+| [Z-Library](https://z-library.sk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 站内搜索，可能要求登录或验证 |
+| [WeLib](https://welib.gl/) | 🟢 有响应 | 页面响应 | 页面可达 | 站内搜索，可能要求验证 |
+| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 会员入口 |
+| [Anna’s Archive](https://annas-archive.gl/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
+| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟢 有响应 | 页面响应 | 页面可达 | 截图中的第三方监测目录 |
+| [Open SLUM](https://open-slum.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
+| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 第三方镜像监测 |
+| [Libmirror](https://libmirror.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
+| [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
+| [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
+| [Project Gutenberg](https://www.gutenberg.org/) | 🟢 有响应 | 样例检索 | 样例查询成功（3 条） | 开放电子书 |
+| [LibriVox](https://librivox.org/) | 🟢 有响应 | 样例检索（archive.org · LibriVox 馆藏） | 样例查询成功（8 条） | 有声书，兼用 Internet Archive 的 LibriVox 馆藏 |
+| [Standard Ebooks](https://standardebooks.org/ebooks) | 🟢 有响应 | 样例检索 | 样例查询成功（1 条） | 开放电子书 |
+| [Internet Archive](https://archive.org/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 数字馆藏与借阅 |
+| [Open Library](https://openlibrary.org/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 书目、部分阅读与借阅 |
+| [bence 做种观测](https://aa.bence.gay/) | 🟡 未确认 | 页面响应 | 跨域跳转 | 种子群观测与清单 |
+| [bence 历史数据](https://aa.bence.gay/api/history?range=24h) | 🟢 有响应 | 数据接口 | 数据接口可用（96 个观测点） | 种子群历史统计 |
+| [ATor](https://project-elyx.github.io/ATor/) | 🟢 有响应 | 页面响应 | 页面可达 | 按空间筛选种子及种子群观测 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 页面响应 | 页面可达 | 社区讨论 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 页面响应 | 页面可达 | 社区讨论 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 页面响应 | 页面可达 | 社区讨论 |
+
+<!-- SOURCE_STATUS:END -->
+
+[检测口径](docs/source-status.md) · [架构与维护](docs/architecture.md)
+
 <p align="center">
   <img src="docs/assets/hero-zh.png" width="880" alt="Anna’s Rebirth · 安娜的档案保存与跨源查询">
 </p>
-<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
 社区档案保存与跨源书目核对：帮助档案多留一份副本，也帮你确认找到的是不是要查的那一版。
 
@@ -34,22 +95,6 @@ python probe.py
 ```
 
 打开[本地查询界面](http://127.0.0.1:8765)。试搜 `The Federalist Papers`，再输入 `9780451528810` 核对 Signet 版。查询会使用运行电脑的网络。单个来源超时会单独标记，已返回的结果仍可查看。
-
-## 来源与可用状态
-
-<!-- SOURCE_STATUS:START -->
-
-最近一次实测 2026-12-20 06:40:26 UTC。状态来自运行探测的网络。
-
-共 25 项检测：7/7 项样例检索返回书目；另有 17 项页面检测、1 项数据接口检测。
-
-<!-- SOURCE_STATUS:END -->
-
-页面响应仅代表入口可达，不代表可搜索或可借阅。 **[查看完整来源状态](docs/source-status.md)** · [架构与维护](docs/architecture.md)
-
-## 社区观察
-
-[查看 Reddit 热帖与评论摘要](docs/community-watch.md) · 公开讨论和实测分开记录。
 
 ## 贡献者与贡献
 

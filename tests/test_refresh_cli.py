@@ -57,12 +57,40 @@ class RefreshCliTests(unittest.TestCase):
                 self.assertEqual(page.split(END)[1], FIXTURE.split(END)[1])
                 self.assertIn("2026-12-20 01:02:00 UTC", page)
                 self.assertNotIn("old snapshot", page)
-                if name.startswith("docs/"):
-                    self.assertIn("| [Open Library]", page)
-                else:
-                    label = "1/1 sample searches" if ".en." in name else "1/1 项样例检索"
-                    self.assertIn(label, page)
-                    self.assertNotIn("| [Open Library]", page)
+                self.assertIn("| [Open Library]", page)
+        for home, detail in zip(PAGES[:2], PAGES[2:]):
+            block = lambda page: page.split(START)[1].split(END)[0]
+            self.assertEqual(block(self.read(home)), block(self.read(detail)))
+
+    def test_community_sync_copies_only_current_edition_and_does_not_probe(self):
+        start, end = "<!-- COMMUNITY_WATCH:START -->", "<!-- COMMUNITY_WATCH:END -->"
+        for suffix, headline in (("", "社区新帖"), (".en", "New thread")):
+            fixture = self.root / "docs" / f"community-watch{suffix}.md"
+            fixture.write_text(f"Private to the detail page.\n{start}\n\n{headline}\n\n{end}\nOlder coverage.\n", encoding="utf-8")
+            target = self.root / f"README{suffix}.md"
+            target.write_text(f"Intro\n{start}\nold headline\n{end}\n{FIXTURE}", encoding="utf-8")
+        with (
+            patch.object(probe, "ROOT", self.root),
+            patch.object(probe, "check_sources") as check,
+            patch("sys.argv", ["probe.py", "--sync-community"]),
+        ):
+            probe.main()
+            check.assert_not_called()
+        for suffix, headline in (("", "社区新帖"), (".en", "New thread")):
+            self.assertEqual(self.read(f"README{suffix}.md"),
+                             f"Intro\n{start}\n\n{headline}\n\n{end}\n{FIXTURE}")
+
+    def test_community_sync_rejects_broken_second_digest_before_writing(self):
+        start, end = "<!-- COMMUNITY_WATCH:START -->", "<!-- COMMUNITY_WATCH:END -->"
+        paths = [self.root / f"README{suffix}.md" for suffix in ("", ".en")]
+        original = f"{start}\nold headline\n{end}\n"
+        for path in paths:
+            path.write_text(original, encoding="utf-8")
+        (self.root / "docs/community-watch.md").write_text(f"{start}\nnew headline\n{end}\n", encoding="utf-8")
+        (self.root / "docs/community-watch.en.md").write_text(start, encoding="utf-8")
+        with self.assertRaises(ValueError):
+            probe.sync_community(self.root)
+        self.assertEqual([p.read_text(encoding="utf-8") for p in paths], [original, original])
 
     def test_connectivity_is_separate_from_service_observation(self):
         observations = [
