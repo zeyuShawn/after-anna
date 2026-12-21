@@ -11,7 +11,7 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 - **[Help preserve digital archives](docs/anna-archive-seeding.md)**: Read the preservation guide (in Chinese), choose a task that fits your available storage, or report a source for review.
 - **[Find a book and verify its edition](#search-books-and-mirrors)**: Search by title or ISBN in the local tool and compare catalog records. To see how it works first, read the [Maritime Kingdoms edition example](#edition-example-the-maritime-kingdoms).
 
-**Daily monitoring:** [Source status monitoring](#source-status-monitoring) reports measured reachability, sample searches, and data API checks. The [Reddit digest](#reddit-digest) highlights relevant threads and comments from three communities. Community reports are kept separate from measured results.
+**Daily monitoring:** [Source status monitoring](#source-status-monitoring) reports measured reachability, sample searches, and data API checks. The [Reddit digest](#reddit-digest) highlights relevant threads and comments from three communities. Community reports are kept separate from measured results. The [Save Anna spotlight](#save-anna--preservation-status) presents a separate snapshot of that project’s dashboard.
 
 ## Reddit digest
 
@@ -68,6 +68,24 @@ Last checked 2026-12-21 01:39:10 UTC from the network running the probe.
 <!-- SOURCE_STATUS:END -->
 
 [Source check methodology](docs/source-status.en.md) · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
+
+## Save Anna · Preservation status
+
+[![Save Anna community project spotlight](docs/assets/save-anna.svg)](https://saveanna.org/)
+
+Save Anna is a community-run dashboard that uses ATor to report archive swarm health. It is separate from Anna’s Rebirth and Anna’s Archive.
+
+**[Visit the Save Anna dashboard ↗](https://saveanna.org/)** · [ATor tool](https://github.com/Project-ELYX/ATor)
+
+**Website**　🟢 Dashboard page responded · checked 2026-12-21 08:30 UTC
+
+**Dashboard snapshot**　2026-12-21 08:10 UTC · [Save Anna public statistics](https://saveanna.org/)
+
+| Total | Dead | Critical | Fragile | Healthy |
+| ---: | ---: | ---: | ---: | ---: |
+| **25,386** | 6,343 | 2,789 | 10,024 | 6,230 |
+
+These are swarm counts reported by Save Anna, not file counts or evidence that the original Anna’s Archive service has returned. This is a dated snapshot; visit the project dashboard for the latest figures.
 
 ## Edition example: The Maritime Kingdoms
 
