@@ -8,6 +8,20 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-22 · 日更观察（北京时间）
+
+| 社区 | 帖子与值得关注的评论 | 判读 |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 公开热帖、新帖列表有滞后。已索引讨论仍在转述旧公告，未检索到可核实的新服务公告。 | 本期实测三个原域名均为公告页；没有恢复证据。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [上期讨论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)里，[一条后续评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19ufszde4zlfn/)建议用网页存档核对站点页面何时变动。 | 历史快照可帮助缩小时间范围，不能验证当前状态，也不能证明变动原因。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 公开列表和搜索索引有滞后，未检索到可核实的档案保存或来源状态新进展。 | 检索不完整，不代表没有新帖。 |
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-21 · 日更观察（北京时间）
 
 | 社区 | 帖子与值得关注的评论 | 判读 |
@@ -15,12 +29,6 @@
 | [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 查看热门、新帖及可见评论；未检索到可核实的新服务公告或恢复证据。 | 旧公告与评论不改变本期判断。 |
 | [r/Piracy](https://www.reddit.com/r/Piracy/) | [本轮新帖](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)称另一个书籍讨论社区被封禁；[有评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uf9tr1oc8qt/)指出，两件事时间接近不足以证明有关。 | 社区线索；未独立核实封禁与原服务的关系，不作为来源状态证据。 |
 | [r/trackers](https://www.reddit.com/r/trackers/) | 公开热门、新帖索引有滞后；未检索到可核实的档案保存或来源状态新进展。 | 检索不完整，不代表没有新帖。 |
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 
 ### 首期观察 · 2026-12-20（北京时间）

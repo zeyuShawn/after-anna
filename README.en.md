@@ -17,13 +17,13 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- COMMUNITY_WATCH:START -->
 
-### Daily watch · 2026-12-21 (Beijing time)
+### Daily watch · 2026-12-22 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
 | --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Checked hot and new listings and visible comments. No verifiable new service announcement or evidence of restoration surfaced. | Previous notices and comments do not change this assessment. |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | A [new thread](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) reports a ban of a separate book discussion community. A [comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uf9tr1oc8qt/) cautions that timing alone does not establish a connection. | Community report only; no independent evidence links the ban to the original service. This is not a source-status observation. |
-| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new listings lagged; no verifiable development on preservation or source status surfaced. | Incomplete coverage does not mean no new posts. |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new listings lagged. Indexed discussion still recirculates the previous notice; no verifiable new service announcement surfaced. | All three original domains returned notice pages in this run. No evidence of restoration. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | In [the thread from the previous report](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/), [a follow-up comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19ufszde4zlfn/) suggested checking web archives to establish when a site changed. | Historical snapshots can narrow a timeline but do not establish current status or explain why a change occurred. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | Public listings and search indexes lagged; no verifiable developments on preservation or source status surfaced. | Incomplete coverage does not mean no new posts. |
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -33,7 +33,7 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-21 01:39:10 UTC from the network running the probe.
+Last checked 2026-12-21 23:08:33 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -93,7 +93,7 @@ These are swarm counts reported by Save Anna, not file counts or evidence that t
 >
 > **Catalog record:** [Kobe University holding](https://ci.nii.ac.jp/ncid/BC14741083) establishes the date and volume count.
 >
-> **Surviving scan:** [National Library of China, volume 48](https://commons.wikimedia.org/wiki/File%3ANLC403-312001063009-17872_%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97_%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AB.pdf) documents one volume, not the complete set.
+> **Surviving scans:** [National Library of China scan index (volumes 1–100)](docs/haiguo-tuzhi-1852.en.md) links to each volume’s Wikimedia Commons file description page.
 >
 > **Online transcription:** [Wikisource, volume 100](https://zh.wikisource.org/wiki/%E6%B5%B7%E5%9C%8B%E5%9C%96%E5%BF%97/%E5%8D%B7100) provides readable text, not scans of that printing.
 
