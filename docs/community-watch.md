@@ -8,6 +8,21 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-21 · 日更观察（北京时间）
+
+| 社区 | 帖子与值得关注的评论 | 判读 |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 查看热门、新帖及可见评论；未检索到可核实的新服务公告或恢复证据。 | 旧公告与评论不改变本期判断。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [本轮新帖](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)称另一个书籍讨论社区被封禁；[有评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uf9tr1oc8qt/)指出，两件事时间接近不足以证明有关。 | 社区线索；未独立核实封禁与原服务的关系，不作为来源状态证据。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 公开热门、新帖索引有滞后；未检索到可核实的档案保存或来源状态新进展。 | 检索不完整，不代表没有新帖。 |
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
+
 ### 首期观察 · 2026-12-20（北京时间）
 
 | 社区 | 帖子与值得关注的评论 | 判读 |
@@ -15,7 +30,3 @@
 | [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | [12 月 16 日热帖](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/)转贴运营方公告，称已无法访问服务器；[评论](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/)担心部分难以找到的文献会随服务中断而失去访问途径。 | [行业媒体](https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/)也报道了公告。公告不是恢复证明，评论也不能证明有资料永久丢失。 |
 | [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 16 日热帖](https://www.reddit.com/r/Piracy/comments/1ymmldn/annas_archive_is_down_now_is_not_the_time_for/)讨论社区保存。[一条评论](https://www.reddit.com/r/Piracy/comments/1ymmldn/comment/19u8fjm0ruy75/)指出：旧清单是历史快照，不能说明当下哪些资料还有可用副本。 | 这是旧帖背景。记录快照时间，但不要把它当作当前状态。 |
 | [r/trackers](https://www.reddit.com/r/trackers/) | 检索了近期相关讨论和社区故障汇总入口；公开索引未提供足以核实的新线索。 | 不拿无关热帖凑数，也不把未检索到写成没有发生。 |
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。

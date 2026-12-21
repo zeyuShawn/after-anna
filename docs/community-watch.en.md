@@ -8,6 +8,21 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-21 (Beijing time)
+
+| Community | Posts and noteworthy comments | Assessment |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Checked hot and new listings and visible comments. No verifiable new service announcement or evidence of restoration surfaced. | Previous notices and comments do not change this assessment. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | A [new thread](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) reports a ban of a separate book discussion community. A [comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uf9tr1oc8qt/) cautions that timing alone does not establish a connection. | Community report only; no independent evidence links the ban to the original service. This is not a source-status observation. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new listings lagged; no verifiable development on preservation or source status surfaced. | Incomplete coverage does not mean no new posts. |
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
+
 ### First edition · 2026-12-20 (Beijing time)
 
 | Community | Threads and notable comments | Assessment |
@@ -15,7 +30,3 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 | [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | A [December 16 thread](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/) reposted a notice saying the operators had lost access to their servers. A commenter worried that hard-to-find works might become inaccessible. | [Trade press](https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/) also reported the notice. It does not establish recovery, and the comment does not establish permanent loss. |
 | [r/Piracy](https://www.reddit.com/r/Piracy/) | A [December 16 thread](https://www.reddit.com/r/Piracy/comments/1ymmldn/annas_archive_is_down_now_is_not_the_time_for/) discussed community preservation. [One comment](https://www.reddit.com/r/Piracy/comments/1ymmldn/comment/19u8fjm0ruy75/) noted that an older inventory is a snapshot, not an indication of which copies are available now. | Background, not a new development. Date snapshots and do not present them as live status. |
 | [r/trackers](https://www.reddit.com/r/trackers/) | Checked for relevant recent threads and the outage discussion entry point; the public index did not surface a verifiable new lead. | Omit unrelated threads and distinguish gaps in coverage from an absence of news. |
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.

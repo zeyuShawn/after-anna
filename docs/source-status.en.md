@@ -6,7 +6,7 @@ This is a snapshot from the network running the probe, not a guarantee of access
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-20 06:40:26 UTC from the network running the probe.
+Last checked 2026-12-21 01:39:10 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -20,7 +20,7 @@ Last checked 2026-12-20 06:40:26 UTC from the network running the probe.
 | [Anna’s Archive](https://annas-archive.gl/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
 | [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
 | [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟢 Responded | Page response | Page reachable | Third-party status index mentioned in the reference |
+| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Third-party status index mentioned in the reference |
 | [Open SLUM](https://open-slum.org/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
 | [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Page response | Unrecognized response | Third-party mirror monitor |
 | [Libmirror](https://libmirror.com/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |

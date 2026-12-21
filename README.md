@@ -17,13 +17,13 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 
 <!-- COMMUNITY_WATCH:START -->
 
-### 首期观察 · 2026-12-20（北京时间）
+### 2026-12-21 · 日更观察（北京时间）
 
 | 社区 | 帖子与值得关注的评论 | 判读 |
 | --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | [12 月 16 日热帖](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/)转贴运营方公告，称已无法访问服务器；[评论](https://www.reddit.com/r/Annas_Archive/comments/1ymhmu5/is_it_over/)担心部分难以找到的文献会随服务中断而失去访问途径。 | [行业媒体](https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/)也报道了公告。公告不是恢复证明，评论也不能证明有资料永久丢失。 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 16 日热帖](https://www.reddit.com/r/Piracy/comments/1ymmldn/annas_archive_is_down_now_is_not_the_time_for/)讨论社区保存。[一条评论](https://www.reddit.com/r/Piracy/comments/1ymmldn/comment/19u8fjm0ruy75/)指出：旧清单是历史快照，不能说明当下哪些资料还有可用副本。 | 这是旧帖背景。记录快照时间，但不要把它当作当前状态。 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 检索了近期相关讨论和社区故障汇总入口；公开索引未提供足以核实的新线索。 | 不拿无关热帖凑数，也不把未检索到写成没有发生。 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 查看热门、新帖及可见评论；未检索到可核实的新服务公告或恢复证据。 | 旧公告与评论不改变本期判断。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [本轮新帖](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)称另一个书籍讨论社区被封禁；[有评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uf9tr1oc8qt/)指出，两件事时间接近不足以证明有关。 | 社区线索；未独立核实封禁与原服务的关系，不作为来源状态证据。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 公开热门、新帖索引有滞后；未检索到可核实的档案保存或来源状态新进展。 | 检索不完整，不代表没有新帖。 |
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -33,7 +33,7 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-20 06:40:26 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-21 01:39:10 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -47,7 +47,7 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 | [Anna’s Archive](https://annas-archive.gl/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
 | [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
 | [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟢 有响应 | 页面响应 | 页面可达 | 截图中的第三方监测目录 |
+| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 截图中的第三方监测目录 |
 | [Open SLUM](https://open-slum.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
 | [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 第三方镜像监测 |
 | [Libmirror](https://libmirror.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
