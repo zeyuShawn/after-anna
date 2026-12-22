@@ -8,6 +8,20 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-22 (Beijing time)
+
+| Community | Posts and noteworthy comments | Assessment |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new listings lagged. Indexed discussion still recirculates the previous notice; no verifiable new service announcement surfaced. | All three original domains returned notice pages in this run. No evidence of restoration. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | In [the thread from the previous report](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/), [a follow-up comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19ufszde4zlfn/) suggested checking web archives to establish when a site changed. | Historical snapshots can narrow a timeline but do not establish current status or explain why a change occurred. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | Public listings and search indexes lagged; no verifiable developments on preservation or source status surfaced. | Incomplete coverage does not mean no new posts. |
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-21 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
@@ -15,12 +29,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 | [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Checked hot and new listings and visible comments. No verifiable new service announcement or evidence of restoration surfaced. | Previous notices and comments do not change this assessment. |
 | [r/Piracy](https://www.reddit.com/r/Piracy/) | A [new thread](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) reports a ban of a separate book discussion community. A [comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uf9tr1oc8qt/) cautions that timing alone does not establish a connection. | Community report only; no independent evidence links the ban to the original service. This is not a source-status observation. |
 | [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new listings lagged; no verifiable development on preservation or source status surfaced. | Incomplete coverage does not mean no new posts. |
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 
 ### First edition · 2026-12-20 (Beijing time)
