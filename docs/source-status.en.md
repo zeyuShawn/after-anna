@@ -6,7 +6,7 @@ This is a snapshot from the network running the probe, not a guarantee of access
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-21 23:08:33 UTC from the network running the probe.
+Last checked 2026-12-22 23:11:05 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 

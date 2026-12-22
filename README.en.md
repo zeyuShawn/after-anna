@@ -17,13 +17,15 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- COMMUNITY_WATCH:START -->
 
-### Daily watch · 2026-12-22 (Beijing time)
+### Daily watch · 2026-12-23 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
 | --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new listings lagged. Indexed discussion still recirculates the previous notice; no verifiable new service announcement surfaced. | All three original domains returned notice pages in this run. No evidence of restoration. |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | In [the thread from the previous report](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/), [a follow-up comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19ufszde4zlfn/) suggested checking web archives to establish when a site changed. | Historical snapshots can narrow a timeline but do not establish current status or explain why a change occurred. |
-| [r/trackers](https://www.reddit.com/r/trackers/) | Public listings and search indexes lagged; no verifiable developments on preservation or source status surfaced. | Incomplete coverage does not mean no new posts. |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new listings lagged; indexed discussions mostly revisit the earlier notice. No verifiable new service announcement surfaced. | Incomplete coverage; no evidence of restoration surfaced. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [The existing discussion](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) continues to receive comments, but no verifiable development changes the previous source-status assessment. | An active older thread is not a measurement. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
+
+**Related discussion · [r/technology, December 22](https://www.reddit.com/r/technology/comments/1yqq3qf/meta_allegedly_seeded_82_tb_of_pirated_books_via/)**: Meta's copyright litigation attracted renewed attention. [Public reporting](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) concerns plaintiffs' motions filed from December 16, not a new court ruling. [A comment](https://www.reddit.com/r/technology/comments/1yqq3qf/comment/19uhmimly96ar/) also discusses difficulties identifying rights holders. Accessibility, rights status, and preservation coverage are distinct; litigation reports are not evidence that the original service has returned.
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -33,7 +35,7 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-21 23:08:33 UTC from the network running the probe.
+Last checked 2026-12-22 23:11:05 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
