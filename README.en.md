@@ -17,15 +17,15 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- COMMUNITY_WATCH:START -->
 
-### Daily watch · 2026-12-23 (Beijing time)
+### Daily watch · 2026-12-24 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
 | --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new listings lagged; indexed discussions mostly revisit the earlier notice. No verifiable new service announcement surfaced. | Incomplete coverage; no evidence of restoration surfaced. |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | [The existing discussion](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) continues to receive comments, but no verifiable development changes the previous source-status assessment. | An active older thread is not a measurement. |
-| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new indexes lagged; no verifiable new service announcement surfaced. | Incomplete coverage; all three original domains timed out in this run. This does not independently establish a service-status change. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [The December 20 discussion](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) received further comments on December 23, with no verifiable evidence of restoration. A [December 22 comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uj2udw027np/) also advocated keeping physical copies of important nonfiction works. | Follow-up on an older thread; lawful physical collections and open holdings complement one another. Comments do not establish online service status. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable recent developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
 
-**Related discussion · [r/technology, December 22](https://www.reddit.com/r/technology/comments/1yqq3qf/meta_allegedly_seeded_82_tb_of_pirated_books_via/)**: Meta's copyright litigation attracted renewed attention. [Public reporting](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) concerns plaintiffs' motions filed from December 16, not a new court ruling. [A comment](https://www.reddit.com/r/technology/comments/1yqq3qf/comment/19uhmimly96ar/) also discusses difficulties identifying rights holders. Accessibility, rights status, and preservation coverage are distinct; litigation reports are not evidence that the original service has returned.
+**Collection verification · [Library of Congress / World Digital Library record of Hai guo tu zhi](https://www.loc.gov/item/2021666430/)**: the existing public record presents 59 images of juan one from a National Library of China holding, including the hundred-juan contents. It does not establish full digitization of the hundred juan. The related holding is now documented in the edition-checking page; this is existing collection evidence, not a new announcement.
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -35,7 +35,7 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-22 23:11:05 UTC from the network running the probe.
+Last checked 2026-12-23 23:16:24 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -46,9 +46,9 @@ Last checked 2026-12-22 23:11:05 UTC from the network running the probe.
 | [Z-Library](https://z-library.sk/) | 🔴 Failed | Page response | Connection failed or upstream error | Site search may require login or verification |
 | [WeLib](https://welib.gl/) | 🟢 Responded | Page response | Page reachable | Site search may require verification |
 | [My Anonamouse](https://www.myanonamouse.net/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Membership portal |
-| [Anna’s Archive](https://annas-archive.gl/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive](https://annas-archive.gl/) | 🔴 Failed | Page response | Timed out | Original service domain |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🔴 Failed | Page response | Timed out | Original service domain |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🔴 Failed | Page response | Timed out | Original service domain |
 | [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Third-party status index mentioned in the reference |
 | [Open SLUM](https://open-slum.org/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
 | [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Page response | Unrecognized response | Third-party mirror monitor |
@@ -68,6 +68,8 @@ Last checked 2026-12-22 23:11:05 UTC from the network running the probe.
 | [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Page response | Page reachable | Community discussion |
 
 <!-- SOURCE_STATUS:END -->
+
+**Manual observation (historical report, not the current probe):** On 2026-12-23 at 18:28 Beijing time, a report indicated successful Z-Library sign-in from a particular network. Post-login service functionality was not independently verified; the dots above still reflect only the current automated checks.
 
 [Source check methodology](docs/source-status.en.md) · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
 

@@ -8,6 +8,22 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-24 (Beijing time)
+
+| Community | Posts and noteworthy comments | Assessment |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new indexes lagged; no verifiable new service announcement surfaced. | Incomplete coverage; all three original domains timed out in this run. This does not independently establish a service-status change. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [The December 20 discussion](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) received further comments on December 23, with no verifiable evidence of restoration. A [December 22 comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uj2udw027np/) also advocated keeping physical copies of important nonfiction works. | Follow-up on an older thread; lawful physical collections and open holdings complement one another. Comments do not establish online service status. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable recent developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
+
+**Collection verification · [Library of Congress / World Digital Library record of Hai guo tu zhi](https://www.loc.gov/item/2021666430/)**: the existing public record presents 59 images of juan one from a National Library of China holding, including the hundred-juan contents. It does not establish full digitization of the hundred juan. The related holding is now documented in the edition-checking page; this is existing collection evidence, not a new announcement.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-23 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
@@ -17,12 +33,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 | [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
 
 **Related discussion · [r/technology, December 22](https://www.reddit.com/r/technology/comments/1yqq3qf/meta_allegedly_seeded_82_tb_of_pirated_books_via/)**: Meta's copyright litigation attracted renewed attention. [Public reporting](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) concerns plaintiffs' motions filed from December 16, not a new court ruling. [A comment](https://www.reddit.com/r/technology/comments/1yqq3qf/comment/19uhmimly96ar/) also discusses difficulties identifying rights holders. Accessibility, rights status, and preservation coverage are distinct; litigation reports are not evidence that the original service has returned.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-22 (Beijing time)
 

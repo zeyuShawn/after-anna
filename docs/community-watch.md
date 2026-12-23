@@ -8,6 +8,22 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-24 · 日更观察（北京时间）
+
+| 社区 | 帖子与值得关注的评论 | 判读 |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 公开热门、新帖索引滞后；未检索到可核实的新服务公告。 | 检索不完整；本次原三个域名探测超时，并未独立证实服务状态变化。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 20 日的既有讨论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)仍有 12 月 23 日评论，但没有可核实的新恢复证据。[12 月 22 日评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uj2udw027np/)还提醒保存重要非虚构作品的纸本。 | 旧帖后续交流；合法纸本收藏及开放馆藏可互补，不能由评论推断线上服务状态。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 公开热门与新帖索引滞后；未检索到近期可核实的保存或馆藏状态新进展。 | 检索不完整，不代表没有新帖。 |
+
+**馆藏核对 · [美国国会图书馆 / 世界数字图书馆《海国图志》记录](https://www.loc.gov/item/2021666430/)**：现有公开记录展示国图藏本卷一的 59 幅影像及百卷目录，不能据此认定完整百卷已数字化。已将这一相关藏本补充至版次核对详情；这是现有馆藏证据，不是今日发布公告。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-23 · 日更观察（北京时间）
 
 | 社区 | 帖子与值得关注的评论 | 判读 |
@@ -17,12 +33,6 @@
 | [r/trackers](https://www.reddit.com/r/trackers/) | 热门、新帖公开索引滞后，未检索到可核实的保存或馆藏状态新进展。 | 检索不完整，不代表没有新帖。 |
 
 **延伸观察 · [r/technology 12 月 22 日热帖](https://www.reddit.com/r/technology/comments/1yqq3qf/meta_allegedly_seeded_82_tb_of_pirated_books_via/)**：围绕 Meta 的著作权诉讼再次引发讨论。[公开报道](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)涉及 12 月 16 日起的原告动议，不是法院新的判决；[评论](https://www.reddit.com/r/technology/comments/1yqq3qf/comment/19uhmimly96ar/)也讨论了难以确认权利归属的馆藏。可访问性、权利状态与实际保存覆盖是不同问题，不能由诉讼报道推断原服务恢复。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-22 · 日更观察（北京时间）
 
