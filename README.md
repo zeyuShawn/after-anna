@@ -17,13 +17,15 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 
 <!-- COMMUNITY_WATCH:START -->
 
-### 2026-12-22 · 日更观察（北京时间）
+### 2026-12-23 · 日更观察（北京时间）
 
 | 社区 | 帖子与值得关注的评论 | 判读 |
 | --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 公开热帖、新帖列表有滞后。已索引讨论仍在转述旧公告，未检索到可核实的新服务公告。 | 本期实测三个原域名均为公告页；没有恢复证据。 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | [上期讨论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)里，[一条后续评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19ufszde4zlfn/)建议用网页存档核对站点页面何时变动。 | 历史快照可帮助缩小时间范围，不能验证当前状态，也不能证明变动原因。 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 公开列表和搜索索引有滞后，未检索到可核实的档案保存或来源状态新进展。 | 检索不完整，不代表没有新帖。 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 热门、新帖公开索引滞后；可见讨论仍多为旧公告和后续交流，未检索到可核实的新服务公告。 | 检索不完整，未发现恢复证据。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [既有讨论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)仍有后续评论；未核实到能改变上期来源状态判断的新进展。 | 旧帖仍在更新，但评论不是实测。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 热门、新帖公开索引滞后，未检索到可核实的保存或馆藏状态新进展。 | 检索不完整，不代表没有新帖。 |
+
+**延伸观察 · [r/technology 12 月 22 日热帖](https://www.reddit.com/r/technology/comments/1yqq3qf/meta_allegedly_seeded_82_tb_of_pirated_books_via/)**：围绕 Meta 的著作权诉讼再次引发讨论。[公开报道](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)涉及 12 月 16 日起的原告动议，不是法院新的判决；[评论](https://www.reddit.com/r/technology/comments/1yqq3qf/comment/19uhmimly96ar/)也讨论了难以确认权利归属的馆藏。可访问性、权利状态与实际保存覆盖是不同问题，不能由诉讼报道推断原服务恢复。
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -33,7 +35,7 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-21 23:08:33 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-22 23:11:05 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
