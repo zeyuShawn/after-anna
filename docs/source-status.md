@@ -6,7 +6,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-22 23:11:05 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-23 23:16:24 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -17,9 +17,9 @@
 | [Z-Library](https://z-library.sk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 站内搜索，可能要求登录或验证 |
 | [WeLib](https://welib.gl/) | 🟢 有响应 | 页面响应 | 页面可达 | 站内搜索，可能要求验证 |
 | [My Anonamouse](https://www.myanonamouse.net/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 会员入口 |
-| [Anna’s Archive](https://annas-archive.gl/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
+| [Anna’s Archive](https://annas-archive.gl/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
 | [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 截图中的第三方监测目录 |
 | [Open SLUM](https://open-slum.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
 | [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 第三方镜像监测 |
@@ -39,5 +39,7 @@
 | [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 页面响应 | 页面可达 | 社区讨论 |
 
 <!-- SOURCE_STATUS:END -->
+
+**人工观察（历史反馈，非本次实测）**：2026-12-23 18:28（北京时间）有特定网络可登录 Z-Library 的人工反馈。登录后的服务功能未独立核验；上表圆圈仍只表示本次自动探针的检测结果。
 
 可在本地应用中重新检测。维护者可运行 `python probe.py --refresh-readme` 同步更新中英文详情页和首页状态表。
