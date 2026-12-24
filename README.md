@@ -17,15 +17,15 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 
 <!-- COMMUNITY_WATCH:START -->
 
-### 2026-12-24 · 日更观察（北京时间）
+### 2026-12-25 · 日更观察（北京时间）
 
 | 社区 | 帖子与值得关注的评论 | 判读 |
 | --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 公开热门、新帖索引滞后；未检索到可核实的新服务公告。 | 检索不完整；本次原三个域名探测超时，并未独立证实服务状态变化。 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 20 日的既有讨论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)仍有 12 月 23 日评论，但没有可核实的新恢复证据。[12 月 22 日评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uj2udw027np/)还提醒保存重要非虚构作品的纸本。 | 旧帖后续交流；合法纸本收藏及开放馆藏可互补，不能由评论推断线上服务状态。 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 公开热门与新帖索引滞后；未检索到近期可核实的保存或馆藏状态新进展。 | 检索不完整，不代表没有新帖。 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 本期热门列表出现[冒名站点风险提醒](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/warning_someone_is_repeatedly_replacing_annass/)（检索时显示约一天前）；发帖者称外部百科链接被替换，另有[近期评论](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/comment/19um0ac5ntxlw/)称已注册可疑站点。 | 社区安全线索，非独立鉴定；警惕要求登录或付款的冒名页面，不能凭网页可达或自称官方判断真实性。本次三个原域名均返回公告页；未检索到可核实的原服务恢复公告。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 23 日附近的新讨论](https://www.reddit.com/r/Piracy/comments/1yrjwqb/the_downfall_of_annas_archive_is_fishy/)讨论原服务停止的原因与出版生态。评论中的归因及传闻并无新证据。 | 区分已公开诉讼与未证实的因果推测；不把讨论当作恢复或停止原因的证明。热门、新帖索引仍有滞后。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 本期[热门安全讨论](https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/)转述托管商疑似新的数据泄露通知。 | 尚未独立核验此次通知；也未发现其与本项目或原档案服务有关的证据。新帖索引不完整。 |
 
-**馆藏核对 · [美国国会图书馆 / 世界数字图书馆《海国图志》记录](https://www.loc.gov/item/2021666430/)**：现有公开记录展示国图藏本卷一的 59 幅影像及百卷目录，不能据此认定完整百卷已数字化。已将这一相关藏本补充至版次核对详情；这是现有馆藏证据，不是今日发布公告。
+**安全提示**：对声称原服务重新开放或售卖会员的第三方页面，先核对独立可信的公开公告；不要仅凭社区链接、页面文字或连通性圆圈提供凭据或付款。
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -35,7 +35,7 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-23 23:16:24 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-24 23:10:12 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -46,9 +46,9 @@ Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿
 | [Z-Library](https://z-library.sk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 站内搜索，可能要求登录或验证 |
 | [WeLib](https://welib.gl/) | 🟢 有响应 | 页面响应 | 页面可达 | 站内搜索，可能要求验证 |
 | [My Anonamouse](https://www.myanonamouse.net/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 会员入口 |
-| [Anna’s Archive](https://annas-archive.gl/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
+| [Anna’s Archive](https://annas-archive.gl/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 有响应 | 页面响应 | 返回公告页 | 原服务域名 |
 | [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 截图中的第三方监测目录 |
 | [Open SLUM](https://open-slum.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
 | [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 第三方镜像监测 |

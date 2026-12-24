@@ -8,6 +8,22 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-25 (Beijing time)
+
+| Community | Posts and noteworthy comments | Assessment |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | The current hot listing surfaced an [impersonation warning](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/warning_someone_is_repeatedly_replacing_annass/) (displayed as roughly one day old when retrieved). The post alleges that external encyclopedia links were replaced; a [recent comment](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/comment/19um0ac5ntxlw/) reports registering on a questionable site. | Community security lead, not an independent assessment. Be cautious of impersonation pages requesting sign-in or payment; reachability and claims of official status do not establish authenticity. All three original domains returned notice pages in this run; no verifiable announcement of restored original service surfaced. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | A [discussion around December 23](https://www.reddit.com/r/Piracy/comments/1yrjwqb/the_downfall_of_annas_archive_is_fishy/) addresses the shutdown and publishing ecosystem. Attribution and rumors in the comments lack new evidence. | Distinguish publicly reported litigation from unverified causal speculation. Discussion does not establish restoration or the cause of the shutdown. Hot/new indexes still lag. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | A [security discussion in the current hot listing](https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/) relays an alleged new data-breach notice from a hosting provider. | This notice has not been independently verified; no evidence links it to this project or the original archive service. New-post indexing remains incomplete. |
+
+**Security note:** independently verify credible public announcements before trusting third-party claims of reopening or membership sales. Do not rely on community links, page text, or reachability dots when deciding whether to provide credentials or make payments.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-24 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
@@ -17,12 +33,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 | [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable recent developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
 
 **Collection verification · [Library of Congress / World Digital Library record of Hai guo tu zhi](https://www.loc.gov/item/2021666430/)**: the existing public record presents 59 images of juan one from a National Library of China holding, including the hundred-juan contents. It does not establish full digitization of the hundred juan. The related holding is now documented in the edition-checking page; this is existing collection evidence, not a new announcement.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-23 (Beijing time)
 

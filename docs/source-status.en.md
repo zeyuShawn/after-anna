@@ -6,7 +6,7 @@ This is a snapshot from the network running the probe, not a guarantee of access
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-23 23:16:24 UTC from the network running the probe.
+Last checked 2026-12-24 23:10:12 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -17,9 +17,9 @@ Last checked 2026-12-23 23:16:24 UTC from the network running the probe.
 | [Z-Library](https://z-library.sk/) | 🔴 Failed | Page response | Connection failed or upstream error | Site search may require login or verification |
 | [WeLib](https://welib.gl/) | 🟢 Responded | Page response | Page reachable | Site search may require verification |
 | [My Anonamouse](https://www.myanonamouse.net/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Membership portal |
-| [Anna’s Archive](https://annas-archive.gl/) | 🔴 Failed | Page response | Timed out | Original service domain |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🔴 Failed | Page response | Timed out | Original service domain |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🔴 Failed | Page response | Timed out | Original service domain |
+| [Anna’s Archive](https://annas-archive.gl/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
 | [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Third-party status index mentioned in the reference |
 | [Open SLUM](https://open-slum.org/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
 | [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Page response | Unrecognized response | Third-party mirror monitor |

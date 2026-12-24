@@ -17,15 +17,15 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- COMMUNITY_WATCH:START -->
 
-### Daily watch · 2026-12-24 (Beijing time)
+### Daily watch · 2026-12-25 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
 | --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new indexes lagged; no verifiable new service announcement surfaced. | Incomplete coverage; all three original domains timed out in this run. This does not independently establish a service-status change. |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | [The December 20 discussion](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) received further comments on December 23, with no verifiable evidence of restoration. A [December 22 comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uj2udw027np/) also advocated keeping physical copies of important nonfiction works. | Follow-up on an older thread; lawful physical collections and open holdings complement one another. Comments do not establish online service status. |
-| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable recent developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | The current hot listing surfaced an [impersonation warning](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/warning_someone_is_repeatedly_replacing_annass/) (displayed as roughly one day old when retrieved). The post alleges that external encyclopedia links were replaced; a [recent comment](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/comment/19um0ac5ntxlw/) reports registering on a questionable site. | Community security lead, not an independent assessment. Be cautious of impersonation pages requesting sign-in or payment; reachability and claims of official status do not establish authenticity. All three original domains returned notice pages in this run; no verifiable announcement of restored original service surfaced. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | A [discussion around December 23](https://www.reddit.com/r/Piracy/comments/1yrjwqb/the_downfall_of_annas_archive_is_fishy/) addresses the shutdown and publishing ecosystem. Attribution and rumors in the comments lack new evidence. | Distinguish publicly reported litigation from unverified causal speculation. Discussion does not establish restoration or the cause of the shutdown. Hot/new indexes still lag. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | A [security discussion in the current hot listing](https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/) relays an alleged new data-breach notice from a hosting provider. | This notice has not been independently verified; no evidence links it to this project or the original archive service. New-post indexing remains incomplete. |
 
-**Collection verification · [Library of Congress / World Digital Library record of Hai guo tu zhi](https://www.loc.gov/item/2021666430/)**: the existing public record presents 59 images of juan one from a National Library of China holding, including the hundred-juan contents. It does not establish full digitization of the hundred juan. The related holding is now documented in the edition-checking page; this is existing collection evidence, not a new announcement.
+**Security note:** independently verify credible public announcements before trusting third-party claims of reopening or membership sales. Do not rely on community links, page text, or reachability dots when deciding whether to provide credentials or make payments.
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -35,7 +35,7 @@ Anna’s Rebirth helps volunteers preserve digital archives and readers verify b
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-23 23:16:24 UTC from the network running the probe.
+Last checked 2026-12-24 23:10:12 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -46,9 +46,9 @@ Last checked 2026-12-23 23:16:24 UTC from the network running the probe.
 | [Z-Library](https://z-library.sk/) | 🔴 Failed | Page response | Connection failed or upstream error | Site search may require login or verification |
 | [WeLib](https://welib.gl/) | 🟢 Responded | Page response | Page reachable | Site search may require verification |
 | [My Anonamouse](https://www.myanonamouse.net/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Membership portal |
-| [Anna’s Archive](https://annas-archive.gl/) | 🔴 Failed | Page response | Timed out | Original service domain |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🔴 Failed | Page response | Timed out | Original service domain |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🔴 Failed | Page response | Timed out | Original service domain |
+| [Anna’s Archive](https://annas-archive.gl/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 Responded | Page response | Notice page returned | Original service domain |
 | [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Third-party status index mentioned in the reference |
 | [Open SLUM](https://open-slum.org/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
 | [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Page response | Unrecognized response | Third-party mirror monitor |

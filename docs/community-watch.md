@@ -8,6 +8,22 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-25 · 日更观察（北京时间）
+
+| 社区 | 帖子与值得关注的评论 | 判读 |
+| --- | --- | --- |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 本期热门列表出现[冒名站点风险提醒](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/warning_someone_is_repeatedly_replacing_annass/)（检索时显示约一天前）；发帖者称外部百科链接被替换，另有[近期评论](https://www.reddit.com/r/Annas_Archive/comments/1ys5vqc/comment/19um0ac5ntxlw/)称已注册可疑站点。 | 社区安全线索，非独立鉴定；警惕要求登录或付款的冒名页面，不能凭网页可达或自称官方判断真实性。本次三个原域名均返回公告页；未检索到可核实的原服务恢复公告。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 23 日附近的新讨论](https://www.reddit.com/r/Piracy/comments/1yrjwqb/the_downfall_of_annas_archive_is_fishy/)讨论原服务停止的原因与出版生态。评论中的归因及传闻并无新证据。 | 区分已公开诉讼与未证实的因果推测；不把讨论当作恢复或停止原因的证明。热门、新帖索引仍有滞后。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 本期[热门安全讨论](https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/)转述托管商疑似新的数据泄露通知。 | 尚未独立核验此次通知；也未发现其与本项目或原档案服务有关的证据。新帖索引不完整。 |
+
+**安全提示**：对声称原服务重新开放或售卖会员的第三方页面，先核对独立可信的公开公告；不要仅凭社区链接、页面文字或连通性圆圈提供凭据或付款。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-24 · 日更观察（北京时间）
 
 | 社区 | 帖子与值得关注的评论 | 判读 |
@@ -17,12 +33,6 @@
 | [r/trackers](https://www.reddit.com/r/trackers/) | 公开热门与新帖索引滞后；未检索到近期可核实的保存或馆藏状态新进展。 | 检索不完整，不代表没有新帖。 |
 
 **馆藏核对 · [美国国会图书馆 / 世界数字图书馆《海国图志》记录](https://www.loc.gov/item/2021666430/)**：现有公开记录展示国图藏本卷一的 59 幅影像及百卷目录，不能据此认定完整百卷已数字化。已将这一相关藏本补充至版次核对详情；这是现有馆藏证据，不是今日发布公告。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-23 · 日更观察（北京时间）
 
