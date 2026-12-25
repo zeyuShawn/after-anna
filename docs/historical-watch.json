@@ -1,0 +1,112 @@
+{
+  "legacy": [
+    {
+      "source": "LibGen — .bz",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:26+00:00"
+    },
+    {
+      "source": "LibGen — .vg",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:34+00:00"
+    },
+    {
+      "source": "Z-Library",
+      "state": "failed",
+      "checked_at": "2026-12-25T17:09:27+00:00"
+    },
+    {
+      "source": "WeLib",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:27+00:00"
+    },
+    {
+      "source": "My Anonamouse",
+      "state": "protected",
+      "checked_at": "2026-12-25T17:09:25+00:00"
+    },
+    {
+      "source": "Anna’s Archive",
+      "state": "notice",
+      "checked_at": "2026-12-25T17:09:25+00:00"
+    },
+    {
+      "source": "Anna’s Archive — .pk",
+      "state": "notice",
+      "checked_at": "2026-12-25T17:09:26+00:00"
+    },
+    {
+      "source": "Anna’s Archive — .gd",
+      "state": "notice",
+      "checked_at": "2026-12-25T17:09:26+00:00"
+    },
+    {
+      "source": "Anna’s Archive Mirror Index",
+      "state": "protected",
+      "checked_at": "2026-12-25T17:09:27+00:00"
+    },
+    {
+      "source": "Open SLUM",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:27+00:00"
+    },
+    {
+      "source": "Open SLUM 2.0",
+      "state": "unexpected",
+      "checked_at": "2026-12-25T17:09:30+00:00"
+    },
+    {
+      "source": "Libmirror",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:30+00:00"
+    },
+    {
+      "source": "bence 做种观测",
+      "state": "redirected",
+      "checked_at": "2026-12-25T17:09:30+00:00"
+    },
+    {
+      "source": "bence 历史数据",
+      "state": "unexpected",
+      "checked_at": "2026-12-25T17:09:30+00:00"
+    },
+    {
+      "source": "ATor",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:30+00:00"
+    },
+    {
+      "source": "r/trackers",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:30+00:00"
+    },
+    {
+      "source": "r/Piracy",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:30+00:00"
+    },
+    {
+      "source": "r/Annas_Archive",
+      "state": "page",
+      "checked_at": "2026-12-25T17:09:32+00:00"
+    }
+  ],
+  "save_anna": {
+    "source": "Save Anna",
+    "state": "page",
+    "checked_at": "2026-12-25T17:09:35+00:00",
+    "snapshot": {
+      "total": 25386,
+      "dead": 5165,
+      "critical": 3659,
+      "endangered": 6484,
+      "healthy": 10078,
+      "scrape_time": "2026-12-25T16:10:04Z"
+    }
+  },
+  "manual": {
+    "date": "2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8)",
+    "zh": "🟢 人工反馈：特定网络可访问（此前可登录）",
+    "en": "🟢 Manual report: accessible on a specific network (login previously worked)"
+  }
+}

@@ -108,3 +108,10 @@ ENGLISH_SITE_ROLES = {
     "凭参与图书馆的借阅证查询": "Search and borrowing through participating libraries",
     "社区讨论": "Community discussion",
 }
+
+# Verified public collections, separate from historical service observations.
+import json
+from pathlib import Path
+ARCHIVES = json.loads((Path(__file__).resolve().parent / "docs/archive-catalog.json").read_text(encoding="utf-8"))
+SITES += tuple(Site(a["name"], a["url"], a["category"] + " · " + a["fee"] + " · " + a["format"]) for a in ARCHIVES)
+ENGLISH_SITE_ROLES.update({a["category"] + " · " + a["fee"] + " · " + a["format"]: a["category_en"] + " · " + a["fee_en"] + " · " + a["format_en"] for a in ARCHIVES})

@@ -1,0 +1,233 @@
+[
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Chronicling America",
+    "url": "https://www.loc.gov/collections/chronicling-america/",
+    "fee": "免费",
+    "fee_en": "Free",
+    "format": "历史报纸 PDF、JPEG2000、OCR",
+    "format_en": "Historical newspapers: PDF, JPEG2000, OCR",
+    "evidence": "https://guides.loc.gov/chronicling-america/download-and-view"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "NYS Historic Newspapers",
+    "url": "https://nyshistoricnewspapers.org/",
+    "fee": "免费（可能需注册）",
+    "fee_en": "Free, registration may apply",
+    "format": "纽约州历史报纸 PDF",
+    "format_en": "New York historical newspaper PDFs",
+    "evidence": "https://www.flowermemoriallibrary.org/newspaper-resources/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "British Newspaper Archive",
+    "url": "https://www.britishnewspaperarchive.com/",
+    "fee": "免费专区／付费",
+    "fee_en": "Free collection / paid",
+    "format": "历史报纸；部分订阅或按页，授权下载",
+    "format_en": "Historic newspapers; subscription or pay-per-view, authorized downloads",
+    "evidence": "https://www.britishnewspaperarchive.com/help/articles/35620580162077-what-is-a-british-newspaper-archive-subscription"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Papers Past",
+    "url": "https://paperspast.natlib.govt.nz/",
+    "fee": "免费",
+    "fee_en": "Free",
+    "format": "新西兰报纸、杂志、书信；逐件版权",
+    "format_en": "New Zealand newspapers, magazines and letters; item rights vary",
+    "evidence": "https://paperspast.natlib.govt.nz/help/using-papers-past-material"
+  },
+  {
+    "category": "地图与地理",
+    "category_en": "Maps and geography",
+    "name": "David Rumsey Map Collection",
+    "url": "https://www.davidrumsey.com/",
+    "fee": "免费（许可有条件）",
+    "fee_en": "Free, license conditions",
+    "format": "历史地图 JPG/JP2",
+    "format_en": "Historical maps in JPG/JP2",
+    "evidence": "https://www.davidrumsey.com/about/copyright-and-permissions"
+  },
+  {
+    "category": "博物馆与图像",
+    "category_en": "Museums and images",
+    "name": "Smithsonian Open Access",
+    "url": "https://www.si.edu/openaccess",
+    "fee": "免费",
+    "fee_en": "Free",
+    "format": "CC0 图像、三维模型、数据",
+    "format_en": "CC0 images, 3D models and data",
+    "evidence": "https://www.si.edu/openaccess"
+  },
+  {
+    "category": "博物馆与图像",
+    "category_en": "Museums and images",
+    "name": "The Met Open Access",
+    "url": "https://www.metmuseum.org/hubs/open-access",
+    "fee": "免费",
+    "fee_en": "Free",
+    "format": "CC0 公版作品图像",
+    "format_en": "CC0 public-domain artwork images",
+    "evidence": "https://www.metmuseum.org/hubs/open-access"
+  },
+  {
+    "category": "博物馆与图像",
+    "category_en": "Museums and images",
+    "name": "LACMA Collections",
+    "url": "https://collections.lacma.org/",
+    "fee": "免费公版／部分付费许可",
+    "fee_en": "Free public-domain / paid licensing",
+    "format": "公版图像及部分授权复制",
+    "format_en": "Public-domain images and licensed reproductions",
+    "evidence": "https://www.lacma.org/faq"
+  },
+  {
+    "category": "博物馆与图像",
+    "category_en": "Museums and images",
+    "name": "National Gallery of Art",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "fee": "免费",
+    "fee_en": "Free",
+    "format": "CC0 开放艺术图片",
+    "format_en": "CC0 open artwork images",
+    "evidence": "https://www.nga.gov/artworks/free-images-and-open-access"
+  },
+  {
+    "category": "博物馆与图像",
+    "category_en": "Museums and images",
+    "name": "Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection",
+    "fee": "免费",
+    "fee_en": "Free",
+    "format": "公版与 CC0 高清馆藏",
+    "format_en": "Public-domain and CC0 collection images",
+    "evidence": "https://data.rijksmuseum.nl/about/"
+  },
+  {
+    "category": "公共馆藏与手稿",
+    "category_en": "Libraries and manuscripts",
+    "name": "NYPL Digital Collections",
+    "url": "https://digitalcollections.nypl.org/",
+    "fee": "免费公版（逐件许可）",
+    "fee_en": "Free public-domain, item rights",
+    "format": "图片、手稿、地图；原件著作权逐件核对",
+    "format_en": "Images, manuscripts and maps; verify item rights",
+    "evidence": "https://libguides.nypl.org/c.php?g=1030011&p=7465166"
+  },
+  {
+    "category": "政府与历史档案",
+    "category_en": "Government and historical records",
+    "name": "US National Archives (NARA)",
+    "url": "https://catalog.archives.gov/",
+    "fee": "免费公开数字化资料",
+    "fee_en": "Free digitized public records",
+    "format": "美国政府档案、照片、文件",
+    "format_en": "US government records, photographs and documents",
+    "evidence": "https://www.archives.gov/research/catalog/help/using"
+  },
+  {
+    "category": "政府与历史档案",
+    "category_en": "Government and historical records",
+    "name": "UK National Archives Discovery",
+    "url": "https://discovery.nationalarchives.gov.uk/",
+    "fee": "免费注册／部分付费",
+    "fee_en": "Free registration / paid",
+    "format": "指定数字文件可下载，另有付费复制",
+    "format_en": "Selected digitized files, paid reproduction options",
+    "evidence": "https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/"
+  },
+  {
+    "category": "公共馆藏与手稿",
+    "category_en": "Libraries and manuscripts",
+    "name": "Qatar Digital Library",
+    "url": "https://www.qdl.qa/en",
+    "fee": "免费",
+    "fee_en": "Free",
+    "format": "海湾历史档案、手稿、地图",
+    "format_en": "Gulf historical archives, manuscripts and maps",
+    "evidence": "https://qdl.qa/en/about"
+  },
+  {
+    "category": "公共馆藏与手稿",
+    "category_en": "Libraries and manuscripts",
+    "name": "Digital Library of the Caribbean (dLOC)",
+    "url": "https://www.dloc.com/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "加勒比历史报刊、书籍 PDF",
+    "format_en": "Caribbean historic newspapers and book PDFs",
+    "evidence": "https://dloc.com/AA00040791/00004/downloads"
+  },
+  {
+    "category": "开放学术文献",
+    "category_en": "Open scholarship",
+    "name": "JSTOR",
+    "url": "https://www.jstor.org/",
+    "fee": "开放专区免费／订阅",
+    "fee_en": "Free open collections / subscription",
+    "format": "早期学术期刊与 OA；普通免费阅读不等于下载",
+    "format_en": "Early Journal and OA; free reading does not imply downloads",
+    "evidence": "https://support.jstor.org/hc/en-us/articles/115004681927-Open-Access-Content-Free-Content-on-JSTOR"
+  },
+  {
+    "category": "自然史与科学史",
+    "category_en": "Natural and scientific history",
+    "name": "Biodiversity Heritage Library",
+    "url": "https://www.biodiversitylibrary.org/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "自然史书籍、论文 PDF 与影像",
+    "format_en": "Natural-history books, article PDFs and images",
+    "evidence": "https://about.biodiversitylibrary.org/help/faq/"
+  },
+  {
+    "category": "地图与地理",
+    "category_en": "Maps and geography",
+    "name": "Perry-Castañeda Library Map Collection",
+    "url": "https://maps.lib.utexas.edu/maps/",
+    "fee": "免费（多数公版）",
+    "fee_en": "Free, mostly public-domain",
+    "format": "历史地图扫描；旧馆藏不再更新",
+    "format_en": "Historical map scans; legacy collection no longer updated",
+    "evidence": "https://guides.lib.utexas.edu/maps/faq"
+  },
+  {
+    "category": "公共馆藏与手稿",
+    "category_en": "Libraries and manuscripts",
+    "name": "World Digital Library",
+    "url": "https://www.loc.gov/collections/world-digital-library/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "多语言手稿、地图、古籍文件",
+    "format_en": "Multilingual manuscripts, maps and rare books",
+    "evidence": "https://www.loc.gov/collections/world-digital-library/about-this-collection/rights-and-access/"
+  },
+  {
+    "category": "公共馆藏与手稿",
+    "category_en": "Libraries and manuscripts",
+    "name": "Endangered Archives Programme",
+    "url": "https://eap.bl.uk/",
+    "fee": "免费研究使用",
+    "fee_en": "Free for research",
+    "format": "珍稀档案影像；再传播须核对许可",
+    "format_en": "Rare archival images; redistribution requires rights review",
+    "evidence": "https://eap.bl.uk/tools"
+  },
+  {
+    "category": "历史影音",
+    "category_en": "Historical audiovisual",
+    "name": "National Screening Room",
+    "url": "https://www.loc.gov/collections/national-screening-room/",
+    "fee": "免费观看／部分可下载",
+    "fee_en": "Free viewing / selected downloads",
+    "format": "历史影片，部分公版可下载，逐件核对权利",
+    "format_en": "Historical films; some public-domain downloads, check item rights",
+    "evidence": "https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/"
+  }
+]
