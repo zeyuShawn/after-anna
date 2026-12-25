@@ -13,7 +13,10 @@
 python -m unittest discover -s tests
 python probe.py --refresh-readme
 python probe.py --sync-community
+python docs/reading-build/build.py README.md
 ```
+
+独立阅读页 `docs/index.html` 由 `docs/reading-build/build.py` 基于同一期首页生成，内置样式和筛选功能，可离线阅读，不调用 GitHub 或第三方脚本。来源链接仍需符合各自网站的访问条件。该文件也可部署到任意支持静态 HTML 的合规主机。
 
 ## Architecture and maintenance
 
@@ -25,3 +28,5 @@ python probe.py --sync-community
 - **Monitoring:** `probe.py` checks pages or sample queries and distinguishes page reachability, bibliographic results and restricted access. Both READMEs and detail pages share a dated snapshot.
 - **Catalog search:** local browser → `/api/search` → `adapters.py` → `catalog.py` → edition grouping. Exact ISBN matches require source-supplied identifiers. Some catalog entries are page-monitor-only.
 - **Community watch:** official notices, open collection updates and verifiable commentary are curated separately from measurements.
+
+The standalone reading edition at `docs/index.html` is built from the same README snapshot with `python docs/reading-build/build.py README.md`; it needs no network to display or filter the snapshot. Deploy it on a static host or open the downloaded file locally. External resources have their own access conditions.
