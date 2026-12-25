@@ -6,7 +6,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-25 17:08:41 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-25 23:10:40 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -23,7 +23,7 @@
 | [Library of Congress](https://www.loc.gov/collections/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
 | [Digital Public Library of America](https://dp.la/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
 | [Europeana](https://www.europeana.eu/en) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
-| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [British Library](https://www.bl.uk/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [中国国家图书馆](https://www.nlc.cn/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
@@ -35,7 +35,7 @@
 | [Zenodo](https://zenodo.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 科研数据与成果，访问按记录 |
 | [OpenAlex](https://openalex.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放学术元数据 |
 | [Crossref](https://www.crossref.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 学术元数据与 DOI |
-| [World Bank Open Data](https://data.worldbank.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 开放发展数据 |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放发展数据 |
 | [UN Data](https://data.un.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放统计数据 |
 | [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
@@ -44,7 +44,7 @@
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费专区／付费 · 历史报纸；部分订阅或按页，授权下载 |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 历史报刊 · 免费 · 新西兰报纸、杂志、书信；逐件版权 |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 地图与地理 · 免费（许可有条件） · 历史地图 JPG/JP2 |
-| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
 | [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 未确认 | 页面响应 | 请求受限 | 博物馆与图像 · 免费 · CC0 公版作品图像 |
 | [LACMA Collections](https://collections.lacma.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费公版／部分付费许可 · 公版图像及部分授权复制 |
 | [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 开放艺术图片 |
@@ -60,6 +60,10 @@
 | [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏与手稿 · 免费（逐件许可） · 多语言手稿、地图、古籍文件 |
 | [Endangered Archives Programme](https://eap.bl.uk/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 公共馆藏与手稿 · 免费研究使用 · 珍稀档案影像；再传播须核对许可 |
 | [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史影音 · 免费观看／部分可下载 · 历史影片，部分公版可下载，逐件核对权利 |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费／高分辨率复制付费 · 奥地利历史报纸及期刊；PDF 下载按馆藏条件 |
+| [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费在线馆藏／按需复制付费 · 德语历史报刊扫描及全文检索；已数字化的公版资料按许可下载 |
+| [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 地图与地理 · 免费浏览／部分付费复制 · 历史地图、叠加地图；地理配准视图可保存 JPEG、PNG、PDF；逐件许可 |
+| [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 有响应 | 页面响应 | 页面可达 | 政府与历史档案 · 免费（逐件许可） · 2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载 |
 
 <!-- SOURCE_STATUS:END -->
 
