@@ -16,7 +16,7 @@ Future updates prioritize official service notices, new open collections, catalo
 
 <!-- COMMUNITY_WATCH:END -->
 
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
 
 ## Previous observations
 

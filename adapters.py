@@ -41,7 +41,7 @@ def timestamp():
 
 
 def download(url, limit, timeout):
-    request = Request(url, headers={"User-Agent": "after-anna/0.2 (+https://github.com/zeyuShawn/annas-rebirth)"})
+    request = Request(url, headers={"User-Agent": "after-anna/0.2 (+https://github.com/zeyuShawn/after-anna)"})
     try:
         with build_opener(SameHostRedirect).open(request, timeout=timeout) as response:
             body = response.read(limit + 1)

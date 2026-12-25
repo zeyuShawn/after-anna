@@ -10,7 +10,7 @@
 
 **[Source status ↓](#source-status-monitoring)** · **[Latest updates ↓](#global-knowledge-and-community-watch)** · **[Local catalog search ↓](#cross-source-catalog-search)** · **[Contribute](CONTRIBUTING.md)**
 
-**Independent reading edition:** [Static HTML](docs/index.html) (download and open in a browser, without relying on GitHub; external collections retain their individual connectivity and access conditions).
+**Independent reading edition:** [Online observatory](https://zeyushawn.github.io/after-anna/) · [Static HTML](docs/index.html) (download and open in a browser, without relying on GitHub; external collections retain their individual connectivity and access conditions).
 
 ## Source status monitoring
 
