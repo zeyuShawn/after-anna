@@ -1,5 +1,5 @@
-name: 来源或镜像报告
-description: 报告新目录、镜像入口变化或书目查询异常
+name: 开放知识来源报告
+description: 报告新公共目录、开放知识库入口变化或书目查询异常
 title: "[来源] "
 body:
   - type: dropdown
@@ -8,7 +8,7 @@ body:
       label: 报告类型
       options:
         - 新的独立来源
-        - 已有来源的镜像
+        - 官方来源入口变更
         - 入口失效或查询异常
         - 来源归属待核实
     validations:

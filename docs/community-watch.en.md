@@ -8,6 +8,18 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-25 · Project transition (Beijing time)
+
+Monitoring now covers public libraries, open research and public data worldwide, rather than centering one service. Consult the dated source snapshot for the actual page and sample-query checks.
+
+Future updates prioritize official service notices, new open collections, catalog changes and verifiable community observations. No unverified release is asserted here.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-25 (Beijing time)
 
 | Community | Posts and noteworthy comments | Assessment |
@@ -17,12 +29,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 | [r/trackers](https://www.reddit.com/r/trackers/) | A [security discussion in the current hot listing](https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/) relays an alleged new data-breach notice from a hosting provider. | This notice has not been independently verified; no evidence links it to this project or the original archive service. New-post indexing remains incomplete. |
 
 **Security note:** independently verify credible public announcements before trusting third-party claims of reopening or membership sales. Do not rely on community links, page text, or reachability dots when deciding whether to provide credentials or make payments.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/annas-rebirth/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-24 (Beijing time)
 
