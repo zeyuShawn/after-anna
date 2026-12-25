@@ -10,13 +10,15 @@
 
 **[浏览知识库状态 ↓](#来源状态监测)** · **[最新动态 ↓](#全球知识库动态与社区观察)** · **[本地书目检索 ↓](#跨源书目检索)** · **[参与贡献](CONTRIBUTING.md)**
 
+**[历史档案分类目录](#历史档案分类目录) · [完整分类目录](docs/archive-catalog.md)** · **[历史服务观察](#历史服务观察)** · **[Save Anna 专区](#save-anna--档案保存进展)**
+
 **独立阅读版：** [在线知识库监测站](https://zeyushawn.github.io/after-anna/) · [下载静态 HTML](docs/index.html)（下载后本地浏览器打开，完全不依赖 GitHub；来源站点仍须按各自网络和访问条件访问）。
 
 ## 来源状态监测
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-25 15:10:24 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-25 17:08:41 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -49,10 +51,84 @@
 | [UN Data](https://data.un.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放统计数据 |
 | [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
+| [Chronicling America](https://www.loc.gov/collections/chronicling-america/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费 · 历史报纸 PDF、JPEG2000、OCR |
+| [NYS Historic Newspapers](https://nyshistoricnewspapers.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费（可能需注册） · 纽约州历史报纸 PDF |
+| [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费专区／付费 · 历史报纸；部分订阅或按页，授权下载 |
+| [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 历史报刊 · 免费 · 新西兰报纸、杂志、书信；逐件版权 |
+| [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 地图与地理 · 免费（许可有条件） · 历史地图 JPG/JP2 |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
+| [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 未确认 | 页面响应 | 请求受限 | 博物馆与图像 · 免费 · CC0 公版作品图像 |
+| [LACMA Collections](https://collections.lacma.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费公版／部分付费许可 · 公版图像及部分授权复制 |
+| [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 开放艺术图片 |
+| [Rijksmuseum](https://www.rijksmuseum.nl/en/collection) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · 公版与 CC0 高清馆藏 |
+| [NYPL Digital Collections](https://digitalcollections.nypl.org/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 公共馆藏与手稿 · 免费公版（逐件许可） · 图片、手稿、地图；原件著作权逐件核对 |
+| [US National Archives (NARA)](https://catalog.archives.gov/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 政府与历史档案 · 免费公开数字化资料 · 美国政府档案、照片、文件 |
+| [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 政府与历史档案 · 免费注册／部分付费 · 指定数字文件可下载，另有付费复制 |
+| [Qatar Digital Library](https://www.qdl.qa/en) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏与手稿 · 免费 · 海湾历史档案、手稿、地图 |
+| [Digital Library of the Caribbean (dLOC)](https://www.dloc.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏与手稿 · 免费（逐件许可） · 加勒比历史报刊、书籍 PDF |
+| [JSTOR](https://www.jstor.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放学术文献 · 开放专区免费／订阅 · 早期学术期刊与 OA；普通免费阅读不等于下载 |
+| [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 自然史与科学史 · 免费（逐件许可） · 自然史书籍、论文 PDF 与影像 |
+| [Perry-Castañeda Library Map Collection](https://maps.lib.utexas.edu/maps/) | 🟢 有响应 | 页面响应 | 页面可达 | 地图与地理 · 免费（多数公版） · 历史地图扫描；旧馆藏不再更新 |
+| [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏与手稿 · 免费（逐件许可） · 多语言手稿、地图、古籍文件 |
+| [Endangered Archives Programme](https://eap.bl.uk/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 公共馆藏与手稿 · 免费研究使用 · 珍稀档案影像；再传播须核对许可 |
+| [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史影音 · 免费观看／部分可下载 · 历史影片，部分公版可下载，逐件核对权利 |
 
 <!-- SOURCE_STATUS:END -->
 
 [来源状态详情与检测口径](docs/source-status.md) · [架构与维护](docs/architecture.md)
+
+## 历史服务观察
+
+<!-- LEGACY_WATCH:START -->
+
+历史观察，不是下载目录。自动探测仅代表探测网络；公告页不代表服务恢复。
+
+| 历史服务或观察项目 | 综合判断 | 自动探测 | 人工反馈 |
+| --- | --- | --- | --- |
+| LibGen — .bz | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:26+00:00 | — |
+| LibGen — .vg | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:34+00:00 | — |
+| Z-Library | 🟡 | 🔴 连接失败或上游错误 · 2026-12-25T17:09:27+00:00 | 🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) |
+| WeLib | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:27+00:00 | — |
+| My Anonamouse | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T17:09:25+00:00 | — |
+| Anna’s Archive | 🟢 | 🟢 返回公告页 · 2026-12-25T17:09:25+00:00 | — |
+| Anna’s Archive — .pk | 🟢 | 🟢 返回公告页 · 2026-12-25T17:09:26+00:00 | — |
+| Anna’s Archive — .gd | 🟢 | 🟢 返回公告页 · 2026-12-25T17:09:26+00:00 | — |
+| Anna’s Archive Mirror Index | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T17:09:27+00:00 | — |
+| Open SLUM | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:27+00:00 | — |
+| Open SLUM 2.0 | 🟡 | 🟡 响应无法识别 · 2026-12-25T17:09:30+00:00 | — |
+| Libmirror | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
+| bence 做种观测 | 🟡 | 🟡 跨域跳转 · 2026-12-25T17:09:30+00:00 | — |
+| bence 历史数据 | 🟡 | 🟡 响应无法识别 · 2026-12-25T17:09:30+00:00 | — |
+| ATor | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
+| r/trackers | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
+| r/Piracy | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
+| r/Annas_Archive | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:32+00:00 | — |
+
+人工反馈不是本次独立测试；探测失败不等于全球停服，登录也不等同于所有功能可用。
+
+<!-- LEGACY_WATCH:END -->
+
+## Save Anna · 档案保存进展
+
+[![Save Anna · Community spotlight](docs/assets/save-anna.svg)](https://saveanna.org/)
+
+<!-- SAVE_ANNA:START -->
+
+Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公告。
+
+**[Save Anna](https://saveanna.org/)**
+
+**网站检测** 🟢 页面可达 · 2026-12-25T17:09:35+00:00
+
+**看板数据时间** 2026-12-25T16:10:04Z
+
+| 总计 | 死种 | 濒危 | 风险 | 健康 |
+| ---: | ---: | ---: | ---: | ---: |
+| 25,386 | 5,165 | 3,659 | 6,484 | 10,078 |
+
+第三方公布的聚合种群统计，不是文件数，也不是原站恢复证据；新数据未能核实时保留上一快照的实际时间。
+
+<!-- SAVE_ANNA:END -->
 
 ## 全球知识库动态与社区观察
 
@@ -67,6 +143,86 @@
 <!-- COMMUNITY_WATCH:END -->
 
 [观察历史与筛选口径](docs/community-watch.md)
+
+## 历史档案分类目录
+
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，新增 21 个档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+
+### 历史报刊
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [Chronicling America](https://www.loc.gov/collections/chronicling-america/) | 免费 | 历史报纸 PDF、JPEG2000、OCR | [许可／下载条件](https://guides.loc.gov/chronicling-america/download-and-view) |
+| [NYS Historic Newspapers](https://nyshistoricnewspapers.org/) | 免费（可能需注册） | 纽约州历史报纸 PDF | [许可／下载条件](https://www.flowermemoriallibrary.org/newspaper-resources/) |
+| [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 免费专区／付费 | 历史报纸；部分订阅或按页，授权下载 | [许可／下载条件](https://www.britishnewspaperarchive.com/help/articles/35620580162077-what-is-a-british-newspaper-archive-subscription) |
+| [Papers Past](https://paperspast.natlib.govt.nz/) | 免费 | 新西兰报纸、杂志、书信；逐件版权 | [许可／下载条件](https://paperspast.natlib.govt.nz/help/using-papers-past-material) |
+
+### 地图与地理
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [David Rumsey Map Collection](https://www.davidrumsey.com/) | 免费（许可有条件） | 历史地图 JPG/JP2 | [许可／下载条件](https://www.davidrumsey.com/about/copyright-and-permissions) |
+| [Perry-Castañeda Library Map Collection](https://maps.lib.utexas.edu/maps/) | 免费（多数公版） | 历史地图扫描；旧馆藏不再更新 | [许可／下载条件](https://guides.lib.utexas.edu/maps/faq) |
+
+### 博物馆与图像
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 免费 | CC0 图像、三维模型、数据 | [许可／下载条件](https://www.si.edu/openaccess) |
+| [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 免费 | CC0 公版作品图像 | [许可／下载条件](https://www.metmuseum.org/hubs/open-access) |
+| [LACMA Collections](https://collections.lacma.org/) | 免费公版／部分付费许可 | 公版图像及部分授权复制 | [许可／下载条件](https://www.lacma.org/faq) |
+| [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 免费 | CC0 开放艺术图片 | [许可／下载条件](https://www.nga.gov/artworks/free-images-and-open-access) |
+| [Rijksmuseum](https://www.rijksmuseum.nl/en/collection) | 免费 | 公版与 CC0 高清馆藏 | [许可／下载条件](https://data.rijksmuseum.nl/about/) |
+
+### 公共馆藏与手稿
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [NYPL Digital Collections](https://digitalcollections.nypl.org/) | 免费公版（逐件许可） | 图片、手稿、地图；原件著作权逐件核对 | [许可／下载条件](https://libguides.nypl.org/c.php?g=1030011&p=7465166) |
+| [Qatar Digital Library](https://www.qdl.qa/en) | 免费 | 海湾历史档案、手稿、地图 | [许可／下载条件](https://qdl.qa/en/about) |
+| [Digital Library of the Caribbean (dLOC)](https://www.dloc.com/) | 免费（逐件许可） | 加勒比历史报刊、书籍 PDF | [许可／下载条件](https://dloc.com/AA00040791/00004/downloads) |
+| [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 免费（逐件许可） | 多语言手稿、地图、古籍文件 | [许可／下载条件](https://www.loc.gov/collections/world-digital-library/about-this-collection/rights-and-access/) |
+| [Endangered Archives Programme](https://eap.bl.uk/) | 免费研究使用 | 珍稀档案影像；再传播须核对许可 | [许可／下载条件](https://eap.bl.uk/tools) |
+
+### 政府与历史档案
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [US National Archives (NARA)](https://catalog.archives.gov/) | 免费公开数字化资料 | 美国政府档案、照片、文件 | [许可／下载条件](https://www.archives.gov/research/catalog/help/using) |
+| [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | 免费注册／部分付费 | 指定数字文件可下载，另有付费复制 | [许可／下载条件](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) |
+
+### 开放学术文献
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [JSTOR](https://www.jstor.org/) | 开放专区免费／订阅 | 早期学术期刊与 OA；普通免费阅读不等于下载 | [许可／下载条件](https://support.jstor.org/hc/en-us/articles/115004681927-Open-Access-Content-Free-Content-on-JSTOR) |
+
+### 自然史与科学史
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/) | 免费（逐件许可） | 自然史书籍、论文 PDF 与影像 | [许可／下载条件](https://about.biodiversitylibrary.org/help/faq/) |
+
+### 历史影音
+
+| 馆藏资源 | 收费与访问 | 文件类型及条件 | 官方说明 |
+| --- | --- | --- | --- |
+| [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 免费观看／部分可下载 | 历史影片，部分公版可下载，逐件核对权利 | [许可／下载条件](https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/) |
+
+<details><summary>Reddit 发现线索（不作为版权和下载权限证据）</summary>
+
+- [r/AskHistorians](https://www.reddit.com/r/AskHistorians/comments/fmuzzg) · dLOC / JSTOR
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/1f0njhw) · Chronicling America / local newspapers
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/1gggrd5) · NYS Historic Newspapers
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/1k5hv3e) · British Newspaper Archive / Papers Past
+- [r/Maps](https://www.reddit.com/r/Maps/comments/t7960n) · Historical maps
+- [r/MuseumPros](https://www.reddit.com/r/MuseumPros/comments/n185it) · Museum open collections
+- [r/publicdomain](https://www.reddit.com/r/publicdomain/comments/18oi6r6) · Public-domain artworks
+- [r/DataHoarder](https://www.reddit.com/r/DataHoarder/comments/extitr) · Biodiversity Heritage Library
+- [r/qatar](https://www.reddit.com/r/qatar/comments/1qlj8kz) · Qatar Digital Library
+- [r/Filmmakers](https://www.reddit.com/r/Filmmakers/comments/1ysn8i2/prelinger_archivespublic_domain_and_stuff/) · Historic films (rights vary)
+
+</details>
 
 ## 知识类型与访问方式
 

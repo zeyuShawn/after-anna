@@ -6,7 +6,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-25 15:10:24 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-25 17:08:41 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -39,6 +39,27 @@
 | [UN Data](https://data.un.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放统计数据 |
 | [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
+| [Chronicling America](https://www.loc.gov/collections/chronicling-america/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费 · 历史报纸 PDF、JPEG2000、OCR |
+| [NYS Historic Newspapers](https://nyshistoricnewspapers.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费（可能需注册） · 纽约州历史报纸 PDF |
+| [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费专区／付费 · 历史报纸；部分订阅或按页，授权下载 |
+| [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 历史报刊 · 免费 · 新西兰报纸、杂志、书信；逐件版权 |
+| [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 地图与地理 · 免费（许可有条件） · 历史地图 JPG/JP2 |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
+| [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 未确认 | 页面响应 | 请求受限 | 博物馆与图像 · 免费 · CC0 公版作品图像 |
+| [LACMA Collections](https://collections.lacma.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费公版／部分付费许可 · 公版图像及部分授权复制 |
+| [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 开放艺术图片 |
+| [Rijksmuseum](https://www.rijksmuseum.nl/en/collection) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · 公版与 CC0 高清馆藏 |
+| [NYPL Digital Collections](https://digitalcollections.nypl.org/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 公共馆藏与手稿 · 免费公版（逐件许可） · 图片、手稿、地图；原件著作权逐件核对 |
+| [US National Archives (NARA)](https://catalog.archives.gov/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 政府与历史档案 · 免费公开数字化资料 · 美国政府档案、照片、文件 |
+| [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 政府与历史档案 · 免费注册／部分付费 · 指定数字文件可下载，另有付费复制 |
+| [Qatar Digital Library](https://www.qdl.qa/en) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏与手稿 · 免费 · 海湾历史档案、手稿、地图 |
+| [Digital Library of the Caribbean (dLOC)](https://www.dloc.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏与手稿 · 免费（逐件许可） · 加勒比历史报刊、书籍 PDF |
+| [JSTOR](https://www.jstor.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放学术文献 · 开放专区免费／订阅 · 早期学术期刊与 OA；普通免费阅读不等于下载 |
+| [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 自然史与科学史 · 免费（逐件许可） · 自然史书籍、论文 PDF 与影像 |
+| [Perry-Castañeda Library Map Collection](https://maps.lib.utexas.edu/maps/) | 🟢 有响应 | 页面响应 | 页面可达 | 地图与地理 · 免费（多数公版） · 历史地图扫描；旧馆藏不再更新 |
+| [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏与手稿 · 免费（逐件许可） · 多语言手稿、地图、古籍文件 |
+| [Endangered Archives Programme](https://eap.bl.uk/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 公共馆藏与手稿 · 免费研究使用 · 珍稀档案影像；再传播须核对许可 |
+| [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史影音 · 免费观看／部分可下载 · 历史影片，部分公版可下载，逐件核对权利 |
 
 <!-- SOURCE_STATUS:END -->
 
