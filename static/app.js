@@ -27,11 +27,6 @@ const accessText = {
   transcription: "卷一百转录",
 };
 const matchText = { exact: "目标版本", work: "同一作品", title_author: "同名同作者 · 版次待核", candidate: "待核对" };
-const swarmSeries = [
-  ["healthy_count", "较稳（≥ 3）", "#2e6653"],
-  ["fragile_count", "低做种（1–2）", "#8b5a13"],
-  ["dead_count", "观测为零", "#963c21"],
-];
 const historicalExample = [
   {
     title: "海国图志 · 咸丰二年百卷本", author: "魏源", kind: "exact",
@@ -181,78 +176,4 @@ $("check-sources").addEventListener("click", async () => {
   } finally {
     button.disabled = false;
   }
-});
-
-function drawTrend(points) {
-  const canvas = $("swarm-chart");
-  const width = canvas.clientWidth;
-  const height = canvas.clientHeight;
-  const resolution = window.devicePixelRatio || 1;
-  canvas.width = width * resolution;
-  canvas.height = height * resolution;
-  const context = canvas.getContext("2d");
-  context.scale(resolution, resolution);
-  const margin = 11;
-  const maxValue = Math.max(1, ...points.flatMap((point) => swarmSeries.map(([key]) => point[key])));
-  const times = points.map((point) => new Date(point.ts).getTime());
-  const duration = (times.at(-1) - times[0]) || 1;
-  context.strokeStyle = "#cfc8b8";
-  for (let step = 0; step <= 3; step++) {
-    const y = margin + (height - 2 * margin) * (step / 3);
-    context.beginPath();
-    context.moveTo(margin, y);
-    context.lineTo(width - margin, y);
-    context.stroke();
-  }
-  for (const [key, , color] of swarmSeries) {
-    context.strokeStyle = color;
-    context.fillStyle = color;
-    context.lineWidth = 2;
-    context.beginPath();
-    points.forEach((point, index) => {
-      const x = margin + (width - 2 * margin) * ((times[index] - times[0]) / duration);
-      const y = height - margin - (height - 2 * margin) * (point[key] / maxValue);
-      if (index === 0) context.moveTo(x, y);
-      else context.lineTo(x, y);
-      if (points.length === 1) context.fillRect(x - 2, y - 2, 4, 4);
-    });
-    context.stroke();
-  }
-}
-
-let latestTrend = [];
-$("refresh-swarm").addEventListener("click", async () => {
-  const button = $("refresh-swarm");
-  button.disabled = true;
-  $("swarm-info").textContent = "正在读取做种观测…";
-  try {
-    const response = await fetch("/api/swarm");
-    if (!response.ok) throw new Error("无法读取本地状态接口");
-    const { state, points } = await response.json();
-    if (!points.length) {
-      $("swarm-info").textContent = stateText[state] || "暂无做种观测。";
-      $("swarm-data").hidden = true;
-      latestTrend = [];
-      return;
-    }
-    const latest = points.at(-1);
-    const old = Date.now() - new Date(latest.ts).getTime() > 2 * 60 * 60 * 1000;
-    $("swarm-info").textContent = `${state === "cached" ? "刷新失败 · 上次快照" : old ? "上游数据已超过 2 小时" : "最近观测"} · ${displayTime(latest.ts)}`;
-    $("swarm-metrics").replaceChildren(...swarmSeries.map(([key, label, color]) => {
-      const node = element("div", null, "metric");
-      node.style.color = color;
-      node.append(element("strong", latest[key].toLocaleString("zh-CN")), element("span", label));
-      return node;
-    }));
-    $("swarm-data").hidden = false;
-    latestTrend = points;
-    drawTrend(latestTrend);
-  } catch (error) {
-    $("swarm-info").textContent = `刷新失败。 ${error.message}`;
-  } finally {
-    button.disabled = false;
-  }
-});
-window.addEventListener("resize", () => {
-  if (latestTrend.length) drawTrend(latestTrend);
 });

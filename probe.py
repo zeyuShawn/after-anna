@@ -1,12 +1,9 @@
-"""Local Archive Probe web app."""
+"""after-anna: public knowledge source monitoring and bibliographic search."""
 
 import argparse
 import json
 import re
-import sqlite3
 from concurrent.futures import ThreadPoolExecutor, wait
-from contextlib import closing
-from datetime import datetime, timezone
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -14,12 +11,11 @@ from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
 
-from adapters import UpstreamError, fetch, read_json, run_query, timestamp
+from adapters import UpstreamError, fetch, run_query, timestamp
 from catalog import group_hits, isbn13
 from sites import ENGLISH_SITE_NAMES, ENGLISH_SITE_ROLES, ENGLISH_STATE_LABELS, SITES, STATE_LABELS
 
 ROOT = Path(__file__).resolve().parent
-STATUS_URL = "https://aa.bence.gay/api/history?range=24h"
 WORKERS = 6
 SEARCH_POOL = ThreadPoolExecutor(max_workers=10, thread_name_prefix="catalog")
 STATIC = {
@@ -46,14 +42,7 @@ def check_entrance(source, host, url=None):
 
 def check_site(site):
     host = urlsplit(site.url).hostname
-    if site.adapter == "swarm":
-        method = "data"
-        try:
-            points = parse_swarm(fetch(STATUS_URL))
-            result = {"state": "data", "endpoint": host, "checked_at": timestamp(), "count": len(points)}
-        except UpstreamError as error:
-            result = {"state": error.state, "endpoint": host, "checked_at": timestamp(), "count": 0}
-    elif site.adapter:
+    if site.adapter:
         method = "search"
         result, _ = run_query(site, site.sample)
     else:
@@ -78,7 +67,7 @@ def query_batch(sites, query, code, seconds):
         if task in done:
             results.append(task.result())
         else:
-            label = "LibGen" if site.adapter == "libgen" else site.name
+            label = site.name
             results.append(({"source": label, "endpoint": urlsplit(site.url).hostname,
                              "state": "timeout", "checked_at": timestamp(), "count": 0}, []))
     return results
@@ -181,8 +170,8 @@ def write_status_table(path, observations, *, language="zh"):
 
 def search(query):
     code = isbn13(query)
-    isbn_adapters = {"libgen", "open_library", "internet_archive"}
-    searchable = [site for site in SITES if site.adapter and site.adapter != "swarm"]
+    isbn_adapters = {"open_library", "internet_archive"}
+    searchable = [site for site in SITES if site.adapter]
     primary = [site for site in searchable if not code or site.adapter in isbn_adapters]
     secondary = [site for site in searchable if code and site.adapter not in isbn_adapters]
     outcomes = query_batch(primary, query, code, seconds=15)
@@ -204,55 +193,7 @@ def search(query):
             "observations": [observation for observation, _ in outcomes]}
 
 
-def parse_swarm(body):
-    data = read_json(body)
-    if not isinstance(data.get("points"), list):
-        raise UpstreamError("unexpected")
-    keys = ("healthy_count", "fragile_count", "dead_count")
-    points = []
-    for point in data["points"]:
-        if not isinstance(point, dict):
-            continue
-        if not all(type(point.get(key)) is int and point[key] >= 0 for key in keys):
-            continue
-        try:
-            time = datetime.fromisoformat(str(point.get("ts")).replace("Z", "+00:00"))
-            if time.tzinfo is None:
-                continue
-        except ValueError:
-            continue
-        points.append({"ts": time.astimezone(timezone.utc).isoformat(), **{key: point[key] for key in keys}})
-    if not points:
-        raise UpstreamError("unexpected")
-    return sorted(points, key=lambda point: point["ts"])[-96:]
-
-
-def swarm_status(db_path):
-    try:
-        points = parse_swarm(fetch(STATUS_URL))
-        state = "live"
-    except UpstreamError as error:
-        points = []
-        state = error.state
-    db_path.parent.mkdir(parents=True, exist_ok=True)
-    with closing(sqlite3.connect(db_path)) as db, db:
-        db.execute("CREATE TABLE IF NOT EXISTS status_snapshot (id INTEGER PRIMARY KEY, points TEXT NOT NULL, last_at TEXT NOT NULL)")
-        if points:
-            db.execute(
-                "INSERT INTO status_snapshot VALUES (1, ?, ?) "
-                "ON CONFLICT(id) DO UPDATE SET points=excluded.points, last_at=excluded.last_at "
-                "WHERE excluded.last_at >= status_snapshot.last_at",
-                (json.dumps(points), points[-1]["ts"]),
-            )
-        saved = db.execute("SELECT points, last_at FROM status_snapshot WHERE id=1").fetchone()
-    if saved and (not points or saved[1] > points[-1]["ts"]):
-        return {"points": json.loads(saved[0]), "state": "cached"}
-    return {"points": points, "state": state}
-
-
 class Handler(BaseHTTPRequestHandler):
-    db_path = ROOT / ".archive-probe" / "status.db"
-
     def log_message(self, format, *args):
         return
 
@@ -283,8 +224,6 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_json(HTTPStatus.BAD_REQUEST, {"error": "请输入 1 至 160 个字符的书名、作者或 ISBN。"})
             else:
                 self.send_json(HTTPStatus.OK, search(query))
-        elif url.path == "/api/swarm":
-            self.send_json(HTTPStatus.OK, swarm_status(self.db_path))
         elif url.path == "/api/sources":
             self.send_json(HTTPStatus.OK, {"observations": check_sources()})
         else:
@@ -292,7 +231,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="启动 Anna’s Rebirth 本地查询")
+    parser = argparse.ArgumentParser(description="启动 after-anna 本地查询")
     parser.add_argument("--port", type=int, default=8765)
     updates = parser.add_mutually_exclusive_group()
     updates.add_argument("--refresh-readme", action="store_true", help="检测公开来源并同步中英文首页与详情页的状态表")
@@ -314,10 +253,13 @@ def main():
                    for lang, path, original in originals]
         for path, updated in updates:
             path.write_text(updated, encoding="utf-8", newline="\n")
+        (ROOT / "docs" / "source-status.json").write_text(
+            json.dumps(observations, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
         print(json.dumps(observations, ensure_ascii=False))
         return
     with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
-        print(f"Anna's Rebirth http://127.0.0.1:{server.server_port}", flush=True)
+        print(f"after-anna http://127.0.0.1:{server.server_port}", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

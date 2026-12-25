@@ -7,7 +7,7 @@ from unittest.mock import patch
 import adapters
 import catalog
 import probe
-from sites import Site
+from sites import Site, SITES
 
 
 EDITION_HTML = """
@@ -25,6 +25,13 @@ GUTENBERG_FEED = """<feed xmlns="http://www.w3.org/2005/Atom">
 
 
 class SourceTests(unittest.TestCase):
+    def test_current_registry_is_open_knowledge_focused(self):
+        self.assertGreaterEqual(len(SITES), 25)
+        self.assertEqual(len({site.url for site in SITES}), len(SITES))
+        self.assertTrue(all(site.url.startswith("https://") for site in SITES))
+        self.assertEqual({site.adapter for site in SITES if site.adapter},
+                         {"open_library", "internet_archive", "gutenberg", "standard", "librivox"})
+
     def test_libgen_returns_the_edition_and_its_own_isbns(self):
         result, = adapters.parse_libgen(EDITION_HTML, "libgen.bz")
         self.assertEqual(result["record_id"], "101")
@@ -55,14 +62,10 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(catalog.isbn13("９７８０１４１４３９５１８"), "9780141439518")
         self.assertIsNone(catalog.isbn13("9780141439519"))
 
-    def test_search_distinguishes_mirror_failure_and_same_work(self):
+    def test_search_distinguishes_source_failure_and_same_work(self):
         def respond(url):
-            if "libgen.bz" in url:
-                return EDITION_HTML
-            if "libgen.vg" in url:
-                raise adapters.UpstreamError("timeout")
             if "archive.org/advancedsearch" in url:
-                return '{"response":{"docs":[]}}'
+                raise adapters.UpstreamError("timeout")
             if "/api/volumes/brief/" in url:
                 return '{"items":[]}'
             if "openlibrary.org" in url:
@@ -78,24 +81,13 @@ class SourceTests(unittest.TestCase):
         with patch("adapters.fetch", side_effect=respond):
             result = probe.search("9780141439518")
         exact, related = result["groups"]
-        self.assertEqual((exact["kind"], related["kind"]), ("exact", "work"))
-        self.assertEqual([item["source"] for item in exact["entries"]], ["LibGen", "Open Library"])
+        self.assertEqual((exact["kind"], related["kind"]), ("exact", "candidate"))
+        self.assertEqual([item["source"] for item in exact["entries"]], ["Open Library"])
         by_host = {item["endpoint"]: item for item in result["observations"]}
-        self.assertEqual(by_host["libgen.vg"]["state"], "timeout")
+        self.assertEqual(by_host["archive.org"]["state"], "timeout")
         self.assertEqual(by_host["openlibrary.org"]["exact_count"], 1)
         self.assertTrue(by_host["gutenberg.org"]["title_fallback"])
-
-    def test_swarm_falls_back_to_previous_snapshot(self):
-        with TemporaryDirectory() as directory:
-            path = Path(directory) / "status.db"
-            with patch("probe.fetch", return_value=SWARM_JSON):
-                first = probe.swarm_status(path)
-            with patch("probe.fetch", side_effect=adapters.UpstreamError("timeout")):
-                second = probe.swarm_status(path)
-        self.assertEqual(first["state"], "live")
-        self.assertEqual(second["state"], "cached")
-        self.assertEqual(first["points"], second["points"])
-        self.assertEqual(second["points"][0]["dead_count"], 0)
+        self.assertFalse(any("libgen" in key for key in by_host))
 
     def test_title_and_author_group_preserves_edition_evidence(self):
         row, = adapters.parse_libgen(EDITION_HTML, "libgen.bz")

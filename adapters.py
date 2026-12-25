@@ -41,7 +41,7 @@ def timestamp():
 
 
 def download(url, limit, timeout):
-    request = Request(url, headers={"User-Agent": "AnnasRebirth/0.1 (+https://github.com/zeyuShawn/annas-rebirth)"})
+    request = Request(url, headers={"User-Agent": "after-anna/0.2 (+https://github.com/zeyuShawn/annas-rebirth)"})
     try:
         with build_opener(SameHostRedirect).open(request, timeout=timeout) as response:
             body = response.read(limit + 1)
@@ -399,14 +399,13 @@ def observe(source, endpoint, loader):
 def run_query(site, query, code=None):
     host = urlsplit(site.url).hostname
     handlers = {
-        "libgen": partial(libgen, host, code or query),
         "open_library": partial(open_library, query, code),
         "internet_archive": partial(internet_archive, query, code),
         "gutenberg": partial(gutenberg, query),
         "standard": partial(standard_ebooks, query),
         "librivox": partial(librivox, query),
     }
-    label = "LibGen" if site.adapter == "libgen" else site.name
+    label = site.name
     observation, entries = observe(label, host, handlers[site.adapter])
     if entries and site.adapter in ("gutenberg", "librivox"):
         observation["endpoint"] = entries[0]["endpoint"]

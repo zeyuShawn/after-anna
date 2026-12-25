@@ -3,26 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="同时查询多个书库与镜像，快速核对史料版本和可读内容。">
-  <title>Anna’s Rebirth · 跨源查询</title>
+  <meta name="description" content="全球开放知识库的状态监测与书目检索。">
+  <title>after-anna · 跨源查询</title>
   <link rel="stylesheet" href="/style.css">
   <script defer src="/app.js"></script>
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="/" aria-label="Anna’s Rebirth 首页">Anna’s Rebirth</a>
+    <a class="brand" href="/" aria-label="after-anna 首页">after-anna</a>
     <nav aria-label="页面导航">
       <a href="#search">检索</a>
-      <a href="#mirror-status">入口状态</a>
-      <a href="#preservation">保存状态</a>
+      <a href="#mirror-status">知识库状态</a>
       <a href="https://github.com/zeyuShawn/annas-rebirth">GitHub ↗</a>
     </nav>
   </header>
   <main>
     <section class="hero" id="search" aria-labelledby="headline">
       <div class="hero-intro">
-        <h1 id="headline">找一份史料，<br>哪站有这一版？</h1>
-        <p class="lead">同时查询多个书库和镜像，核对版次。查看每条记录是可读、可借、有声版本，还是只有书目。</p>
+        <h1 id="headline">知识没有终点。<br>让检索持续发生。</h1>
+        <p class="lead">同时检索公开书目，核对版次。查看每条记录是可读、可借、有声版本，还是只有书目。</p>
       </div>
       <form id="search-form" class="search-form">
         <label for="query">书名、作者或 ISBN</label>
@@ -48,29 +47,16 @@
     </section>
     <section class="preservation source-status" id="mirror-status" aria-labelledby="mirror-title">
       <div>
-        <h2 id="mirror-title">入口状态</h2>
+        <h2 id="mirror-title">知识库状态</h2>
         <p>自动查询入口用固定样例验证。其他来源检查首页或目录页是否响应。</p>
       </div>
-      <button class="secondary" id="check-sources" type="button">检查入口</button>
+      <button class="secondary" id="check-sources" type="button">检查来源</button>
       <p id="mirror-info" role="status" aria-live="polite"></p>
       <ul id="mirror-list" class="observations" hidden></ul>
     </section>
-    <section class="preservation" id="preservation" aria-labelledby="preservation-title">
-      <div>
-        <h2 id="preservation-title">保存状态</h2>
-        <p>查看 Anna’s Archive 种子集合近 24 小时的做种观测。</p>
-      </div>
-      <button class="secondary" id="refresh-swarm" type="button">读取状态</button>
-      <p id="swarm-info" role="status" aria-live="polite"></p>
-      <div id="swarm-data" hidden>
-        <div id="swarm-metrics" class="metrics"></div>
-        <canvas id="swarm-chart" role="img" aria-label="近 24 小时按做种数分组的种子数量趋势"></canvas>
-        <p class="muted">观测为零表示该数据源当时未看到完整做种者。统计单位为种子集合中的种子条目。</p>
-      </div>
-    </section>
   </main>
   <footer>
-    <span>Anna’s Rebirth</span>
+    <span>after-anna</span>
     <a href="https://github.com/zeyuShawn/annas-rebirth/blob/main/CONTRIBUTING.md">一起维护 ↗</a>
   </footer>
 </body>

@@ -1,95 +1,81 @@
 <h1 align="center">
-  <img src="docs/assets/hero-zh.png" width="880" alt="Anna’s Rebirth · 安娜的档案保存与跨源查询">
+  <img src="docs/assets/hero-zh.svg" width="880" alt="after-anna · 全球开放知识库监测">
 </h1>
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
-Anna’s Rebirth 是一个数字档案保存与书目核对项目，帮助志愿者参与保存，也帮助读者从多个来源确认所查书籍的版次和馆藏。
+> **人永远有检索知识的需求。** 知识不应依赖任何一个平台的存续。
 
-## 快速入口
+**after-anna** 是面向全球的开放知识库监测项目，持续关注公共图书馆、数字档案、开放获取论文、开放学术元数据和公共数据平台的可用状态、馆藏与服务变化。我们记录知识在哪里、如何合法获取、是否仍可检索，不托管第三方内容。
 
-- **[参与数字档案保存](docs/anna-archive-seeding.md)**：查看保存指南，按可用硬盘空间选择任务，或提交需要核实的来源线索。
-- **[查找书目并核对版次](#查询资料与镜像)**：在本地工具输入书名或 ISBN，对照多家馆藏的书目记录；也可以先看[《海国图志》版次示例](#版次示例海国图志)。
-
-**每日监测：** 下方的 [来源状态监测](#来源状态监测)记录站点连通性、样例检索和数据接口的实测结果；[Reddit 热帖扫描](#reddit-热帖扫描)汇总三个社区的相关帖子与代表性评论。社区消息与实测结论分开记录。另设 [Save Anna 项目专区](#save-anna--档案保存进展)，展示该项目的看板快照。
-
-## Reddit 热帖扫描
-
-<!-- COMMUNITY_WATCH:START -->
-
-### 2026-12-24 · 日更观察（北京时间）
-
-| 社区 | 帖子与值得关注的评论 | 判读 |
-| --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 公开热门、新帖索引滞后；未检索到可核实的新服务公告。 | 检索不完整；本次原三个域名探测超时，并未独立证实服务状态变化。 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | [12 月 20 日的既有讨论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/)仍有 12 月 23 日评论，但没有可核实的新恢复证据。[12 月 22 日评论](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uj2udw027np/)还提醒保存重要非虚构作品的纸本。 | 旧帖后续交流；合法纸本收藏及开放馆藏可互补，不能由评论推断线上服务状态。 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 公开热门与新帖索引滞后；未检索到近期可核实的保存或馆藏状态新进展。 | 检索不完整，不代表没有新帖。 |
-
-**馆藏核对 · [美国国会图书馆 / 世界数字图书馆《海国图志》记录](https://www.loc.gov/item/2021666430/)**：现有公开记录展示国图藏本卷一的 59 幅影像及百卷目录，不能据此认定完整百卷已数字化。已将这一相关藏本补充至版次核对详情；这是现有馆藏证据，不是今日发布公告。
-
-<!-- COMMUNITY_WATCH:END -->
-
-[社区观察与筛选口径](docs/community-watch.md)
+**[浏览知识库状态 ↓](#来源状态监测)** · **[最新动态 ↓](#全球知识库动态与社区观察)** · **[本地书目检索 ↓](#跨源书目检索)** · **[参与贡献](CONTRIBUTING.md)**
 
 ## 来源状态监测
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-23 23:16:24 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-25 15:10:24 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
 | 来源 | 连通性 | 检测方式 | 实测状态 | 用途 |
 | --- | --- | --- | --- | --- |
-| [LibGen — .bz](https://libgen.bz/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 书目记录 |
-| [LibGen — .vg](https://libgen.vg/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 书目记录 |
-| [Z-Library](https://z-library.sk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 站内搜索，可能要求登录或验证 |
-| [WeLib](https://welib.gl/) | 🟢 有响应 | 页面响应 | 页面可达 | 站内搜索，可能要求验证 |
-| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 会员入口 |
-| [Anna’s Archive](https://annas-archive.gl/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🔴 检测失败 | 页面响应 | 超时 | 原服务域名 |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 截图中的第三方监测目录 |
-| [Open SLUM](https://open-slum.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
-| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 第三方镜像监测 |
-| [Libmirror](https://libmirror.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 第三方镜像监测 |
-| [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
-| [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
-| [Project Gutenberg](https://www.gutenberg.org/) | 🟢 有响应 | 样例检索 | 样例查询成功（3 条） | 开放电子书 |
-| [LibriVox](https://librivox.org/) | 🟢 有响应 | 样例检索（archive.org · LibriVox 馆藏） | 样例查询成功（8 条） | 有声书，兼用 Internet Archive 的 LibriVox 馆藏 |
-| [Standard Ebooks](https://standardebooks.org/ebooks) | 🟢 有响应 | 样例检索 | 样例查询成功（1 条） | 开放电子书 |
+| [Project Gutenberg](https://www.gutenberg.org/) | 🟢 有响应 | 样例检索 | 样例查询成功（3 条） | 公版与开放电子书 |
+| [LibriVox](https://librivox.org/) | 🟢 有响应 | 样例检索（archive.org · LibriVox 馆藏） | 样例查询成功（8 条） | 公版有声书 |
+| [Standard Ebooks](https://standardebooks.org/ebooks) | 🟢 有响应 | 样例检索 | 样例查询成功（1 条） | 公版电子书 |
 | [Internet Archive](https://archive.org/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 数字馆藏与借阅 |
 | [Open Library](https://openlibrary.org/) | 🟢 有响应 | 样例检索 | 样例查询成功（8 条） | 书目、部分阅读与借阅 |
-| [bence 做种观测](https://aa.bence.gay/) | 🟡 未确认 | 页面响应 | 跨域跳转 | 种子群观测与清单 |
-| [bence 历史数据](https://aa.bence.gay/api/history?range=24h) | 🟢 有响应 | 数据接口 | 数据接口可用（96 个观测点） | 种子群历史统计 |
-| [ATor](https://project-elyx.github.io/ATor/) | 🟢 有响应 | 页面响应 | 页面可达 | 按空间筛选种子及种子群观测 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 页面响应 | 页面可达 | 社区讨论 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 页面响应 | 页面可达 | 社区讨论 |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 页面响应 | 页面可达 | 社区讨论 |
+| [Wikisource](https://wikisource.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放文本 |
+| [Wikimedia Commons](https://commons.wikimedia.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放许可与公版数字资源 |
+| [HathiTrust](https://www.hathitrust.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 数字馆藏，访问按权限 |
+| [Library of Congress](https://www.loc.gov/collections/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
+| [Digital Public Library of America](https://dp.la/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
+| [Europeana](https://www.europeana.eu/en) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
+| [British Library](https://www.bl.uk/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
+| [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
+| [中国国家图书馆](https://www.nlc.cn/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
+| [国家哲学社会科学文献中心](https://www.ncpssd.cn/) | 🟢 有响应 | 页面响应 | 页面可达 | 学术文献，部分需注册 |
+| [National Library of Australia · Trove](https://trove.nla.gov.au/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏联合发现 |
+| [arXiv](https://arxiv.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放科研预印本 |
+| [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) | 🟢 有响应 | 页面响应 | 页面可达 | 科研全文，许可因文章而异 |
+| [DOAJ](https://doaj.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 开放获取期刊目录 |
+| [Zenodo](https://zenodo.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 科研数据与成果，访问按记录 |
+| [OpenAlex](https://openalex.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放学术元数据 |
+| [Crossref](https://www.crossref.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 学术元数据与 DOI |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 开放发展数据 |
+| [UN Data](https://data.un.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放统计数据 |
+| [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
+| [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
 
 <!-- SOURCE_STATUS:END -->
 
-**人工观察（历史反馈，非本次实测）**：2026-12-23 18:28（北京时间）有特定网络可登录 Z-Library 的人工反馈。登录后的服务功能未独立核验；上表圆圈仍只表示本次自动探针的检测结果。
+[来源状态详情与检测口径](docs/source-status.md) · [架构与维护](docs/architecture.md)
 
-[检测口径](docs/source-status.md) · [架构与维护](docs/architecture.md)
+## 全球知识库动态与社区观察
 
-## Save Anna · 档案保存进展
+<!-- COMMUNITY_WATCH:START -->
 
-[![Save Anna 社区项目专题](docs/assets/save-anna.svg)](https://saveanna.org/)
+### 2026-12-25 · 项目升级（北京时间）
 
-Save Anna 是一个社区发起的档案保存看板，基于 ATor 汇总种群健康状况。这是独立社区项目，不是 Anna’s Rebirth 或 Anna’s Archive 的官方服务。
+本期将监测范围扩展至全球公共图书馆、开放获取科研与公开数据；原单一站点讨论不再作为首页主线。新来源的实际连通性、样例查询结果见当次来源状态快照。
 
-**[前往 Save Anna 看板 ↗](https://saveanna.org/)** · [ATor 工具](https://github.com/Project-ELYX/ATor)
+下一期重点关注各馆官方公告、开放馆藏发布、目录变更与可靠的社区反馈。此处不宣称有未经核实的新发布。
 
-**网站状态**　🟢 看板页面有响应 · 2026-12-21 16:30（北京时间）实测
+<!-- COMMUNITY_WATCH:END -->
 
-**看板快照**　2026-12-21 16:10（北京时间） · [Save Anna 公开统计](https://saveanna.org/)
+[观察历史与筛选口径](docs/community-watch.md)
 
-| 总计 | 死种 | 濒危 | 勉强 | 健康 |
-| ---: | ---: | ---: | ---: | ---: |
-| **25,386** | 6,343 | 2,789 | 10,024 | 6,230 |
+## 知识类型与访问方式
 
-这是 Save Anna 按其口径公布的种群数量，不是文件数，也不表示 Anna’s Archive 原站已恢复。此处不是实时数据，最新状态以项目看板为准。
+| 知识资源 | 关注内容 |
+| --- | --- |
+| 图书与有声书 | 公版、开放许可作品，书目核对、公共借阅条件 |
+| 图书馆与数字档案 | 公开目录、数字化馆藏、文化遗产与版本证据 |
+| 科研成果 | 开放获取期刊、预印本、科研仓储和学术元数据 |
+| 公共数据 | 公开统计数据和可复用的开放数据 |
+
+目录可检索不等于全文开放；部分服务需要借阅证或注册，开放许可也因具体记录而异。所有检测均有时间与网络范围。
 
 ## 版次示例：《海国图志》
 
@@ -103,33 +89,26 @@ Save Anna 是一个社区发起的档案保存看板，基于 ATor 汇总种群�
 
 **另一个版次：** [中央研究院著录的 1847 年六十卷本](https://ccts.sinica.edu.tw/catalog/detail.php?num=0015)。同名不等于同版。
 
-## 查询资料与镜像
 
-输入**书名或 ISBN**，即可并排查看来源返回的逐条记录。ISBN 命中以来源明确返回的 ISBN 为依据。结果显示可读、可尝试借阅、有声版本或阅读待核。有些来源会在 ISBN 查询后按题名补查，返回的其他版本会单独标明。
+## 跨源书目检索
 
-用 Python 3.10 或更高版本，在仓库目录运行以下命令。
+输入书名或 ISBN 并排核对自动接入的公开书目；结果区分可读、可借、有声版本及阅读未核实。其他监测来源目前仅检查页面响应，不代表全文或检索功能已经测通。
+
+使用 Python 3.10+，在项目目录运行：
 
 ```sh
 python -m pip install -r requirements.txt
 python probe.py
 ```
 
-打开[本地查询界面](http://127.0.0.1:8765)。试搜 `The Federalist Papers`，再输入 `9780451528810` 核对 Signet 版。查询会使用运行电脑的网络。单个来源超时会单独标记，已返回的结果仍可查看。
+打开[本地查询界面](http://127.0.0.1:8765)，试搜 `The Federalist Papers` 或 `9780451528810`。查询使用运行电脑的网络。
 
 ## 贡献者与贡献
 
-| 贡献者 | 已公开的贡献 |
-| --- | --- |
-| [@zeyuShawn](https://github.com/zeyuShawn) | 发起项目，提供中文做种教程线索。[发布做种资源索引](docs/anna-archive-seeding.md) · [建立贡献指南与提报模板](https://github.com/zeyuShawn/annas-rebirth/commit/523fcd94af7f23ea52895a619deb53208bb5735c) · [补充《海国图志》版次示例](https://github.com/zeyuShawn/annas-rebirth/commit/55c80896679a8431bb253bb470cc61f60fe3b224) · [实现跨源查询与站点检测](probe.py) |
+<img src="docs/assets/participation-zh.svg" width="880" alt="after-anna · 发现来源、核对证据、反馈更新">
 
-中文做种视频由西洲制作，链接和核验说明见[教程索引](docs/anna-archive-seeding.md#中文教程)。
-
-[社区提交的 Issues](https://github.com/zeyuShawn/annas-rebirth/issues) · [Pull Requests](https://github.com/zeyuShawn/annas-rebirth/pulls) · [GitHub 提交贡献者](https://github.com/zeyuShawn/annas-rebirth/graphs/contributors)
-
-## 一起维护
-
-发现了新的教程或可靠来源，可以提交[来源报告](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml)。发现同名作品、译本或版次被混淆，可以提交[版本匹配报告](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=match-report.yml)。想直接改文档或贡献代码，请看[贡献指南](CONTRIBUTING.md)。
+由 [@zeyuShawn](https://github.com/zeyuShawn) 发起。欢迎提交公共知识来源、馆藏核验和改进建议。[贡献指南](CONTRIBUTING.md) · [项目缘起与数字知识保存](docs/anna-archive-seeding.md)。
 
 ## 许可证
 
-项目代码采用 [MIT 许可证](LICENSE)。第三方来源的书目数据和内容适用各来源的许可。
+项目代码采用 [MIT 许可证](LICENSE)。第三方书目及内容适用各来源的许可。

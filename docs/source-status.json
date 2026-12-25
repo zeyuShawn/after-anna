@@ -1,0 +1,272 @@
+[
+  {
+    "source": "Project Gutenberg",
+    "endpoint": "gutenberg.org",
+    "state": "matched",
+    "checked_at": "2026-12-25T15:10:08+00:00",
+    "count": 3,
+    "url": "https://www.gutenberg.org/",
+    "role": "公版与开放电子书",
+    "method": "search"
+  },
+  {
+    "source": "LibriVox",
+    "endpoint": "archive.org · LibriVox 馆藏",
+    "state": "matched",
+    "checked_at": "2026-12-25T15:10:12+00:00",
+    "count": 8,
+    "url": "https://librivox.org/",
+    "role": "公版有声书",
+    "method": "search"
+  },
+  {
+    "source": "Standard Ebooks",
+    "endpoint": "standardebooks.org",
+    "state": "matched",
+    "checked_at": "2026-12-25T15:10:08+00:00",
+    "count": 1,
+    "url": "https://standardebooks.org/ebooks",
+    "role": "公版电子书",
+    "method": "search"
+  },
+  {
+    "source": "Internet Archive",
+    "endpoint": "archive.org",
+    "state": "matched",
+    "checked_at": "2026-12-25T15:10:08+00:00",
+    "count": 8,
+    "url": "https://archive.org/",
+    "role": "数字馆藏与借阅",
+    "method": "search"
+  },
+  {
+    "source": "Open Library",
+    "endpoint": "openlibrary.org",
+    "state": "matched",
+    "checked_at": "2026-12-25T15:10:11+00:00",
+    "count": 8,
+    "url": "https://openlibrary.org/",
+    "role": "书目、部分阅读与借阅",
+    "method": "search"
+  },
+  {
+    "source": "Wikisource",
+    "endpoint": "wikisource.org",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:10+00:00",
+    "count": 0,
+    "url": "https://wikisource.org/",
+    "role": "开放文本",
+    "method": "page"
+  },
+  {
+    "source": "Wikimedia Commons",
+    "endpoint": "commons.wikimedia.org",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:15+00:00",
+    "count": 0,
+    "url": "https://commons.wikimedia.org/",
+    "role": "开放许可与公版数字资源",
+    "method": "page"
+  },
+  {
+    "source": "HathiTrust",
+    "endpoint": "www.hathitrust.org",
+    "state": "protected",
+    "checked_at": "2026-12-25T15:10:11+00:00",
+    "count": 0,
+    "url": "https://www.hathitrust.org/",
+    "role": "数字馆藏，访问按权限",
+    "method": "page"
+  },
+  {
+    "source": "Library of Congress",
+    "endpoint": "www.loc.gov",
+    "state": "protected",
+    "checked_at": "2026-12-25T15:10:11+00:00",
+    "count": 0,
+    "url": "https://www.loc.gov/collections/",
+    "role": "公共馆藏及数字档案",
+    "method": "page"
+  },
+  {
+    "source": "Digital Public Library of America",
+    "endpoint": "dp.la",
+    "state": "protected",
+    "checked_at": "2026-12-25T15:10:15+00:00",
+    "count": 0,
+    "url": "https://dp.la/",
+    "role": "公共馆藏联合发现",
+    "method": "page"
+  },
+  {
+    "source": "Europeana",
+    "endpoint": "www.europeana.eu",
+    "state": "protected",
+    "checked_at": "2026-12-25T15:10:16+00:00",
+    "count": 0,
+    "url": "https://www.europeana.eu/en",
+    "role": "公共馆藏联合发现",
+    "method": "page"
+  },
+  {
+    "source": "Gallica / BnF",
+    "endpoint": "gallica.bnf.fr",
+    "state": "protected",
+    "checked_at": "2026-12-25T15:10:17+00:00",
+    "count": 0,
+    "url": "https://gallica.bnf.fr/",
+    "role": "公共馆藏及数字档案",
+    "method": "page"
+  },
+  {
+    "source": "British Library",
+    "endpoint": "www.bl.uk",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:18+00:00",
+    "count": 0,
+    "url": "https://www.bl.uk/",
+    "role": "公共馆藏及数字档案",
+    "method": "page"
+  },
+  {
+    "source": "Japan National Diet Library",
+    "endpoint": "www.ndl.go.jp",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:18+00:00",
+    "count": 0,
+    "url": "https://www.ndl.go.jp/en/",
+    "role": "公共馆藏及数字档案",
+    "method": "page"
+  },
+  {
+    "source": "中国国家图书馆",
+    "endpoint": "www.nlc.cn",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:22+00:00",
+    "count": 0,
+    "url": "https://www.nlc.cn/",
+    "role": "公共馆藏及数字档案",
+    "method": "page"
+  },
+  {
+    "source": "国家哲学社会科学文献中心",
+    "endpoint": "www.ncpssd.cn",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:21+00:00",
+    "count": 0,
+    "url": "https://www.ncpssd.cn/",
+    "role": "学术文献，部分需注册",
+    "method": "page"
+  },
+  {
+    "source": "National Library of Australia · Trove",
+    "endpoint": "trove.nla.gov.au",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:19+00:00",
+    "count": 0,
+    "url": "https://trove.nla.gov.au/",
+    "role": "公共馆藏联合发现",
+    "method": "page"
+  },
+  {
+    "source": "arXiv",
+    "endpoint": "arxiv.org",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:19+00:00",
+    "count": 0,
+    "url": "https://arxiv.org/",
+    "role": "开放科研预印本",
+    "method": "page"
+  },
+  {
+    "source": "PubMed Central",
+    "endpoint": "pmc.ncbi.nlm.nih.gov",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:20+00:00",
+    "count": 0,
+    "url": "https://pmc.ncbi.nlm.nih.gov/",
+    "role": "科研全文，许可因文章而异",
+    "method": "page"
+  },
+  {
+    "source": "DOAJ",
+    "endpoint": "doaj.org",
+    "state": "protected",
+    "checked_at": "2026-12-25T15:10:20+00:00",
+    "count": 0,
+    "url": "https://doaj.org/",
+    "role": "开放获取期刊目录",
+    "method": "page"
+  },
+  {
+    "source": "Zenodo",
+    "endpoint": "zenodo.org",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:22+00:00",
+    "count": 0,
+    "url": "https://zenodo.org/",
+    "role": "科研数据与成果，访问按记录",
+    "method": "page"
+  },
+  {
+    "source": "OpenAlex",
+    "endpoint": "openalex.org",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:21+00:00",
+    "count": 0,
+    "url": "https://openalex.org/",
+    "role": "开放学术元数据",
+    "method": "page"
+  },
+  {
+    "source": "Crossref",
+    "endpoint": "www.crossref.org",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:22+00:00",
+    "count": 0,
+    "url": "https://www.crossref.org/",
+    "role": "学术元数据与 DOI",
+    "method": "page"
+  },
+  {
+    "source": "World Bank Open Data",
+    "endpoint": "data.worldbank.org",
+    "state": "protected",
+    "checked_at": "2026-12-25T15:10:23+00:00",
+    "count": 0,
+    "url": "https://data.worldbank.org/",
+    "role": "开放发展数据",
+    "method": "page"
+  },
+  {
+    "source": "UN Data",
+    "endpoint": "data.un.org",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:23+00:00",
+    "count": 0,
+    "url": "https://data.un.org/",
+    "role": "开放统计数据",
+    "method": "page"
+  },
+  {
+    "source": "Libby",
+    "endpoint": "libbyapp.com",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:24+00:00",
+    "count": 0,
+    "url": "https://libbyapp.com/",
+    "role": "凭参与图书馆的借阅证查询",
+    "method": "page"
+  },
+  {
+    "source": "BorrowBox",
+    "endpoint": "www.borrowbox.com",
+    "state": "page",
+    "checked_at": "2026-12-25T15:10:24+00:00",
+    "count": 0,
+    "url": "https://www.borrowbox.com/",
+    "role": "凭参与图书馆的借阅证查询",
+    "method": "page"
+  }
+]

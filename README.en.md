@@ -1,95 +1,81 @@
 <h1 align="center">
-  <img src="docs/assets/hero-en.png" width="880" alt="Anna’s Rebirth · Preserve Anna’s Archive. Find the right edition.">
+  <img src="docs/assets/hero-en.svg" width="880" alt="after-anna · Global open knowledge observatory">
 </h1>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-Anna’s Rebirth helps volunteers preserve digital archives and readers verify book editions and holdings across multiple catalogs.
+> **The human need to seek knowledge never ends.** No single platform should determine whether knowledge can be found.
 
-## Get started
+**after-anna** is a global observatory of open knowledge sources. We track availability, collection changes and service updates across public libraries, digital archives, open-access research, open scholarly metadata and public data platforms. We document where knowledge can be found and lawfully accessed; we do not host third-party content.
 
-- **[Help preserve digital archives](docs/anna-archive-seeding.md)**: Read the preservation guide (in Chinese), choose a task that fits your available storage, or report a source for review.
-- **[Find a book and verify its edition](#search-books-and-mirrors)**: Search by title or ISBN in the local tool and compare catalog records. To see how it works first, read the [Maritime Kingdoms edition example](#edition-example-the-maritime-kingdoms).
-
-**Daily monitoring:** [Source status monitoring](#source-status-monitoring) reports measured reachability, sample searches, and data API checks. The [Reddit digest](#reddit-digest) highlights relevant threads and comments from three communities. Community reports are kept separate from measured results. The [Save Anna spotlight](#save-anna--preservation-status) presents a separate snapshot of that project’s dashboard.
-
-## Reddit digest
-
-<!-- COMMUNITY_WATCH:START -->
-
-### Daily watch · 2026-12-24 (Beijing time)
-
-| Community | Posts and noteworthy comments | Assessment |
-| --- | --- | --- |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | Public hot and new indexes lagged; no verifiable new service announcement surfaced. | Incomplete coverage; all three original domains timed out in this run. This does not independently establish a service-status change. |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | [The December 20 discussion](https://www.reddit.com/r/Piracy/comments/1ypnt0s/bookpiracy_subreddit_has_been_quietly_banned/) received further comments on December 23, with no verifiable evidence of restoration. A [December 22 comment](https://www.reddit.com/r/Piracy/comments/1ypnt0s/comment/19uj2udw027np/) also advocated keeping physical copies of important nonfiction works. | Follow-up on an older thread; lawful physical collections and open holdings complement one another. Comments do not establish online service status. |
-| [r/trackers](https://www.reddit.com/r/trackers/) | Public hot and new indexes lagged; no verifiable recent developments on preservation or collection status surfaced. | Incomplete coverage does not mean no new posts. |
-
-**Collection verification · [Library of Congress / World Digital Library record of Hai guo tu zhi](https://www.loc.gov/item/2021666430/)**: the existing public record presents 59 images of juan one from a National Library of China holding, including the hundred-juan contents. It does not establish full digitization of the hundred juan. The related holding is now documented in the edition-checking page; this is existing collection evidence, not a new announcement.
-
-<!-- COMMUNITY_WATCH:END -->
-
-[Community watch and selection criteria](docs/community-watch.en.md)
+**[Source status ↓](#source-status-monitoring)** · **[Latest updates ↓](#global-knowledge-and-community-watch)** · **[Local catalog search ↓](#cross-source-catalog-search)** · **[Contribute](CONTRIBUTING.md)**
 
 ## Source status monitoring
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-23 23:16:24 UTC from the network running the probe.
+Last checked 2026-12-25 15:10:24 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
 | Source | Connectivity | Check | Observed status | Purpose |
 | --- | --- | --- | --- | --- |
-| [LibGen — .bz](https://libgen.bz/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Bibliographic records |
-| [LibGen — .vg](https://libgen.vg/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Bibliographic records |
-| [Z-Library](https://z-library.sk/) | 🔴 Failed | Page response | Connection failed or upstream error | Site search may require login or verification |
-| [WeLib](https://welib.gl/) | 🟢 Responded | Page response | Page reachable | Site search may require verification |
-| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Membership portal |
-| [Anna’s Archive](https://annas-archive.gl/) | 🔴 Failed | Page response | Timed out | Original service domain |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🔴 Failed | Page response | Timed out | Original service domain |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🔴 Failed | Page response | Timed out | Original service domain |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Third-party status index mentioned in the reference |
-| [Open SLUM](https://open-slum.org/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
-| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Page response | Unrecognized response | Third-party mirror monitor |
-| [Libmirror](https://libmirror.com/) | 🟢 Responded | Page response | Page reachable | Third-party mirror monitor |
-| [Libby](https://libbyapp.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
-| [BorrowBox](https://www.borrowbox.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
-| [Project Gutenberg](https://www.gutenberg.org/) | 🟢 Responded | Sample search | Sample search succeeded (3 records) | Open ebooks |
-| [LibriVox](https://librivox.org/) | 🟢 Responded | Sample search (archive.org · LibriVox collection) | Sample search succeeded (8 records) | Audiobooks, with the Internet Archive LibriVox collection as a fallback |
-| [Standard Ebooks](https://standardebooks.org/ebooks) | 🟢 Responded | Sample search | Sample search succeeded (1 record) | Open ebooks |
+| [Project Gutenberg](https://www.gutenberg.org/) | 🟢 Responded | Sample search | Sample search succeeded (3 records) | Public-domain and open ebooks |
+| [LibriVox](https://librivox.org/) | 🟢 Responded | Sample search (archive.org · LibriVox collection) | Sample search succeeded (8 records) | Public-domain audiobooks |
+| [Standard Ebooks](https://standardebooks.org/ebooks) | 🟢 Responded | Sample search | Sample search succeeded (1 record) | Public-domain ebooks |
 | [Internet Archive](https://archive.org/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Digital holdings and lending |
 | [Open Library](https://openlibrary.org/) | 🟢 Responded | Sample search | Sample search succeeded (8 records) | Catalog records, reading and lending where available |
-| [bence swarm dashboard](https://aa.bence.gay/) | 🟡 Inconclusive | Page response | Redirected to another domain | Swarm monitoring and torrent catalog |
-| [bence swarm history](https://aa.bence.gay/api/history?range=24h) | 🟢 Responded | Data API | Data endpoint reachable (96 points) | Historical swarm data |
-| [ATor](https://project-elyx.github.io/ATor/) | 🟢 Responded | Page response | Page reachable | Torrent selection by available storage and swarm monitoring |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Page response | Page reachable | Community discussion |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Page response | Page reachable | Community discussion |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Page response | Page reachable | Community discussion |
+| [Wikisource](https://wikisource.org/) | 🟢 Responded | Page response | Page reachable | Open texts |
+| [Wikimedia Commons](https://commons.wikimedia.org/) | 🟢 Responded | Page response | Page reachable | Openly licensed and public-domain digital resources |
+| [HathiTrust](https://www.hathitrust.org/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Digital collections, access varies |
+| [Library of Congress](https://www.loc.gov/collections/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
+| [Digital Public Library of America](https://dp.la/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
+| [Europeana](https://www.europeana.eu/en) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
+| [British Library](https://www.bl.uk/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
+| [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
+| [National Library of China](https://www.nlc.cn/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
+| [National Center for Philosophy and Social Sciences Documentation](https://www.ncpssd.cn/) | 🟢 Responded | Page response | Page reachable | Scholarly resources, registration may be required |
+| [National Library of Australia · Trove](https://trove.nla.gov.au/) | 🟢 Responded | Page response | Page reachable | Federated public collection discovery |
+| [arXiv](https://arxiv.org/) | 🟢 Responded | Page response | Page reachable | Open research preprints |
+| [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) | 🟢 Responded | Page response | Page reachable | Research full text, licenses vary |
+| [DOAJ](https://doaj.org/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Open-access journal directory |
+| [Zenodo](https://zenodo.org/) | 🟢 Responded | Page response | Page reachable | Research outputs and datasets, access varies |
+| [OpenAlex](https://openalex.org/) | 🟢 Responded | Page response | Page reachable | Open scholarly metadata |
+| [Crossref](https://www.crossref.org/) | 🟢 Responded | Page response | Page reachable | Scholarly metadata and DOIs |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Open development data |
+| [UN Data](https://data.un.org/) | 🟢 Responded | Page response | Page reachable | Open statistics |
+| [Libby](https://libbyapp.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
+| [BorrowBox](https://www.borrowbox.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
 
 <!-- SOURCE_STATUS:END -->
 
-**Manual observation (historical report, not the current probe):** On 2026-12-23 at 18:28 Beijing time, a report indicated successful Z-Library sign-in from a particular network. Post-login service functionality was not independently verified; the dots above still reflect only the current automated checks.
-
 [Source check methodology](docs/source-status.en.md) · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
 
-## Save Anna · Preservation status
+## Global knowledge and community watch
 
-[![Save Anna community project spotlight](docs/assets/save-anna.svg)](https://saveanna.org/)
+<!-- COMMUNITY_WATCH:START -->
 
-Save Anna is a community-run dashboard that uses ATor to report archive swarm health. It is separate from Anna’s Rebirth and Anna’s Archive.
+### 2026-12-25 · Project transition (Beijing time)
 
-**[Visit the Save Anna dashboard ↗](https://saveanna.org/)** · [ATor tool](https://github.com/Project-ELYX/ATor)
+Monitoring now covers public libraries, open research and public data worldwide, rather than centering one service. Consult the dated source snapshot for the actual page and sample-query checks.
 
-**Website**　🟢 Dashboard page responded · checked 2026-12-21 08:30 UTC
+Future updates prioritize official service notices, new open collections, catalog changes and verifiable community observations. No unverified release is asserted here.
 
-**Dashboard snapshot**　2026-12-21 08:10 UTC · [Save Anna public statistics](https://saveanna.org/)
+<!-- COMMUNITY_WATCH:END -->
 
-| Total | Dead | Critical | Fragile | Healthy |
-| ---: | ---: | ---: | ---: | ---: |
-| **25,386** | 6,343 | 2,789 | 10,024 | 6,230 |
+[Watch methodology and history](docs/community-watch.en.md)
 
-These are swarm counts reported by Save Anna, not file counts or evidence that the original Anna’s Archive service has returned. This is a dated snapshot; visit the project dashboard for the latest figures.
+## Knowledge types and access
+
+| Knowledge type | What we track |
+| --- | --- |
+| Books and audiobooks | Public-domain and openly licensed works, catalogs and lending |
+| Libraries and digital archives | Public catalogs, digitized holdings, cultural heritage and edition evidence |
+| Research | Open-access journals, preprints, research repositories and scholarly metadata |
+| Public data | Official statistics and reusable open data |
+
+Catalog discovery is not full-text access. Some services require registration or library membership; permissions vary by record. Each observation has a timestamp and network scope.
 
 ## Edition example: The Maritime Kingdoms
 
@@ -103,33 +89,26 @@ These are swarm counts reported by Save Anna, not file counts or evidence that t
 
 **A different edition:** [Academia Sinica catalogs the 1847 edition in 60 volumes](https://ccts.sinica.edu.tw/catalog/detail.php?num=0015). Same title, different edition.
 
-## Search books and mirrors
 
-Enter a **title or ISBN** to compare records returned by different sources. Exact matches require an ISBN reported by the source. Results show whether a record is readable, may be borrowable, has an audiobook or has unverified reading access. Related editions found by a follow-up title search are labeled separately.
+## Cross-source catalog search
 
-Run the following commands from the repository directory with Python 3.10 or newer.
+Compare automatically integrated public bibliographic records by title or ISBN. Results distinguish reading, lending, audio, and unverified reading access. Other monitored sources are currently page-response checks only, not validated search or full-text access.
+
+Run with Python 3.10+ from the repository:
 
 ```sh
 python -m pip install -r requirements.txt
 python probe.py
 ```
 
-Open the [local search interface](http://127.0.0.1:8765). Try `The Federalist Papers` or use `9780451528810` to look up the Signet edition. The app uses your computer’s network. A source timeout is shown alongside results that did return.
+Open the [local interface](http://127.0.0.1:8765), try `The Federalist Papers` or `9780451528810`. Requests use the host computer's network.
 
 ## Contributors and contributions
 
-| Contributor | Published contributions |
-| --- | --- |
-| [@zeyuShawn](https://github.com/zeyuShawn) | Started the project and supplied leads for Chinese seeding tutorials. [Published the seeding index](docs/anna-archive-seeding.md) · [Created the contribution guide and report templates](https://github.com/zeyuShawn/annas-rebirth/commit/523fcd94af7f23ea52895a619deb53208bb5735c) · [Added the historical edition example](https://github.com/zeyuShawn/annas-rebirth/commit/55c80896679a8431bb253bb470cc61f60fe3b224) · [Implemented cross-source search and source checks](probe.py) |
+<img src="docs/assets/participation-en.svg" width="880" alt="after-anna · Discover, verify, report">
 
-The Chinese video tutorial was made by 西洲 (Xizhou). See the [tutorial index](docs/anna-archive-seeding.md#中文教程) for the original link and verification notes.
-
-[Community issues](https://github.com/zeyuShawn/annas-rebirth/issues) · [Pull requests](https://github.com/zeyuShawn/annas-rebirth/pulls) · [GitHub contributors](https://github.com/zeyuShawn/annas-rebirth/graphs/contributors)
-
-## Contribute
-
-Use a [source report](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml) to add a tutorial or a reliable source. Use an [edition match report](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=match-report.yml) for a mismatch involving a title, translation or edition. See the [contribution guide (Chinese)](CONTRIBUTING.md) to edit documentation or contribute code.
+Initiated by [@zeyuShawn](https://github.com/zeyuShawn). Contributions of public knowledge sources, edition evidence and improvements are welcome. [Contribution guide](CONTRIBUTING.md) · [Project origins](docs/anna-archive-seeding.md#why-after-anna).
 
 ## License
 
-The project’s code is available under the [MIT License](LICENSE). Third-party catalogs and content remain subject to their respective licenses.
+Code is available under the [MIT License](LICENSE). Third-party records and content remain subject to their respective licenses.

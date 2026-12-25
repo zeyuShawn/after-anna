@@ -50,6 +50,8 @@ class RefreshCliTests(unittest.TestCase):
 
     def test_one_probe_refreshes_all_four_pages(self):
         self.run_refresh()
+        import json
+        self.assertEqual(json.loads((self.root / "docs/source-status.json").read_text()), [SAMPLE])
         for name in PAGES:
             with self.subTest(page=name):
                 page = self.read(name)
