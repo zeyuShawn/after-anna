@@ -16,7 +16,7 @@
 
 <!-- COMMUNITY_WATCH:END -->
 
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/annas-rebirth/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
 
 ## 历史观察
 

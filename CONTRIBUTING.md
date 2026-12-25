@@ -6,13 +6,13 @@ after-anna 由社区共同维护。你可以核对书目、报告入口变化，
 
 ## 报告新来源或异常入口
 
-使用[来源报告模板](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=source-report.yml)。写明来源名称、可公开访问的入口、观测时间和实际看到的页面。若能搜索，请给一个可复核的书名、作者或 ISBN。提供官方入口、资源类型和许可或合法访问条件；目录开放不等于全文开放。
+使用[来源报告模板](https://github.com/zeyuShawn/after-anna/issues/new?template=source-report.yml)。写明来源名称、可公开访问的入口、观测时间和实际看到的页面。若能搜索，请给一个可复核的书名、作者或 ISBN。提供官方入口、资源类型和许可或合法访问条件；目录开放不等于全文开放。
 
 维护者会根据带时间的观测判断入口状态。首页有响应时，仍需用一个已知样例确认搜索功能能够返回书目记录。
 
 ## 报告版本匹配错误
 
-使用[版本匹配报告模板](https://github.com/zeyuShawn/annas-rebirth/issues/new?template=match-report.yml)。提供原查询和实际命中，说明正确结果应该是什么，附可公开复核的书目链接或标识。对同名书、译本或增订版，可用作者、译者、出版社或 ISBN 说明区别。若某个来源查询失败，记录当时的状态，便于区分漏匹配与入口故障。
+使用[版本匹配报告模板](https://github.com/zeyuShawn/after-anna/issues/new?template=match-report.yml)。提供原查询和实际命中，说明正确结果应该是什么，附可公开复核的书目链接或标识。对同名书、译本或增订版，可用作者、译者、出版社或 ISBN 说明区别。若某个来源查询失败，记录当时的状态，便于区分漏匹配与入口故障。
 
 ## 提交适配器或改动
 
