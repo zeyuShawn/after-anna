@@ -8,17 +8,28 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
-### 2026-12-25 · Project transition (Beijing time)
+### Daily watch · 2026-12-26 (Beijing time)
 
-Monitoring now covers public libraries, open research and public data worldwide, rather than centering one service. Consult the dated source snapshot for the actual page and sample-query checks.
+**Newly catalogued resources (not new launches today):** older [r/Genealogy discussion of European newspapers](https://www.reddit.com/r/Genealogy/comments/zetzpi) and [r/OSmaps discussion](https://www.reddit.com/r/OSmaps/comments/1q13j22) led to ANNO, digiPress and National Library of Scotland historical maps. Discussions are discovery leads, not rights evidence; checked the [Austrian National Library PDF guide](https://anno.onb.ac.at/node/11), [Bavarian State Library digitized PDF access](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) and [NLS copyright guidance](https://www.nls.uk/tools-for-research/copyright/). High-resolution reproduction and reuse may require permission or fees.
 
-Future updates prioritize official service notices, new open collections, catalog changes and verifiable community observations. No unverified release is asserted here.
+**Public data preservation:** The [Harvard Law School Library Innovation Lab announcement of December 11](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) describes its EPA Web Archive snapshot of historical webpages, PDFs, images and datasets. The public search entrance has now been verified and added to the government and historical records category. Item-specific rights still apply; this is not a launch today or proof of complete capture.
+
+**Official collection story:** The [Library of Congress manuscript blog on December 24](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) uses the papers of Robert Inglis Jr. to describe a family communication during a 1937 Arctic expedition. This is a research lead in existing collections, not a new digitization announcement.
+
+**Designated Reddit communities:** checked the hot and new indexes of r/Annas_Archive, r/Piracy and r/trackers. The first still showed earlier impersonation concerns and discussion of academic access needs; no meaningful new public-collection or lawful preservation development was independently verified in the latter two. Public indexing lagged (hot listings by about 1–5 days and new listings by 6 or more days). Incomplete coverage does not establish an absence of new posts, and no verifiable original service restoration announcement surfaced.
 
 <!-- COMMUNITY_WATCH:END -->
 
 **Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
 
 ## Previous observations
+
+### 2026-12-25 · Project transition (Beijing time)
+
+Monitoring now covers public libraries, open research and public data worldwide, rather than centering one service. Consult the dated source snapshot for the actual page and sample-query checks.
+
+Future updates prioritize official service notices, new open collections, catalog changes and verifiable community observations. No unverified release is asserted here.
+
 
 ### Daily watch · 2026-12-25 (Beijing time)
 

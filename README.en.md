@@ -18,7 +18,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
+Last checked 2026-12-25 23:10:40 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -35,7 +35,7 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [Library of Congress](https://www.loc.gov/collections/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
 | [Digital Public Library of America](https://dp.la/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
 | [Europeana](https://www.europeana.eu/en) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
-| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [British Library](https://www.bl.uk/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [National Library of China](https://www.nlc.cn/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
@@ -47,7 +47,7 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [Zenodo](https://zenodo.org/) | 🟢 Responded | Page response | Page reachable | Research outputs and datasets, access varies |
 | [OpenAlex](https://openalex.org/) | 🟢 Responded | Page response | Page reachable | Open scholarly metadata |
 | [Crossref](https://www.crossref.org/) | 🟢 Responded | Page response | Page reachable | Scholarly metadata and DOIs |
-| [World Bank Open Data](https://data.worldbank.org/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Open development data |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟢 Responded | Page response | Page reachable | Open development data |
 | [UN Data](https://data.un.org/) | 🟢 Responded | Page response | Page reachable | Open statistics |
 | [Libby](https://libbyapp.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
@@ -56,7 +56,7 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historic newspapers · Free collection / paid · Historic newspapers; subscription or pay-per-view, authorized downloads |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 Inconclusive | Page response | Unrecognized response | Historic newspapers · Free · New Zealand newspapers, magazines and letters; item rights vary |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 Responded | Page response | Page reachable | Maps and geography · Free, license conditions · Historical maps in JPG/JP2 |
-| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 Inconclusive | Page response | Access restricted or verification required | Museums and images · Free · CC0 images, 3D models and data |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟢 Responded | Page response | Page reachable | Museums and images · Free · CC0 images, 3D models and data |
 | [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 Inconclusive | Page response | Rate limited | Museums and images · Free · CC0 public-domain artwork images |
 | [LACMA Collections](https://collections.lacma.org/) | 🟢 Responded | Page response | Page reachable | Museums and images · Free public-domain / paid licensing · Public-domain images and licensed reproductions |
 | [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 Responded | Page response | Page reachable | Museums and images · Free · CC0 open artwork images |
@@ -72,6 +72,10 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Libraries and manuscripts · Free, item rights · Multilingual manuscripts, maps and rare books |
 | [Endangered Archives Programme](https://eap.bl.uk/) | 🟡 Inconclusive | Page response | Unrecognized response | Libraries and manuscripts · Free for research · Rare archival images; redistribution requires rights review |
 | [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historical audiovisual · Free viewing / selected downloads · Historical films; some public-domain downloads, check item rights |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free / paid high-resolution copies · Austrian historical newspapers and journals; PDF downloads subject to item rights |
+| [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free online holdings / paid reproduction on demand · German-language historical newspapers, scans and full-text search; downloads subject to item rights |
+| [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 Failed | Page response | Connection failed or upstream error | Maps and geography · Free viewing / paid copies where applicable · Historical maps and overlays; georeferenced views export JPEG, PNG or PDF; item rights vary |
+| [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 Responded | Page response | Page reachable | Government and historical records · Free, item rights · US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download |
 
 <!-- SOURCE_STATUS:END -->
 
@@ -85,24 +89,24 @@ Historical monitoring, not a download directory. Automatic page checks describe 
 
 | Service | Overall | Automatic observation | Manual evidence |
 | --- | --- | --- | --- |
-| LibGen — .bz | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:26+00:00 | — |
-| LibGen — .vg | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:34+00:00 | — |
-| Z-Library | 🟡 | 🔴 Connection failed or upstream error · 2026-12-25T17:09:27+00:00 | 🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) |
-| WeLib | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:27+00:00 | — |
-| My Anonamouse | 🟡 | 🟡 Access restricted or verification required · 2026-12-25T17:09:25+00:00 | — |
-| Anna’s Archive | 🟢 | 🟢 Notice page returned · 2026-12-25T17:09:25+00:00 | — |
-| Anna’s Archive — .pk | 🟢 | 🟢 Notice page returned · 2026-12-25T17:09:26+00:00 | — |
-| Anna’s Archive — .gd | 🟢 | 🟢 Notice page returned · 2026-12-25T17:09:26+00:00 | — |
-| Anna’s Archive Mirror Index | 🟡 | 🟡 Access restricted or verification required · 2026-12-25T17:09:27+00:00 | — |
-| Open SLUM | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:27+00:00 | — |
-| Open SLUM 2.0 | 🟡 | 🟡 Unrecognized response · 2026-12-25T17:09:30+00:00 | — |
-| Libmirror | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:30+00:00 | — |
-| bence 做种观测 | 🟡 | 🟡 Redirected to another domain · 2026-12-25T17:09:30+00:00 | — |
-| bence 历史数据 | 🟡 | 🟡 Unrecognized response · 2026-12-25T17:09:30+00:00 | — |
-| ATor | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:30+00:00 | — |
-| r/trackers | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:30+00:00 | — |
-| r/Piracy | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:30+00:00 | — |
-| r/Annas_Archive | 🟢 | 🟢 Page reachable · 2026-12-25T17:09:32+00:00 | — |
+| LibGen — .bz | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:46+00:00 | — |
+| LibGen — .vg | 🔴 | 🔴 Timed out · 2026-12-25T23:10:54+00:00 | — |
+| Z-Library | 🟡 | 🔴 Connection failed or upstream error · 2026-12-25T23:10:45+00:00 | 🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) |
+| WeLib | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:45+00:00 | — |
+| My Anonamouse | 🟡 | 🟡 Access restricted or verification required · 2026-12-25T23:10:43+00:00 | — |
+| Anna’s Archive | 🟢 | 🟢 Notice page returned · 2026-12-25T23:10:45+00:00 | — |
+| Anna’s Archive — .pk | 🟢 | 🟢 Notice page returned · 2026-12-25T23:10:43+00:00 | — |
+| Anna’s Archive — .gd | 🟢 | 🟢 Notice page returned · 2026-12-25T23:10:44+00:00 | — |
+| Anna’s Archive Mirror Index | 🟡 | 🟡 Access restricted or verification required · 2026-12-25T23:10:46+00:00 | — |
+| Open SLUM | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | — |
+| Open SLUM 2.0 | 🟡 | 🟡 Unrecognized response · 2026-12-25T23:10:49+00:00 | — |
+| Libmirror | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | — |
+| bence 做种观测 | 🟡 | 🟡 Redirected to another domain · 2026-12-25T23:10:49+00:00 | — |
+| bence 历史数据 | 🟡 | 🟡 Unrecognized response · 2026-12-25T23:10:49+00:00 | — |
+| ATor | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | — |
+| r/trackers | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | — |
+| r/Piracy | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | — |
+| r/Annas_Archive | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | — |
 
 Manual feedback is date-specific and not independently verified; a failed probe is not a global outage.
 
@@ -118,13 +122,13 @@ Save Anna is an independent community preservation dashboard, not an official re
 
 **[Save Anna](https://saveanna.org/)**
 
-**Page check** 🟢 Page reachable · 2026-12-25T17:09:35+00:00
+**Page check** 🟢 Page reachable · 2026-12-25T23:10:57+00:00
 
-**Dashboard data timestamp** 2026-12-25T16:10:04Z
+**Dashboard data timestamp** 2026-12-25T23:09:58Z
 
 | Total | Dead | Critical | Endangered | Healthy |
 | ---: | ---: | ---: | ---: | ---: |
-| 25,386 | 5,165 | 3,659 | 6,484 | 10,078 |
+| 25,386 | 4,581 | 4,324 | 6,512 | 9,969 |
 
 Published aggregate counts, not file counts or proof of restored service. If a new snapshot cannot be verified, its previous timestamp is retained.
 
@@ -134,11 +138,15 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 
 <!-- COMMUNITY_WATCH:START -->
 
-### 2026-12-25 · Project transition (Beijing time)
+### Daily watch · 2026-12-26 (Beijing time)
 
-Monitoring now covers public libraries, open research and public data worldwide, rather than centering one service. Consult the dated source snapshot for the actual page and sample-query checks.
+**Newly catalogued resources (not new launches today):** older [r/Genealogy discussion of European newspapers](https://www.reddit.com/r/Genealogy/comments/zetzpi) and [r/OSmaps discussion](https://www.reddit.com/r/OSmaps/comments/1q13j22) led to ANNO, digiPress and National Library of Scotland historical maps. Discussions are discovery leads, not rights evidence; checked the [Austrian National Library PDF guide](https://anno.onb.ac.at/node/11), [Bavarian State Library digitized PDF access](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) and [NLS copyright guidance](https://www.nls.uk/tools-for-research/copyright/). High-resolution reproduction and reuse may require permission or fees.
 
-Future updates prioritize official service notices, new open collections, catalog changes and verifiable community observations. No unverified release is asserted here.
+**Public data preservation:** The [Harvard Law School Library Innovation Lab announcement of December 11](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) describes its EPA Web Archive snapshot of historical webpages, PDFs, images and datasets. The public search entrance has now been verified and added to the government and historical records category. Item-specific rights still apply; this is not a launch today or proof of complete capture.
+
+**Official collection story:** The [Library of Congress manuscript blog on December 24](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) uses the papers of Robert Inglis Jr. to describe a family communication during a 1937 Arctic expedition. This is a research lead in existing collections, not a new digitization announcement.
+
+**Designated Reddit communities:** checked the hot and new indexes of r/Annas_Archive, r/Piracy and r/trackers. The first still showed earlier impersonation concerns and discussion of academic access needs; no meaningful new public-collection or lawful preservation development was independently verified in the latter two. Public indexing lagged (hot listings by about 1–5 days and new listings by 6 or more days). Incomplete coverage does not establish an absence of new posts, and no verifiable original service restoration announcement surfaced.
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -146,7 +154,7 @@ Future updates prioritize official service notices, new open collections, catalo
 
 ## Historical archives by category
 
-21 collection entrances discovered through Reddit research and verified against institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+25 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -156,6 +164,8 @@ Future updates prioritize official service notices, new open collections, catalo
 | [NYS Historic Newspapers](https://nyshistoricnewspapers.org/) | Free, registration may apply | New York historical newspaper PDFs | [Access policy](https://www.flowermemoriallibrary.org/newspaper-resources/) |
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | Free collection / paid | Historic newspapers; subscription or pay-per-view, authorized downloads | [Access policy](https://www.britishnewspaperarchive.com/help/articles/35620580162077-what-is-a-british-newspaper-archive-subscription) |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | Free | New Zealand newspapers, magazines and letters; item rights vary | [Access policy](https://paperspast.natlib.govt.nz/help/using-papers-past-material) |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | Free / paid high-resolution copies | Austrian historical newspapers and journals; PDF downloads subject to item rights | [Access policy](https://anno.onb.ac.at/node/11) |
+| [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | Free online holdings / paid reproduction on demand | German-language historical newspapers, scans and full-text search; downloads subject to item rights | [Access policy](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) |
 
 ### Maps and geography
 
@@ -163,6 +173,7 @@ Future updates prioritize official service notices, new open collections, catalo
 | --- | --- | --- | --- |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | Free, license conditions | Historical maps in JPG/JP2 | [Access policy](https://www.davidrumsey.com/about/copyright-and-permissions) |
 | [Perry-Castañeda Library Map Collection](https://maps.lib.utexas.edu/maps/) | Free, mostly public-domain | Historical map scans; legacy collection no longer updated | [Access policy](https://guides.lib.utexas.edu/maps/faq) |
+| [National Library of Scotland – Map Images](https://maps.nls.uk/) | Free viewing / paid copies where applicable | Historical maps and overlays; georeferenced views export JPEG, PNG or PDF; item rights vary | [Access policy](https://www.nls.uk/tools-for-research/copyright/) |
 
 ### Museums and images
 
@@ -190,6 +201,7 @@ Future updates prioritize official service notices, new open collections, catalo
 | --- | --- | --- | --- |
 | [US National Archives (NARA)](https://catalog.archives.gov/) | Free digitized public records | US government records, photographs and documents | [Access policy](https://www.archives.gov/research/catalog/help/using) |
 | [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | Free registration / paid | Selected digitized files, paid reproduction options | [Access policy](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) |
+| [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | Free, item rights | US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download | [Access policy](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) |
 
 ### Open scholarship
 
@@ -221,6 +233,11 @@ Future updates prioritize official service notices, new open collections, catalo
 - [r/DataHoarder](https://www.reddit.com/r/DataHoarder/comments/extitr) · Biodiversity Heritage Library
 - [r/qatar](https://www.reddit.com/r/qatar/comments/1qlj8kz) · Qatar Digital Library
 - [r/Filmmakers](https://www.reddit.com/r/Filmmakers/comments/1ysn8i2/prelinger_archivespublic_domain_and_stuff/) · Historic films (rights vary)
+
+
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/zetzpi) · ANNO / digiPress
+- [r/OSmaps](https://www.reddit.com/r/OSmaps/comments/1q13j22) · National Library of Scotland maps
+- [r/internetarchive](https://www.reddit.com/r/internetarchive/comments/1ynai3s/epa_archive_going_offline/) · EPA archives (Harvard official documentation verified separately)
 
 </details>
 

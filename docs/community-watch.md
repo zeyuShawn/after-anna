@@ -8,17 +8,28 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
-### 2026-12-25 · 项目升级（北京时间）
+### 2026-12-26 · 日更观察（北京时间）
 
-本期将监测范围扩展至全球公共图书馆、开放获取科研与公开数据；原单一站点讨论不再作为首页主线。新来源的实际连通性、样例查询结果见当次来源状态快照。
+**新增馆藏目录（非今日新发布）**：从 [r/Genealogy 的既有欧洲报刊讨论](https://www.reddit.com/r/Genealogy/comments/zetzpi) 与 [r/OSmaps 地图讨论](https://www.reddit.com/r/OSmaps/comments/1q13j22) 发掘 ANNO、digiPress 和苏格兰国家图书馆历史地图。这些讨论是发现线索；费用、下载权限来自机构说明。分别核对 [奥地利国家图书馆 PDF 指南](https://anno.onb.ac.at/node/11)、[巴伐利亚馆开放数字化 PDF 说明](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) 与 [NLS 版权条件](https://www.nls.uk/tools-for-research/copyright/)。高分辨率复制或重新利用可能另需许可或费用。
 
-下一期重点关注各馆官方公告、开放馆藏发布、目录变更与可靠的社区反馈。此处不宣称有未经核实的新发布。
+**开放数据保存**：[哈佛法学院图书馆创新实验室 12 月 11 日公告](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) 介绍其环保署 Web 档案副本，含历史网页、PDF、图像和数据集；现已核对公开搜索入口，加入政府与历史档案类。原有网页、资料逐件权利条件仍适用；不是今日新发布，也不表示完整复制。
+
+**官方馆藏故事：** [美国国会图书馆 12 月 24 日手稿博客](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) 借 Robert Inglis Jr. 档案讲述 1937 年北极探险期间一段家庭通信。这是既有馆藏的节日研究线索，而非新增数字化馆藏公告。
+
+**指定 Reddit 社区：** 已查看 r/Annas_Archive、r/Piracy、r/trackers 的热门与新帖索引。前者仍见既有冒名风险和学术获取需求讨论；后两者没有核实到与公共馆藏或合法保存相关的实质新进展。公开索引滞后（热门约 1–5 天，新帖约 6 天以上），不能据此断言没有新帖，也没有可核实的原服务恢复公告。
 
 <!-- COMMUNITY_WATCH:END -->
 
 **也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
 
 ## 历史观察
+
+### 2026-12-25 · 项目升级（北京时间）
+
+本期将监测范围扩展至全球公共图书馆、开放获取科研与公开数据；原单一站点讨论不再作为首页主线。新来源的实际连通性、样例查询结果见当次来源状态快照。
+
+下一期重点关注各馆官方公告、开放馆藏发布、目录变更与可靠的社区反馈。此处不宣称有未经核实的新发布。
+
 
 ### 2026-12-25 · 日更观察（北京时间）
 

@@ -18,7 +18,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-25 17:08:41 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-25 23:10:40 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -35,7 +35,7 @@
 | [Library of Congress](https://www.loc.gov/collections/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
 | [Digital Public Library of America](https://dp.la/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
 | [Europeana](https://www.europeana.eu/en) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
-| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [British Library](https://www.bl.uk/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [中国国家图书馆](https://www.nlc.cn/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
@@ -47,7 +47,7 @@
 | [Zenodo](https://zenodo.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 科研数据与成果，访问按记录 |
 | [OpenAlex](https://openalex.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放学术元数据 |
 | [Crossref](https://www.crossref.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 学术元数据与 DOI |
-| [World Bank Open Data](https://data.worldbank.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 开放发展数据 |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放发展数据 |
 | [UN Data](https://data.un.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放统计数据 |
 | [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
@@ -56,7 +56,7 @@
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费专区／付费 · 历史报纸；部分订阅或按页，授权下载 |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 历史报刊 · 免费 · 新西兰报纸、杂志、书信；逐件版权 |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 地图与地理 · 免费（许可有条件） · 历史地图 JPG/JP2 |
-| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
 | [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 未确认 | 页面响应 | 请求受限 | 博物馆与图像 · 免费 · CC0 公版作品图像 |
 | [LACMA Collections](https://collections.lacma.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费公版／部分付费许可 · 公版图像及部分授权复制 |
 | [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 开放艺术图片 |
@@ -72,6 +72,10 @@
 | [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏与手稿 · 免费（逐件许可） · 多语言手稿、地图、古籍文件 |
 | [Endangered Archives Programme](https://eap.bl.uk/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 公共馆藏与手稿 · 免费研究使用 · 珍稀档案影像；再传播须核对许可 |
 | [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史影音 · 免费观看／部分可下载 · 历史影片，部分公版可下载，逐件核对权利 |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费／高分辨率复制付费 · 奥地利历史报纸及期刊；PDF 下载按馆藏条件 |
+| [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费在线馆藏／按需复制付费 · 德语历史报刊扫描及全文检索；已数字化的公版资料按许可下载 |
+| [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 地图与地理 · 免费浏览／部分付费复制 · 历史地图、叠加地图；地理配准视图可保存 JPEG、PNG、PDF；逐件许可 |
+| [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 有响应 | 页面响应 | 页面可达 | 政府与历史档案 · 免费（逐件许可） · 2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载 |
 
 <!-- SOURCE_STATUS:END -->
 
@@ -85,24 +89,24 @@
 
 | 历史服务或观察项目 | 综合判断 | 自动探测 | 人工反馈 |
 | --- | --- | --- | --- |
-| LibGen — .bz | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:26+00:00 | — |
-| LibGen — .vg | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:34+00:00 | — |
-| Z-Library | 🟡 | 🔴 连接失败或上游错误 · 2026-12-25T17:09:27+00:00 | 🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) |
-| WeLib | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:27+00:00 | — |
-| My Anonamouse | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T17:09:25+00:00 | — |
-| Anna’s Archive | 🟢 | 🟢 返回公告页 · 2026-12-25T17:09:25+00:00 | — |
-| Anna’s Archive — .pk | 🟢 | 🟢 返回公告页 · 2026-12-25T17:09:26+00:00 | — |
-| Anna’s Archive — .gd | 🟢 | 🟢 返回公告页 · 2026-12-25T17:09:26+00:00 | — |
-| Anna’s Archive Mirror Index | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T17:09:27+00:00 | — |
-| Open SLUM | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:27+00:00 | — |
-| Open SLUM 2.0 | 🟡 | 🟡 响应无法识别 · 2026-12-25T17:09:30+00:00 | — |
-| Libmirror | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
-| bence 做种观测 | 🟡 | 🟡 跨域跳转 · 2026-12-25T17:09:30+00:00 | — |
-| bence 历史数据 | 🟡 | 🟡 响应无法识别 · 2026-12-25T17:09:30+00:00 | — |
-| ATor | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
-| r/trackers | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
-| r/Piracy | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:30+00:00 | — |
-| r/Annas_Archive | 🟢 | 🟢 页面可达 · 2026-12-25T17:09:32+00:00 | — |
+| LibGen — .bz | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:46+00:00 | — |
+| LibGen — .vg | 🔴 | 🔴 超时 · 2026-12-25T23:10:54+00:00 | — |
+| Z-Library | 🟡 | 🔴 连接失败或上游错误 · 2026-12-25T23:10:45+00:00 | 🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) |
+| WeLib | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:45+00:00 | — |
+| My Anonamouse | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:43+00:00 | — |
+| Anna’s Archive | 🟢 | 🟢 返回公告页 · 2026-12-25T23:10:45+00:00 | — |
+| Anna’s Archive — .pk | 🟢 | 🟢 返回公告页 · 2026-12-25T23:10:43+00:00 | — |
+| Anna’s Archive — .gd | 🟢 | 🟢 返回公告页 · 2026-12-25T23:10:44+00:00 | — |
+| Anna’s Archive Mirror Index | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:46+00:00 | — |
+| Open SLUM | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | — |
+| Open SLUM 2.0 | 🟡 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | — |
+| Libmirror | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | — |
+| bence 做种观测 | 🟡 | 🟡 跨域跳转 · 2026-12-25T23:10:49+00:00 | — |
+| bence 历史数据 | 🟡 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | — |
+| ATor | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | — |
+| r/trackers | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | — |
+| r/Piracy | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | — |
+| r/Annas_Archive | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | — |
 
 人工反馈不是本次独立测试；探测失败不等于全球停服，登录也不等同于所有功能可用。
 
@@ -118,13 +122,13 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 
 **[Save Anna](https://saveanna.org/)**
 
-**网站检测** 🟢 页面可达 · 2026-12-25T17:09:35+00:00
+**网站检测** 🟢 页面可达 · 2026-12-25T23:10:57+00:00
 
-**看板数据时间** 2026-12-25T16:10:04Z
+**看板数据时间** 2026-12-25T23:09:58Z
 
 | 总计 | 死种 | 濒危 | 风险 | 健康 |
 | ---: | ---: | ---: | ---: | ---: |
-| 25,386 | 5,165 | 3,659 | 6,484 | 10,078 |
+| 25,386 | 4,581 | 4,324 | 6,512 | 9,969 |
 
 第三方公布的聚合种群统计，不是文件数，也不是原站恢复证据；新数据未能核实时保留上一快照的实际时间。
 
@@ -134,11 +138,15 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 
 <!-- COMMUNITY_WATCH:START -->
 
-### 2026-12-25 · 项目升级（北京时间）
+### 2026-12-26 · 日更观察（北京时间）
 
-本期将监测范围扩展至全球公共图书馆、开放获取科研与公开数据；原单一站点讨论不再作为首页主线。新来源的实际连通性、样例查询结果见当次来源状态快照。
+**新增馆藏目录（非今日新发布）**：从 [r/Genealogy 的既有欧洲报刊讨论](https://www.reddit.com/r/Genealogy/comments/zetzpi) 与 [r/OSmaps 地图讨论](https://www.reddit.com/r/OSmaps/comments/1q13j22) 发掘 ANNO、digiPress 和苏格兰国家图书馆历史地图。这些讨论是发现线索；费用、下载权限来自机构说明。分别核对 [奥地利国家图书馆 PDF 指南](https://anno.onb.ac.at/node/11)、[巴伐利亚馆开放数字化 PDF 说明](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) 与 [NLS 版权条件](https://www.nls.uk/tools-for-research/copyright/)。高分辨率复制或重新利用可能另需许可或费用。
 
-下一期重点关注各馆官方公告、开放馆藏发布、目录变更与可靠的社区反馈。此处不宣称有未经核实的新发布。
+**开放数据保存**：[哈佛法学院图书馆创新实验室 12 月 11 日公告](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) 介绍其环保署 Web 档案副本，含历史网页、PDF、图像和数据集；现已核对公开搜索入口，加入政府与历史档案类。原有网页、资料逐件权利条件仍适用；不是今日新发布，也不表示完整复制。
+
+**官方馆藏故事：** [美国国会图书馆 12 月 24 日手稿博客](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) 借 Robert Inglis Jr. 档案讲述 1937 年北极探险期间一段家庭通信。这是既有馆藏的节日研究线索，而非新增数字化馆藏公告。
+
+**指定 Reddit 社区：** 已查看 r/Annas_Archive、r/Piracy、r/trackers 的热门与新帖索引。前者仍见既有冒名风险和学术获取需求讨论；后两者没有核实到与公共馆藏或合法保存相关的实质新进展。公开索引滞后（热门约 1–5 天，新帖约 6 天以上），不能据此断言没有新帖，也没有可核实的原服务恢复公告。
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -146,7 +154,7 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 
 ## 历史档案分类目录
 
-本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，新增 21 个档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 25 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
 
 ### 历史报刊
 
@@ -156,6 +164,8 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 | [NYS Historic Newspapers](https://nyshistoricnewspapers.org/) | 免费（可能需注册） | 纽约州历史报纸 PDF | [许可／下载条件](https://www.flowermemoriallibrary.org/newspaper-resources/) |
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 免费专区／付费 | 历史报纸；部分订阅或按页，授权下载 | [许可／下载条件](https://www.britishnewspaperarchive.com/help/articles/35620580162077-what-is-a-british-newspaper-archive-subscription) |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 免费 | 新西兰报纸、杂志、书信；逐件版权 | [许可／下载条件](https://paperspast.natlib.govt.nz/help/using-papers-past-material) |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 免费／高分辨率复制付费 | 奥地利历史报纸及期刊；PDF 下载按馆藏条件 | [许可／下载条件](https://anno.onb.ac.at/node/11) |
+| [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 免费在线馆藏／按需复制付费 | 德语历史报刊扫描及全文检索；已数字化的公版资料按许可下载 | [许可／下载条件](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) |
 
 ### 地图与地理
 
@@ -163,6 +173,7 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 | --- | --- | --- | --- |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | 免费（许可有条件） | 历史地图 JPG/JP2 | [许可／下载条件](https://www.davidrumsey.com/about/copyright-and-permissions) |
 | [Perry-Castañeda Library Map Collection](https://maps.lib.utexas.edu/maps/) | 免费（多数公版） | 历史地图扫描；旧馆藏不再更新 | [许可／下载条件](https://guides.lib.utexas.edu/maps/faq) |
+| [National Library of Scotland – Map Images](https://maps.nls.uk/) | 免费浏览／部分付费复制 | 历史地图、叠加地图；地理配准视图可保存 JPEG、PNG、PDF；逐件许可 | [许可／下载条件](https://www.nls.uk/tools-for-research/copyright/) |
 
 ### 博物馆与图像
 
@@ -190,6 +201,7 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 | --- | --- | --- | --- |
 | [US National Archives (NARA)](https://catalog.archives.gov/) | 免费公开数字化资料 | 美国政府档案、照片、文件 | [许可／下载条件](https://www.archives.gov/research/catalog/help/using) |
 | [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | 免费注册／部分付费 | 指定数字文件可下载，另有付费复制 | [许可／下载条件](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) |
+| [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 免费（逐件许可） | 2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载 | [许可／下载条件](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) |
 
 ### 开放学术文献
 
@@ -221,6 +233,11 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 - [r/DataHoarder](https://www.reddit.com/r/DataHoarder/comments/extitr) · Biodiversity Heritage Library
 - [r/qatar](https://www.reddit.com/r/qatar/comments/1qlj8kz) · Qatar Digital Library
 - [r/Filmmakers](https://www.reddit.com/r/Filmmakers/comments/1ysn8i2/prelinger_archivespublic_domain_and_stuff/) · Historic films (rights vary)
+
+
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/zetzpi) · ANNO / digiPress
+- [r/OSmaps](https://www.reddit.com/r/OSmaps/comments/1q13j22) · National Library of Scotland maps
+- [r/internetarchive](https://www.reddit.com/r/internetarchive/comments/1ynai3s/epa_archive_going_offline/) · EPA archives (Harvard official documentation verified separately)
 
 </details>
 

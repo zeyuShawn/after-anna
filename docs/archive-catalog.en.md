@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-21 collection entrances discovered through Reddit research and verified against institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+25 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -12,6 +12,8 @@
 | [NYS Historic Newspapers](https://nyshistoricnewspapers.org/) | Free, registration may apply | New York historical newspaper PDFs | [Access policy](https://www.flowermemoriallibrary.org/newspaper-resources/) |
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | Free collection / paid | Historic newspapers; subscription or pay-per-view, authorized downloads | [Access policy](https://www.britishnewspaperarchive.com/help/articles/35620580162077-what-is-a-british-newspaper-archive-subscription) |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | Free | New Zealand newspapers, magazines and letters; item rights vary | [Access policy](https://paperspast.natlib.govt.nz/help/using-papers-past-material) |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | Free / paid high-resolution copies | Austrian historical newspapers and journals; PDF downloads subject to item rights | [Access policy](https://anno.onb.ac.at/node/11) |
+| [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | Free online holdings / paid reproduction on demand | German-language historical newspapers, scans and full-text search; downloads subject to item rights | [Access policy](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) |
 
 ### Maps and geography
 
@@ -19,6 +21,7 @@
 | --- | --- | --- | --- |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | Free, license conditions | Historical maps in JPG/JP2 | [Access policy](https://www.davidrumsey.com/about/copyright-and-permissions) |
 | [Perry-Castañeda Library Map Collection](https://maps.lib.utexas.edu/maps/) | Free, mostly public-domain | Historical map scans; legacy collection no longer updated | [Access policy](https://guides.lib.utexas.edu/maps/faq) |
+| [National Library of Scotland – Map Images](https://maps.nls.uk/) | Free viewing / paid copies where applicable | Historical maps and overlays; georeferenced views export JPEG, PNG or PDF; item rights vary | [Access policy](https://www.nls.uk/tools-for-research/copyright/) |
 
 ### Museums and images
 
@@ -46,6 +49,7 @@
 | --- | --- | --- | --- |
 | [US National Archives (NARA)](https://catalog.archives.gov/) | Free digitized public records | US government records, photographs and documents | [Access policy](https://www.archives.gov/research/catalog/help/using) |
 | [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | Free registration / paid | Selected digitized files, paid reproduction options | [Access policy](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) |
+| [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | Free, item rights | US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download | [Access policy](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) |
 
 ### Open scholarship
 
@@ -77,5 +81,10 @@
 - [r/DataHoarder](https://www.reddit.com/r/DataHoarder/comments/extitr) · Biodiversity Heritage Library
 - [r/qatar](https://www.reddit.com/r/qatar/comments/1qlj8kz) · Qatar Digital Library
 - [r/Filmmakers](https://www.reddit.com/r/Filmmakers/comments/1ysn8i2/prelinger_archivespublic_domain_and_stuff/) · Historic films (rights vary)
+
+
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/zetzpi) · ANNO / digiPress
+- [r/OSmaps](https://www.reddit.com/r/OSmaps/comments/1q13j22) · National Library of Scotland maps
+- [r/internetarchive](https://www.reddit.com/r/internetarchive/comments/1ynai3s/epa_archive_going_offline/) · EPA archives (Harvard official documentation verified separately)
 
 </details>

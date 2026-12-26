@@ -6,7 +6,7 @@ This is a snapshot from the network running the probe, not a guarantee of access
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
+Last checked 2026-12-25 23:10:40 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -23,7 +23,7 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [Library of Congress](https://www.loc.gov/collections/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
 | [Digital Public Library of America](https://dp.la/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
 | [Europeana](https://www.europeana.eu/en) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
-| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [British Library](https://www.bl.uk/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [National Library of China](https://www.nlc.cn/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
@@ -35,7 +35,7 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [Zenodo](https://zenodo.org/) | 🟢 Responded | Page response | Page reachable | Research outputs and datasets, access varies |
 | [OpenAlex](https://openalex.org/) | 🟢 Responded | Page response | Page reachable | Open scholarly metadata |
 | [Crossref](https://www.crossref.org/) | 🟢 Responded | Page response | Page reachable | Scholarly metadata and DOIs |
-| [World Bank Open Data](https://data.worldbank.org/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Open development data |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟢 Responded | Page response | Page reachable | Open development data |
 | [UN Data](https://data.un.org/) | 🟢 Responded | Page response | Page reachable | Open statistics |
 | [Libby](https://libbyapp.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
@@ -44,7 +44,7 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historic newspapers · Free collection / paid · Historic newspapers; subscription or pay-per-view, authorized downloads |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 Inconclusive | Page response | Unrecognized response | Historic newspapers · Free · New Zealand newspapers, magazines and letters; item rights vary |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 Responded | Page response | Page reachable | Maps and geography · Free, license conditions · Historical maps in JPG/JP2 |
-| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 Inconclusive | Page response | Access restricted or verification required | Museums and images · Free · CC0 images, 3D models and data |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟢 Responded | Page response | Page reachable | Museums and images · Free · CC0 images, 3D models and data |
 | [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 Inconclusive | Page response | Rate limited | Museums and images · Free · CC0 public-domain artwork images |
 | [LACMA Collections](https://collections.lacma.org/) | 🟢 Responded | Page response | Page reachable | Museums and images · Free public-domain / paid licensing · Public-domain images and licensed reproductions |
 | [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 Responded | Page response | Page reachable | Museums and images · Free · CC0 open artwork images |
@@ -60,6 +60,10 @@ Last checked 2026-12-25 17:08:41 UTC from the network running the probe.
 | [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Libraries and manuscripts · Free, item rights · Multilingual manuscripts, maps and rare books |
 | [Endangered Archives Programme](https://eap.bl.uk/) | 🟡 Inconclusive | Page response | Unrecognized response | Libraries and manuscripts · Free for research · Rare archival images; redistribution requires rights review |
 | [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historical audiovisual · Free viewing / selected downloads · Historical films; some public-domain downloads, check item rights |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free / paid high-resolution copies · Austrian historical newspapers and journals; PDF downloads subject to item rights |
+| [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free online holdings / paid reproduction on demand · German-language historical newspapers, scans and full-text search; downloads subject to item rights |
+| [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 Failed | Page response | Connection failed or upstream error | Maps and geography · Free viewing / paid copies where applicable · Historical maps and overlays; georeferenced views export JPEG, PNG or PDF; item rights vary |
+| [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 Responded | Page response | Page reachable | Government and historical records · Free, item rights · US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download |
 
 <!-- SOURCE_STATUS:END -->
 

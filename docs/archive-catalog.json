@@ -229,5 +229,49 @@
     "format": "历史影片，部分公版可下载，逐件核对权利",
     "format_en": "Historical films; some public-domain downloads, check item rights",
     "evidence": "https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "ANNO – Austrian Newspapers Online",
+    "url": "https://anno.onb.ac.at/",
+    "fee": "免费／高分辨率复制付费",
+    "fee_en": "Free / paid high-resolution copies",
+    "format": "奥地利历史报纸及期刊；PDF 下载按馆藏条件",
+    "format_en": "Austrian historical newspapers and journals; PDF downloads subject to item rights",
+    "evidence": "https://anno.onb.ac.at/node/11"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "digiPress – Bavarian State Library",
+    "url": "https://digipress.digitale-sammlungen.de/",
+    "fee": "免费在线馆藏／按需复制付费",
+    "fee_en": "Free online holdings / paid reproduction on demand",
+    "format": "德语历史报刊扫描及全文检索；已数字化的公版资料按许可下载",
+    "format_en": "German-language historical newspapers, scans and full-text search; downloads subject to item rights",
+    "evidence": "https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/"
+  },
+  {
+    "category": "地图与地理",
+    "category_en": "Maps and geography",
+    "name": "National Library of Scotland – Map Images",
+    "url": "https://maps.nls.uk/",
+    "fee": "免费浏览／部分付费复制",
+    "fee_en": "Free viewing / paid copies where applicable",
+    "format": "历史地图、叠加地图；地理配准视图可保存 JPEG、PNG、PDF；逐件许可",
+    "format_en": "Historical maps and overlays; georeferenced views export JPEG, PNG or PDF; item rights vary",
+    "evidence": "https://www.nls.uk/tools-for-research/copyright/"
+  },
+  {
+    "category": "政府与历史档案",
+    "category_en": "Government and historical records",
+    "name": "Harvard Library Innovation Lab – EPA Archive Mirror",
+    "url": "https://lil.law.harvard.edu/epa-archive-mirror/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载",
+    "format_en": "US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download",
+    "evidence": "https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/"
   }
 ]
