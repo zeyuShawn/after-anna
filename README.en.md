@@ -10,9 +10,9 @@
 
 **[Source status ↓](#source-status-monitoring)** · **[Latest updates ↓](#global-knowledge-and-community-watch)** · **[Local catalog search ↓](#cross-source-catalog-search)** · **[Contribute](CONTRIBUTING.md)**
 
-**[Archive directory](#historical-archives-by-category) · [Complete archive directory](docs/archive-catalog.en.md)** · **[Historical observation](#historical-service-monitoring)** · **[Save Anna](#save-anna--preservation-dashboard)**
+**[Archive directory](#historical-archives-by-category) · [Complete archive directory](docs/archive-catalog.en.md)** · **[Save Anna](#save-anna--protection-spotlight)**
 
-**Independent reading edition:** [Online observatory](https://zeyushawn.github.io/after-anna/) · [Static HTML](docs/index.html) (download and open in a browser, without relying on GitHub; external collections retain their individual connectivity and access conditions).
+**Online observatory:** [Home](https://zeyushawn.github.io/after-anna/) · [Status](https://zeyushawn.github.io/after-anna/status.html) · [Resource catalog](https://zeyushawn.github.io/after-anna/catalog.html) · [Community](https://zeyushawn.github.io/after-anna/community.html) · [Protection spotlight](https://zeyushawn.github.io/after-anna/save-anna.html) · [Standalone offline HTML](docs/offline.html) (download and open in a browser, without relying on GitHub; external collections retain their individual connectivity and access conditions).
 
 ## Source status monitoring
 
@@ -76,43 +76,50 @@ Last checked 2026-12-25 23:10:40 UTC from the network running the probe.
 | [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free online holdings / paid reproduction on demand · German-language historical newspapers, scans and full-text search; downloads subject to item rights |
 | [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 Failed | Page response | Connection failed or upstream error | Maps and geography · Free viewing / paid copies where applicable · Historical maps and overlays; georeferenced views export JPEG, PNG or PDF; item rights vary |
 | [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 Responded | Page response | Page reachable | Government and historical records · Free, item rights · US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download |
+| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:46+00:00 | Historical availability observation |
+| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🔴 Failed | Automatic page response | 🔴 Timed out · 2026-12-25T23:10:54+00:00 | Historical availability observation |
+| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 Inconclusive | Automatic page response + manual report | 🔴 Connection failed or upstream error · 2026-12-25T23:10:45+00:00；🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | Historical availability observation |
+| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:45+00:00 | Historical availability observation |
+| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-25T23:10:43+00:00 | Historical availability observation |
+| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-25T23:10:45+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-25T23:10:43+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-25T23:10:44+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-25T23:10:46+00:00 | Historical availability observation |
+| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | Historical availability observation |
+| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-25T23:10:49+00:00 | Historical availability observation |
+| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | Historical availability observation |
+| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 Inconclusive | Automatic page response | 🟡 Redirected to another domain · 2026-12-25T23:10:49+00:00 | Historical availability observation |
+| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-25T23:10:49+00:00 | Historical availability observation |
+| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | Historical availability observation |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | Public community observation |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | Public community observation |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | Public community observation |
+
+**Scope:** 52 public resources and 18 historical/community observations. Historical names without a verified public informational page link to their observation record; observations are not access recommendations. Manual feedback is network- and date-specific.
 
 <!-- SOURCE_STATUS:END -->
 
 [Source check methodology](docs/source-status.en.md) · [Architecture and maintenance](docs/architecture.md#architecture-and-maintenance)
 
-## Historical service monitoring
+## Global knowledge and community watch
 
-<!-- LEGACY_WATCH:START -->
+<!-- COMMUNITY_WATCH:START -->
 
-Historical monitoring, not a download directory. Automatic page checks describe only the probing network.
+### Daily watch · 2026-12-26 (Beijing time)
 
-| Service | Overall | Automatic observation | Manual evidence |
-| --- | --- | --- | --- |
-| LibGen — .bz | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:46+00:00 | — |
-| LibGen — .vg | 🔴 | 🔴 Timed out · 2026-12-25T23:10:54+00:00 | — |
-| Z-Library | 🟡 | 🔴 Connection failed or upstream error · 2026-12-25T23:10:45+00:00 | 🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) |
-| WeLib | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:45+00:00 | — |
-| My Anonamouse | 🟡 | 🟡 Access restricted or verification required · 2026-12-25T23:10:43+00:00 | — |
-| Anna’s Archive | 🟢 | 🟢 Notice page returned · 2026-12-25T23:10:45+00:00 | — |
-| Anna’s Archive — .pk | 🟢 | 🟢 Notice page returned · 2026-12-25T23:10:43+00:00 | — |
-| Anna’s Archive — .gd | 🟢 | 🟢 Notice page returned · 2026-12-25T23:10:44+00:00 | — |
-| Anna’s Archive Mirror Index | 🟡 | 🟡 Access restricted or verification required · 2026-12-25T23:10:46+00:00 | — |
-| Open SLUM | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | — |
-| Open SLUM 2.0 | 🟡 | 🟡 Unrecognized response · 2026-12-25T23:10:49+00:00 | — |
-| Libmirror | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | — |
-| bence 做种观测 | 🟡 | 🟡 Redirected to another domain · 2026-12-25T23:10:49+00:00 | — |
-| bence 历史数据 | 🟡 | 🟡 Unrecognized response · 2026-12-25T23:10:49+00:00 | — |
-| ATor | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:49+00:00 | — |
-| r/trackers | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | — |
-| r/Piracy | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | — |
-| r/Annas_Archive | 🟢 | 🟢 Page reachable · 2026-12-25T23:10:50+00:00 | — |
+**Newly catalogued resources (not new launches today):** older [r/Genealogy discussion of European newspapers](https://www.reddit.com/r/Genealogy/comments/zetzpi) and [r/OSmaps discussion](https://www.reddit.com/r/OSmaps/comments/1q13j22) led to ANNO, digiPress and National Library of Scotland historical maps. Discussions are discovery leads, not rights evidence; checked the [Austrian National Library PDF guide](https://anno.onb.ac.at/node/11), [Bavarian State Library digitized PDF access](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) and [NLS copyright guidance](https://www.nls.uk/tools-for-research/copyright/). High-resolution reproduction and reuse may require permission or fees.
 
-Manual feedback is date-specific and not independently verified; a failed probe is not a global outage.
+**Public data preservation:** The [Harvard Law School Library Innovation Lab announcement of December 11](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) describes its EPA Web Archive snapshot of historical webpages, PDFs, images and datasets. The public search entrance has now been verified and added to the government and historical records category. Item-specific rights still apply; this is not a launch today or proof of complete capture.
 
-<!-- LEGACY_WATCH:END -->
+**Official collection story:** The [Library of Congress manuscript blog on December 24](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) uses the papers of Robert Inglis Jr. to describe a family communication during a 1937 Arctic expedition. This is a research lead in existing collections, not a new digitization announcement.
 
-## Save Anna · Preservation dashboard
+**Designated Reddit communities:** checked the hot and new indexes of r/Annas_Archive, r/Piracy and r/trackers. The first still showed earlier impersonation concerns and discussion of academic access needs; no meaningful new public-collection or lawful preservation development was independently verified in the latter two. Public indexing lagged (hot listings by about 1–5 days and new listings by 6 or more days). Incomplete coverage does not establish an absence of new posts, and no verifiable original service restoration announcement surfaced.
+
+<!-- COMMUNITY_WATCH:END -->
+
+[Watch methodology and history](docs/community-watch.en.md)
+
+## Save Anna · Protection spotlight
 
 [![Save Anna · Community spotlight](docs/assets/save-anna.svg)](https://saveanna.org/)
 
@@ -133,24 +140,6 @@ Save Anna is an independent community preservation dashboard, not an official re
 Published aggregate counts, not file counts or proof of restored service. If a new snapshot cannot be verified, its previous timestamp is retained.
 
 <!-- SAVE_ANNA:END -->
-
-## Global knowledge and community watch
-
-<!-- COMMUNITY_WATCH:START -->
-
-### Daily watch · 2026-12-26 (Beijing time)
-
-**Newly catalogued resources (not new launches today):** older [r/Genealogy discussion of European newspapers](https://www.reddit.com/r/Genealogy/comments/zetzpi) and [r/OSmaps discussion](https://www.reddit.com/r/OSmaps/comments/1q13j22) led to ANNO, digiPress and National Library of Scotland historical maps. Discussions are discovery leads, not rights evidence; checked the [Austrian National Library PDF guide](https://anno.onb.ac.at/node/11), [Bavarian State Library digitized PDF access](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) and [NLS copyright guidance](https://www.nls.uk/tools-for-research/copyright/). High-resolution reproduction and reuse may require permission or fees.
-
-**Public data preservation:** The [Harvard Law School Library Innovation Lab announcement of December 11](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) describes its EPA Web Archive snapshot of historical webpages, PDFs, images and datasets. The public search entrance has now been verified and added to the government and historical records category. Item-specific rights still apply; this is not a launch today or proof of complete capture.
-
-**Official collection story:** The [Library of Congress manuscript blog on December 24](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) uses the papers of Robert Inglis Jr. to describe a family communication during a 1937 Arctic expedition. This is a research lead in existing collections, not a new digitization announcement.
-
-**Designated Reddit communities:** checked the hot and new indexes of r/Annas_Archive, r/Piracy and r/trackers. The first still showed earlier impersonation concerns and discussion of academic access needs; no meaningful new public-collection or lawful preservation development was independently verified in the latter two. Public indexing lagged (hot listings by about 1–5 days and new listings by 6 or more days). Incomplete coverage does not establish an absence of new posts, and no verifiable original service restoration announcement surfaced.
-
-<!-- COMMUNITY_WATCH:END -->
-
-[Watch methodology and history](docs/community-watch.en.md)
 
 ## Historical archives by category
 

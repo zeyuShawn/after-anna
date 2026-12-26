@@ -7,7 +7,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit
 from adapters import timestamp, download, UpstreamError
-from probe import check_entrance, split_marked_block
+from probe import check_entrance, split_marked_block, render_status_table
 from sites import STATE_LABELS, ENGLISH_STATE_LABELS
 
 ROOT = Path(__file__).resolve().parent
@@ -115,26 +115,6 @@ def icon(state):
     if state in ("failed", "timeout", "tls", "not_found"): return "🔴"
     return "🟡"
 
-def render_legacy(data, en=False):
-    lines = [
-        "Historical monitoring, not a download directory. Automatic page checks describe only the probing network." if en else "历史观察，不是下载目录。自动探测仅代表探测网络；公告页不代表服务恢复。",
-        "",
-        "| Service | Overall | Automatic observation | Manual evidence |" if en else "| 历史服务或观察项目 | 综合判断 | 自动探测 | 人工反馈 |",
-        "| --- | --- | --- | --- |",
-    ]
-    for row in data["legacy"]:
-        name, state = row["source"], row["state"]
-        dot = icon(state)
-        manual = "—"
-        if name == "Z-Library":
-            manual = MANUAL["en" if en else "zh"] + " · " + MANUAL["date"]
-            if dot != "🟢":
-                dot = "🟡"
-        label = (ENGLISH_STATE_LABELS if en else STATE_LABELS)[state]
-        lines.append(f"| {name} | {dot} | {icon(state)} {label} · {row['checked_at']} | {manual} |")
-    lines.extend(["", "Manual feedback is date-specific and not independently verified; a failed probe is not a global outage." if en else "人工反馈不是本次独立测试；探测失败不等于全球停服，登录也不等同于所有功能可用。"])
-    return "\n".join(lines)
-
 def render_save(data, en=False):
     r = data["save_anna"]
     title = ("Save Anna is an independent community preservation dashboard, not an official restoration announcement." if en else "Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公告。")
@@ -154,14 +134,17 @@ def main():
     with ThreadPoolExecutor(max_workers=8) as pool:
         legacy = list(pool.map(observe_legacy, LEGACY))
     data = {"legacy": legacy, "save_anna": save_anna(), "manual": MANUAL}
+    observations = json.loads((ROOT / "docs/source-status.json").read_text(encoding="utf-8"))
     updates = []
-    for en, filename in [(False,"README.md"),(True,"README.en.md")]:
+    for en, filename in [(False, "README.md"), (True, "README.en.md"),
+                         (False, "docs/source-status.md"), (True, "docs/source-status.en.md")]:
         path = ROOT / filename
-        text = path.read_text(encoding="utf-8")
-        for kind, content in [("LEGACY_WATCH",render_legacy(data,en)),("SAVE_ANNA",render_save(data,en))]:
-            before, _, after = split_marked_block(text,kind)
-            text = before + "\n\n" + content + "\n\n" + after
-        updates.append((path,text))
+        text = render_status_table(path.read_text(encoding="utf-8"), observations,
+                                   language="en" if en else "zh", historical=data)
+        if filename.startswith("README"):
+            before, _, after = split_marked_block(text, "SAVE_ANNA")
+            text = before + "\n\n" + render_save(data, en) + "\n\n" + after
+        updates.append((path, text))
     for path, text in updates:
         path.write_text(text,encoding="utf-8")
     (ROOT/"docs/historical-watch.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n", encoding="utf-8")
