@@ -13,6 +13,7 @@ from bs4 import BeautifulSoup
 
 from adapters import UpstreamError, fetch, run_query, timestamp
 from catalog import group_hits, isbn13
+from status_model import legacy_markdown_rows
 from sites import ENGLISH_SITE_NAMES, ENGLISH_SITE_ROLES, ENGLISH_STATE_LABELS, SITES, STATE_LABELS
 
 ROOT = Path(__file__).resolve().parent
@@ -96,7 +97,7 @@ def sync_community(root):
         path.write_text(updated, encoding="utf-8", newline="\n")
 
 
-def render_status_table(original, observations, *, language="zh", summary=False):
+def render_status_table(original, observations, *, language="zh", summary=False, historical=None):
     before, _, after = split_marked_block(original, "SOURCE_STATUS")
     checked_at = max(result["checked_at"] for result in observations).replace("T", " ").replace("+00:00", " UTC")
     english = language == "en"
@@ -160,6 +161,13 @@ def render_status_table(original, observations, *, language="zh", summary=False)
         name = ENGLISH_SITE_NAMES.get(item["source"], item["source"]) if english else item["source"]
         role = ENGLISH_SITE_ROLES.get(item["role"], item["role"]) if english else item["role"]
         lines.append(f"| [{name}]({item['url']}) | {connectivity} | {method} | {state} | {role} |")
+    if historical:
+        count = len(historical.get("legacy", []))
+        lines.extend(legacy_markdown_rows(historical, en=english))
+        lines.extend(["", (
+            f"**Scope:** {len(observations)} public resources and {count} historical/community observations. Historical names without a verified public informational page link to their observation record; observations are not access recommendations. Manual feedback is network- and date-specific."
+            if english else f"**监测范围：** {len(observations)} 个公共资源与 {count} 项历史／社区观察。未经核实的历史服务入口以该项观测记录为链接，不构成访问推荐。人工反馈仅代表报告网络及时间。"
+        )])
     return before + "\n\n" + "\n".join(lines) + "\n\n" + after
 
 
@@ -249,7 +257,9 @@ def main():
         )
         originals = [(lang, path, path.read_text(encoding="utf-8")) for lang, path in documents]
         observations = check_sources()
-        updates = [(path, render_status_table(original, observations, language=lang))
+        hist_path = ROOT / "docs" / "historical-watch.json"
+        historical = json.loads(hist_path.read_text(encoding="utf-8")) if hist_path.exists() else None
+        updates = [(path, render_status_table(original, observations, language=lang, historical=historical))
                    for lang, path, original in originals]
         for path, updated in updates:
             path.write_text(updated, encoding="utf-8", newline="\n")

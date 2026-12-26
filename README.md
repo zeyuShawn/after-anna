@@ -10,9 +10,9 @@
 
 **[浏览知识库状态 ↓](#来源状态监测)** · **[最新动态 ↓](#全球知识库动态与社区观察)** · **[本地书目检索 ↓](#跨源书目检索)** · **[参与贡献](CONTRIBUTING.md)**
 
-**[历史档案分类目录](#历史档案分类目录) · [完整分类目录](docs/archive-catalog.md)** · **[历史服务观察](#历史服务观察)** · **[Save Anna 专区](#save-anna--档案保存进展)**
+**[历史档案分类目录](#历史档案分类目录) · [完整分类目录](docs/archive-catalog.md)** · **[Save Anna 专区](#save-anna--保护专题)**
 
-**独立阅读版：** [在线知识库监测站](https://zeyushawn.github.io/after-anna/) · [下载静态 HTML](docs/index.html)（下载后本地浏览器打开，完全不依赖 GitHub；来源站点仍须按各自网络和访问条件访问）。
+**在线观察站：** [首页](https://zeyushawn.github.io/after-anna/) · [状态监测](https://zeyushawn.github.io/after-anna/status.html) · [资源目录](https://zeyushawn.github.io/after-anna/catalog.html) · [社区动态](https://zeyushawn.github.io/after-anna/community.html) · [保护专题](https://zeyushawn.github.io/after-anna/save-anna.html) · [下载离线阅读版](docs/offline.html)（下载后本地浏览器打开，完全不依赖 GitHub；来源站点仍须按各自网络和访问条件访问）。
 
 ## 来源状态监测
 
@@ -76,43 +76,50 @@
 | [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费在线馆藏／按需复制付费 · 德语历史报刊扫描及全文检索；已数字化的公版资料按许可下载 |
 | [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 地图与地理 · 免费浏览／部分付费复制 · 历史地图、叠加地图；地理配准视图可保存 JPEG、PNG、PDF；逐件许可 |
 | [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 有响应 | 页面响应 | 页面可达 | 政府与历史档案 · 免费（逐件许可） · 2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载 |
+| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:46+00:00 | 历史可用性观测 |
+| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🔴 检测失败 | 自动页面响应 | 🔴 超时 · 2026-12-25T23:10:54+00:00 | 历史可用性观测 |
+| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 未确认 | 自动页面响应 + 人工反馈 | 🔴 连接失败或上游错误 · 2026-12-25T23:10:45+00:00；🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | 历史可用性观测 |
+| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:45+00:00 | 历史可用性观测 |
+| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:43+00:00 | 历史可用性观测 |
+| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-25T23:10:45+00:00（未验证服务恢复） | 历史可用性观测 |
+| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-25T23:10:43+00:00（未验证服务恢复） | 历史可用性观测 |
+| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-25T23:10:44+00:00（未验证服务恢复） | 历史可用性观测 |
+| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:46+00:00 | 历史可用性观测 |
+| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 未确认 | 自动页面响应 | 🟡 跨域跳转 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | 社区公开动态观察 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | 社区公开动态观察 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | 社区公开动态观察 |
+
+**监测范围：** 52 个公共资源与 18 项历史／社区观察。未经核实的历史服务入口以该项观测记录为链接，不构成访问推荐。人工反馈仅代表报告网络及时间。
 
 <!-- SOURCE_STATUS:END -->
 
 [来源状态详情与检测口径](docs/source-status.md) · [架构与维护](docs/architecture.md)
 
-## 历史服务观察
+## 全球知识库动态与社区观察
 
-<!-- LEGACY_WATCH:START -->
+<!-- COMMUNITY_WATCH:START -->
 
-历史观察，不是下载目录。自动探测仅代表探测网络；公告页不代表服务恢复。
+### 2026-12-26 · 日更观察（北京时间）
 
-| 历史服务或观察项目 | 综合判断 | 自动探测 | 人工反馈 |
-| --- | --- | --- | --- |
-| LibGen — .bz | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:46+00:00 | — |
-| LibGen — .vg | 🔴 | 🔴 超时 · 2026-12-25T23:10:54+00:00 | — |
-| Z-Library | 🟡 | 🔴 连接失败或上游错误 · 2026-12-25T23:10:45+00:00 | 🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) |
-| WeLib | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:45+00:00 | — |
-| My Anonamouse | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:43+00:00 | — |
-| Anna’s Archive | 🟢 | 🟢 返回公告页 · 2026-12-25T23:10:45+00:00 | — |
-| Anna’s Archive — .pk | 🟢 | 🟢 返回公告页 · 2026-12-25T23:10:43+00:00 | — |
-| Anna’s Archive — .gd | 🟢 | 🟢 返回公告页 · 2026-12-25T23:10:44+00:00 | — |
-| Anna’s Archive Mirror Index | 🟡 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:46+00:00 | — |
-| Open SLUM | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | — |
-| Open SLUM 2.0 | 🟡 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | — |
-| Libmirror | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | — |
-| bence 做种观测 | 🟡 | 🟡 跨域跳转 · 2026-12-25T23:10:49+00:00 | — |
-| bence 历史数据 | 🟡 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | — |
-| ATor | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | — |
-| r/trackers | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | — |
-| r/Piracy | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | — |
-| r/Annas_Archive | 🟢 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | — |
+**新增馆藏目录（非今日新发布）**：从 [r/Genealogy 的既有欧洲报刊讨论](https://www.reddit.com/r/Genealogy/comments/zetzpi) 与 [r/OSmaps 地图讨论](https://www.reddit.com/r/OSmaps/comments/1q13j22) 发掘 ANNO、digiPress 和苏格兰国家图书馆历史地图。这些讨论是发现线索；费用、下载权限来自机构说明。分别核对 [奥地利国家图书馆 PDF 指南](https://anno.onb.ac.at/node/11)、[巴伐利亚馆开放数字化 PDF 说明](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) 与 [NLS 版权条件](https://www.nls.uk/tools-for-research/copyright/)。高分辨率复制或重新利用可能另需许可或费用。
 
-人工反馈不是本次独立测试；探测失败不等于全球停服，登录也不等同于所有功能可用。
+**开放数据保存**：[哈佛法学院图书馆创新实验室 12 月 11 日公告](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) 介绍其环保署 Web 档案副本，含历史网页、PDF、图像和数据集；现已核对公开搜索入口，加入政府与历史档案类。原有网页、资料逐件权利条件仍适用；不是今日新发布，也不表示完整复制。
 
-<!-- LEGACY_WATCH:END -->
+**官方馆藏故事：** [美国国会图书馆 12 月 24 日手稿博客](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) 借 Robert Inglis Jr. 档案讲述 1937 年北极探险期间一段家庭通信。这是既有馆藏的节日研究线索，而非新增数字化馆藏公告。
 
-## Save Anna · 档案保存进展
+**指定 Reddit 社区：** 已查看 r/Annas_Archive、r/Piracy、r/trackers 的热门与新帖索引。前者仍见既有冒名风险和学术获取需求讨论；后两者没有核实到与公共馆藏或合法保存相关的实质新进展。公开索引滞后（热门约 1–5 天，新帖约 6 天以上），不能据此断言没有新帖，也没有可核实的原服务恢复公告。
+
+<!-- COMMUNITY_WATCH:END -->
+
+[观察历史与筛选口径](docs/community-watch.md)
+
+## Save Anna · 保护专题
 
 [![Save Anna · Community spotlight](docs/assets/save-anna.svg)](https://saveanna.org/)
 
@@ -133,24 +140,6 @@ Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公�
 第三方公布的聚合种群统计，不是文件数，也不是原站恢复证据；新数据未能核实时保留上一快照的实际时间。
 
 <!-- SAVE_ANNA:END -->
-
-## 全球知识库动态与社区观察
-
-<!-- COMMUNITY_WATCH:START -->
-
-### 2026-12-26 · 日更观察（北京时间）
-
-**新增馆藏目录（非今日新发布）**：从 [r/Genealogy 的既有欧洲报刊讨论](https://www.reddit.com/r/Genealogy/comments/zetzpi) 与 [r/OSmaps 地图讨论](https://www.reddit.com/r/OSmaps/comments/1q13j22) 发掘 ANNO、digiPress 和苏格兰国家图书馆历史地图。这些讨论是发现线索；费用、下载权限来自机构说明。分别核对 [奥地利国家图书馆 PDF 指南](https://anno.onb.ac.at/node/11)、[巴伐利亚馆开放数字化 PDF 说明](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) 与 [NLS 版权条件](https://www.nls.uk/tools-for-research/copyright/)。高分辨率复制或重新利用可能另需许可或费用。
-
-**开放数据保存**：[哈佛法学院图书馆创新实验室 12 月 11 日公告](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) 介绍其环保署 Web 档案副本，含历史网页、PDF、图像和数据集；现已核对公开搜索入口，加入政府与历史档案类。原有网页、资料逐件权利条件仍适用；不是今日新发布，也不表示完整复制。
-
-**官方馆藏故事：** [美国国会图书馆 12 月 24 日手稿博客](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) 借 Robert Inglis Jr. 档案讲述 1937 年北极探险期间一段家庭通信。这是既有馆藏的节日研究线索，而非新增数字化馆藏公告。
-
-**指定 Reddit 社区：** 已查看 r/Annas_Archive、r/Piracy、r/trackers 的热门与新帖索引。前者仍见既有冒名风险和学术获取需求讨论；后两者没有核实到与公共馆藏或合法保存相关的实质新进展。公开索引滞后（热门约 1–5 天，新帖约 6 天以上），不能据此断言没有新帖，也没有可核实的原服务恢复公告。
-
-<!-- COMMUNITY_WATCH:END -->
-
-[观察历史与筛选口径](docs/community-watch.md)
 
 ## 历史档案分类目录
 

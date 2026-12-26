@@ -12,11 +12,14 @@
 ```sh
 python -m unittest discover -s tests
 python probe.py --refresh-readme
+python historical_watch.py
 python probe.py --sync-community
 python docs/reading-build/build.py README.md
 ```
 
-独立阅读页 `docs/index.html` 由 `docs/reading-build/build.py` 基于同一期首页生成，内置样式和筛选功能，可离线阅读，不调用 GitHub 或第三方脚本。来源链接仍需符合各自网站的访问条件。该文件也可部署到任意支持静态 HTML 的合规主机。
+静态站由 `docs/reading-build/build.py` 从公开来源 JSON、历史观察 JSON 与 README 社区摘要生成：首页 `docs/index.html`、状态监测 `status.html`、资源目录 `catalog.html`、社区动态 `community.html`、保护专题 `save-anna.html` 和关于 `about.html`；所有页面内嵌样式和筛选逻辑，不调用 GitHub 或第三方脚本。下载 `docs/offline.html` 可离线阅读所有板块。来源链接仍需符合各自网站的访问条件。
+
+`status_model.py` 统一历史记录与公共来源在五列表格中的呈现；历史记录原始 JSON 独立保存、不会混入正规目录。自动检查和人工证据保持各自的时间。每日运行历史探测后会重绘双语 README 与详情页的统一状态表；目录日增量由 `docs/catalog-edition.json` 随快照更新。
 
 ## Architecture and maintenance
 
@@ -29,4 +32,4 @@ python docs/reading-build/build.py README.md
 - **Catalog search:** local browser → `/api/search` → `adapters.py` → `catalog.py` → edition grouping. Exact ISBN matches require source-supplied identifiers. Some catalog entries are page-monitor-only.
 - **Community watch:** official notices, open collection updates and verifiable commentary are curated separately from measurements.
 
-The standalone reading edition at `docs/index.html` is built from the same README snapshot with `python docs/reading-build/build.py README.md`; it needs no network to display or filter the snapshot. Deploy it on a static host or open the downloaded file locally. External resources have their own access conditions.
+The multi-page observatory is built with `python docs/reading-build/build.py README.md` from the verified source snapshots and community digest. The generated home, status, catalog, community, protection and about pages use inline CSS and local filtering; `docs/offline.html` contains every section in a standalone file. Historical checks and public sources share one status table, while the public catalog remains separate. Rebuild all pages after refreshing both snapshots. `docs/catalog-edition.json` tracks daily additions without inventing new launches. External resources have their own access conditions.

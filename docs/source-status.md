@@ -64,6 +64,26 @@
 | [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费在线馆藏／按需复制付费 · 德语历史报刊扫描及全文检索；已数字化的公版资料按许可下载 |
 | [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 地图与地理 · 免费浏览／部分付费复制 · 历史地图、叠加地图；地理配准视图可保存 JPEG、PNG、PDF；逐件许可 |
 | [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 有响应 | 页面响应 | 页面可达 | 政府与历史档案 · 免费（逐件许可） · 2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载 |
+| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:46+00:00 | 历史可用性观测 |
+| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🔴 检测失败 | 自动页面响应 | 🔴 超时 · 2026-12-25T23:10:54+00:00 | 历史可用性观测 |
+| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 未确认 | 自动页面响应 + 人工反馈 | 🔴 连接失败或上游错误 · 2026-12-25T23:10:45+00:00；🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | 历史可用性观测 |
+| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:45+00:00 | 历史可用性观测 |
+| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:43+00:00 | 历史可用性观测 |
+| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-25T23:10:45+00:00（未验证服务恢复） | 历史可用性观测 |
+| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-25T23:10:43+00:00（未验证服务恢复） | 历史可用性观测 |
+| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-25T23:10:44+00:00（未验证服务恢复） | 历史可用性观测 |
+| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-25T23:10:46+00:00 | 历史可用性观测 |
+| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 未确认 | 自动页面响应 | 🟡 跨域跳转 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:49+00:00 | 历史可用性观测 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | 社区公开动态观察 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | 社区公开动态观察 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-25T23:10:50+00:00 | 社区公开动态观察 |
+
+**监测范围：** 52 个公共资源与 18 项历史／社区观察。未经核实的历史服务入口以该项观测记录为链接，不构成访问推荐。人工反馈仅代表报告网络及时间。
 
 <!-- SOURCE_STATUS:END -->
 
