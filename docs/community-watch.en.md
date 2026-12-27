@@ -8,6 +8,20 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-28 (Beijing time)
+
+**Newly catalogued resources (existing collections, not new launches):** [August 2024 local newspaper discussion in r/Genealogy](https://www.reddit.com/r/Genealogy/comments/1etdc7m) and an [October 2024 free newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1gggrd5) led to Oklahoma and Pennsylvania historical newspapers. The [Oklahoma download guide](https://gateway.okhistory.org/help/guide/downloading/) confirms page images, clippings and print-to-PDF; the [Penn State public-domain sample record](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/) lists PDF, JP2 and text. Both provide free browsing; check individual rights and reuse conditions, and no files were downloaded.
+
+**Preservation guidance supplement (December 21 notice):** the Library of Congress [preservation website redesign](https://blogs.loc.gov/preservation/2026/12/new-look/) reorganized resources by born-digital and digitization, audiovisual, and physical preservation specialisms, with collection care and emergency management guides. This is a recently published service structure update, not a new collection launch today. No major fresh collection announcement was verified in the past 24 hours.
+
+**Designated Reddit communities:** rechecked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers. Existing discussions on impersonation, access and long-term preservation persist; no independently verified new lawful open-collection development surfaced. Indexing lags several days to over a week; incomplete coverage is not proof of no new posts. No original service restoration was verified; no open repository Issues were found.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-27 (Beijing time)
 
 **Newly catalogued resources (existing collections, not new launches):** [r/Genealogy's March 3, 2026 newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1rj9rqr/any_place_to_read_free_news_archives/) and [August 25, 2024 state newspaper leads](https://www.reddit.com/r/Genealogy/comments/1f0njhw) pointed to Oregon and Georgia; an [April 22, 2025 European newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1k5hv3e) led to Estonia's DIGAR. Verified [Oregon PDF / JP2 access](https://oregonnews.uoregon.edu/help/), [Georgia PDF / JP2 access](https://gahistoricnewspapers.galileo.usg.edu/help/) and [DIGAR issue-specific access terms](https://dea.digar.ee/?a=p&l=en&p=about). Three historic newspaper resources are newly catalogued. Rights vary by item and some DIGAR content requires an authorized on-site workstation; check reuse permissions.
@@ -15,12 +29,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 **Digital preservation:** The Library of Congress [December 26 exhibition calendar](https://www.loc.gov/events/?all=true&c=50) includes a display of the replica synthetic DNA storage device. Its [official July explanation](https://blogs.loc.gov/loc/2026/07/americas-time-capsule-for-2276/) describes encoding selected digitized collection materials in a time capsule intended to be opened in 2276. This is an exhibition of an existing experiment, not a new open collection or proof of successful 250-year retrieval.
 
 **Designated Reddit communities:** a December 25 preservation-progress discussion in r/Annas_Archive received comments on December 26 expressing appreciation and discussing long-term preservation and coverage. These community claims do not establish preservation coverage or restoration of the original service; download links are omitted. Another discussion raised concerns about impersonation and sign-in requirements. No independently verifiable new lawful open-collection development surfaced in r/Piracy or r/trackers. Hot indexes lagged roughly two to six days and new listings about a week or more; incomplete indexing is not evidence of no new posts. No open repository Issues were found during this check.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-26 (Beijing time)
 

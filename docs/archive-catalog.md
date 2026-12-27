@@ -2,7 +2,7 @@
 
 ## 历史档案分类目录
 
-本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 28 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 30 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
 
 ### 历史报刊
 
@@ -17,6 +17,8 @@
 | [Historic Oregon Newspapers](https://oregonnews.uoregon.edu/) | 免费（逐件许可） | 俄勒冈州历史报纸；PDF、JP2、OCR；再利用核对单件权利 | [许可／下载条件](https://oregonnews.uoregon.edu/help/) |
 | [Georgia Historic Newspapers](https://gahistoricnewspapers.galileo.usg.edu/) | 免费（逐件许可） | 佐治亚州历史报纸；PDF、JP2、OCR；出版或商业使用核对许可 | [许可／下载条件](https://gahistoricnewspapers.galileo.usg.edu/help/) |
 | [DIGAR Estonian Articles](https://dea.digar.ee/?l=en) | 免费开放部分／部分馆内访问 | 爱沙尼亚历史报刊；开放期次 PDF、OCR；部分受限于授权工作站 | [许可／下载条件](https://dea.digar.ee/?a=p&l=en&p=about) |
+| [Oklahoma Digital Newspaper Program](https://gateway.okhistory.org/explore/collections/ODNP/) | 免费（逐件许可） | 俄克拉荷马州历史报纸；单页图像、裁剪及打印 PDF；再利用核对单件权利 | [许可／样例证据](https://gateway.okhistory.org/help/guide/downloading/) |
+| [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | 免费（逐件许可） | 宾夕法尼亚州历史报纸；公版样例 PDF、JP2、OCR；其余逐件核对 | [许可／样例证据](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/) |
 
 ### 地图与地理
 

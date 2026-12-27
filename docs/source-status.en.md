@@ -6,7 +6,7 @@ This is a snapshot from the network running the probe, not a guarantee of access
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-26 23:14:32 UTC from the network running the probe.
+Last checked 2026-12-27 23:15:03 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -67,26 +67,28 @@ Last checked 2026-12-26 23:14:32 UTC from the network running the probe.
 | [Historic Oregon Newspapers](https://oregonnews.uoregon.edu/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free, item rights · Oregon historic newspapers; PDF, JP2 and OCR; check individual reuse rights |
 | [Georgia Historic Newspapers](https://gahistoricnewspapers.galileo.usg.edu/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free, item rights · Georgia historic newspapers; PDF, JP2 and OCR; check publication or commercial-use permissions |
 | [DIGAR Estonian Articles](https://dea.digar.ee/?l=en) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historic newspapers · Free open items / restricted on-site access · Estonian historic newspapers and periodicals; PDF and OCR for open issues; some restricted to authorized workstations |
-| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:38+00:00 | Historical availability observation |
-| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🔴 Failed | Automatic page response | 🔴 Connection failed or upstream error · 2026-12-26T23:14:36+00:00 | Historical availability observation |
-| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 Inconclusive | Automatic page response + manual report | 🔴 Connection failed or upstream error · 2026-12-26T23:14:38+00:00；🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | Historical availability observation |
-| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:36+00:00 | Historical availability observation |
-| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-26T23:14:34+00:00 | Historical availability observation |
-| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-26T23:14:38+00:00 (service recovery not verified) | Historical availability observation |
-| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-26T23:14:36+00:00 (service recovery not verified) | Historical availability observation |
-| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-26T23:14:35+00:00 (service recovery not verified) | Historical availability observation |
-| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-26T23:14:37+00:00 | Historical availability observation |
-| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:39+00:00 | Historical availability observation |
-| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-26T23:14:41+00:00 | Historical availability observation |
-| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:39+00:00 | Historical availability observation |
-| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 Inconclusive | Automatic page response | 🟡 Redirected to another domain · 2026-12-26T23:14:39+00:00 | Historical availability observation |
-| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-26T23:14:39+00:00 | Historical availability observation |
-| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:41+00:00 | Historical availability observation |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:40+00:00 | Public community observation |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:40+00:00 | Public community observation |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-26T23:14:40+00:00 | Public community observation |
+| [Oklahoma Digital Newspaper Program](https://gateway.okhistory.org/explore/collections/ODNP/) | 🟡 Inconclusive | Page response | Unrecognized response | Historic newspapers · Free, item rights · Oklahoma historic newspapers; page images, clippings and print-to-PDF; check item rights |
+| [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | 🔴 Failed | Page response | Connection failed or upstream error | Historic newspapers · Free, item rights · Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights |
+| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🔴 Failed | Automatic page response | 🔴 Connection failed or upstream error · 2026-12-27T23:15:12+00:00 | Historical availability observation |
+| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:07+00:00 | Historical availability observation |
+| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 Inconclusive | Automatic page response + manual report | 🔴 Connection failed or upstream error · 2026-12-27T23:15:09+00:00；🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | Historical availability observation |
+| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:08+00:00 | Historical availability observation |
+| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-27T23:15:06+00:00 | Historical availability observation |
+| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-27T23:15:06+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-27T23:15:06+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-27T23:15:06+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-27T23:15:08+00:00 | Historical availability observation |
+| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:09+00:00 | Historical availability observation |
+| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-27T23:15:10+00:00 | Historical availability observation |
+| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:12+00:00 | Historical availability observation |
+| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 Inconclusive | Automatic page response | 🟡 Redirected to another domain · 2026-12-27T23:15:10+00:00 | Historical availability observation |
+| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-27T23:15:10+00:00 | Historical availability observation |
+| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:11+00:00 | Historical availability observation |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:12+00:00 | Public community observation |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:12+00:00 | Public community observation |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-27T23:15:12+00:00 | Public community observation |
 
-**Scope:** 55 public resources and 18 historical/community observations. Historical names without a verified public informational page link to their observation record; observations are not access recommendations. Manual feedback is network- and date-specific.
+**Scope:** 57 public resources and 18 historical/community observations. Historical names without a verified public informational page link to their observation record; observations are not access recommendations. Manual feedback is network- and date-specific.
 
 <!-- SOURCE_STATUS:END -->
 

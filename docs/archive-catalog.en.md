@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-28 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+30 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -17,6 +17,8 @@
 | [Historic Oregon Newspapers](https://oregonnews.uoregon.edu/) | Free, item rights | Oregon historic newspapers; PDF, JP2 and OCR; check individual reuse rights | [Access policy](https://oregonnews.uoregon.edu/help/) |
 | [Georgia Historic Newspapers](https://gahistoricnewspapers.galileo.usg.edu/) | Free, item rights | Georgia historic newspapers; PDF, JP2 and OCR; check publication or commercial-use permissions | [Access policy](https://gahistoricnewspapers.galileo.usg.edu/help/) |
 | [DIGAR Estonian Articles](https://dea.digar.ee/?l=en) | Free open items / restricted on-site access | Estonian historic newspapers and periodicals; PDF and OCR for open issues; some restricted to authorized workstations | [Access policy](https://dea.digar.ee/?a=p&l=en&p=about) |
+| [Oklahoma Digital Newspaper Program](https://gateway.okhistory.org/explore/collections/ODNP/) | Free, item rights | Oklahoma historic newspapers; page images, clippings and print-to-PDF; check item rights | [Access policy / item evidence](https://gateway.okhistory.org/help/guide/downloading/) |
+| [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | Free, item rights | Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights | [Access policy / item evidence](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/) |
 
 ### Maps and geography
 

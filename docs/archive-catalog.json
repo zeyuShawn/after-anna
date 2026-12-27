@@ -306,5 +306,27 @@
     "format": "爱沙尼亚历史报刊；开放期次 PDF、OCR；部分受限于授权工作站",
     "format_en": "Estonian historic newspapers and periodicals; PDF and OCR for open issues; some restricted to authorized workstations",
     "evidence": "https://dea.digar.ee/?a=p&l=en&p=about"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Oklahoma Digital Newspaper Program",
+    "url": "https://gateway.okhistory.org/explore/collections/ODNP/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "俄克拉荷马州历史报纸；单页图像、裁剪及打印 PDF；再利用核对单件权利",
+    "format_en": "Oklahoma historic newspapers; page images, clippings and print-to-PDF; check item rights",
+    "evidence": "https://gateway.okhistory.org/help/guide/downloading/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Pennsylvania Newspaper Archive",
+    "url": "https://panewsarchive.psu.edu/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "宾夕法尼亚州历史报纸；公版样例 PDF、JP2、OCR；其余逐件核对",
+    "format_en": "Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights",
+    "evidence": "https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/"
   }
 ]

@@ -8,6 +8,20 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-28 · 日更观察（北京时间）
+
+**新增馆藏目录（既有网站，非今日发布）**：从 [r/Genealogy 2024年8月美国地方报刊讨论](https://www.reddit.com/r/Genealogy/comments/1etdc7m) 和 [2024年10月免费报刊讨论](https://www.reddit.com/r/Genealogy/comments/1gggrd5) 发现俄克拉荷马与宾夕法尼亚的历史报纸入口，核对 [Oklahoma 官方下载说明](https://gateway.okhistory.org/help/guide/downloading/) 和 [Penn State 公版样例](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/)。前者允许保存单页影像、裁剪、打印为 PDF；后者样例明确标注公版并提供 PDF、JP2 和文字。两项免费查阅，其他单件内容及再利用条件需另查；未实际下载。
+
+**数字保存方法补充（12月21日公告）**：美国国会图书馆 [新版保存网站说明](https://blogs.loc.gov/preservation/2026/12/new-look/) 更新维护指南，将原生数字资料／数字化、影音与实体保护按专业领域分开管理，提供藏品维护和应急管理资料。这是已发布的官网结构调整，不是今日新馆藏发布；过去24小时未核实重大新馆藏公告。
+
+**指定 Reddit 社区：** 重新查看 r/Annas_Archive、r/Piracy、r/trackers 热门及新帖公开索引；热门仍有冒名风险、知识获取与长期保存的既有讨论，未发现可独立核实且与合法开放馆藏有关的新进展。索引存在数天至一周以上的滞后，不能据此断言没有新帖。未核实原服务恢复；无开放仓库 Issues。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-27 · 日更观察（北京时间）
 
 **新增馆藏目录（既有网站，非今日发布）**：从 [r/Genealogy 免费新闻档案讨论（2026-03-03）](https://www.reddit.com/r/Genealogy/comments/1rj9rqr/any_place_to_read_free_news_archives/) 和 [美国各州报刊线索（2024-08-25）](https://www.reddit.com/r/Genealogy/comments/1f0njhw) 发掘俄勒冈、佐治亚历史报纸；[欧洲报刊讨论（2025-04-22）](https://www.reddit.com/r/Genealogy/comments/1k5hv3e) 发掘爱沙尼亚 DIGAR。现核对 [俄勒冈 PDF / JP2 下载说明](https://oregonnews.uoregon.edu/help/)、[佐治亚 PDF / JP2 下载说明](https://gahistoricnewspapers.galileo.usg.edu/help/) 与 [DIGAR 逐期访问条件](https://dea.digar.ee/?a=p&l=en&p=about)，新增三项历史报刊来源。均仅开放部分或逐件授权；再利用核对单件许可，DIGAR 部分资料仅馆内授权工作站可访问。
@@ -15,12 +29,6 @@
 **数字保存专题：** 美国国会图书馆 [12月26日展览日程](https://www.loc.gov/events/?all=true&c=50) 继续展示合成 DNA 保存装置的复制品；[7月官方说明](https://blogs.loc.gov/loc/2026/07/americas-time-capsule-for-2276/) 介绍了将选定馆藏的数字副本编码后放入预计 2276 年开启的时间胶囊的实验。这是既有保存项目的展览，不是新馆藏开放或已验证 250 年读取的证明。
 
 **指定 Reddit 社区：** r/Annas_Archive 12月25日的保存进度讨论仍有26日评论，部分读者感谢协作、询问长期保存和资料覆盖；这是参与者的报告，不能核实保存覆盖或原服务恢复，亦不转载下载入口。另一讨论反映对冒名与要求登录页面的担忧。r/Piracy 与 r/trackers 未检索到可独立核实且与合法开放馆藏有关的新进展；热帖索引滞后约2–6天，新帖索引约一周以上，不能断言无新帖。仓库 Issues 本次未见开放条目。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-26 · 日更观察（北京时间）
 
