@@ -131,7 +131,7 @@ added_count = len(edition["added_urls"])
 
 # Community copy is untrusted. Escape all text and preserve only vetted institutional references.
 evidence_urls = {a["evidence"] for a in ARCHIVES if safe_https(a["evidence"])}
-VERIFIED_HOSTS = {"blogs.loc.gov", "www.loc.gov", "guides.loc.gov", "lil.law.harvard.edu"}
+VERIFIED_HOSTS = {"blogs.loc.gov", "www.loc.gov", "guides.loc.gov", "lil.law.harvard.edu", "ahcwyo.org", "www.uwyo.edu"}
 TOKEN = re.compile(r"\[([^\]\n]+)\]\((https?://[^\s)]+)\)|\*\*([^*\n]+)\*\*")
 def vetted(url):
     return bool(safe_https(url) and (url in evidence_urls or urlsplit(url).hostname in VERIFIED_HOSTS))

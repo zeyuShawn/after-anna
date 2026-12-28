@@ -2,106 +2,106 @@
   "legacy": [
     {
       "source": "LibGen — .bz",
-      "state": "failed",
-      "checked_at": "2026-12-27T23:15:12+00:00"
+      "state": "timeout",
+      "checked_at": "2026-12-28T23:10:40+00:00"
     },
     {
       "source": "LibGen — .vg",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:07+00:00"
+      "checked_at": "2026-12-28T23:10:29+00:00"
     },
     {
       "source": "Z-Library",
       "state": "failed",
-      "checked_at": "2026-12-27T23:15:09+00:00"
+      "checked_at": "2026-12-28T23:10:29+00:00"
     },
     {
       "source": "WeLib",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:08+00:00"
+      "checked_at": "2026-12-28T23:10:29+00:00"
     },
     {
       "source": "My Anonamouse",
       "state": "protected",
-      "checked_at": "2026-12-27T23:15:06+00:00"
+      "checked_at": "2026-12-28T23:10:28+00:00"
     },
     {
       "source": "Anna’s Archive",
       "state": "notice",
-      "checked_at": "2026-12-27T23:15:06+00:00"
+      "checked_at": "2026-12-28T23:10:27+00:00"
     },
     {
       "source": "Anna’s Archive — .pk",
       "state": "notice",
-      "checked_at": "2026-12-27T23:15:06+00:00"
+      "checked_at": "2026-12-28T23:10:28+00:00"
     },
     {
       "source": "Anna’s Archive — .gd",
       "state": "notice",
-      "checked_at": "2026-12-27T23:15:06+00:00"
+      "checked_at": "2026-12-28T23:10:28+00:00"
     },
     {
       "source": "Anna’s Archive Mirror Index",
       "state": "protected",
-      "checked_at": "2026-12-27T23:15:08+00:00"
+      "checked_at": "2026-12-28T23:10:29+00:00"
     },
     {
       "source": "Open SLUM",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:09+00:00"
+      "checked_at": "2026-12-28T23:10:30+00:00"
     },
     {
       "source": "Open SLUM 2.0",
       "state": "unexpected",
-      "checked_at": "2026-12-27T23:15:10+00:00"
+      "checked_at": "2026-12-28T23:10:31+00:00"
     },
     {
       "source": "Libmirror",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:12+00:00"
+      "checked_at": "2026-12-28T23:10:32+00:00"
     },
     {
       "source": "bence 做种观测",
       "state": "redirected",
-      "checked_at": "2026-12-27T23:15:10+00:00"
+      "checked_at": "2026-12-28T23:10:32+00:00"
     },
     {
       "source": "bence 历史数据",
       "state": "unexpected",
-      "checked_at": "2026-12-27T23:15:10+00:00"
+      "checked_at": "2026-12-28T23:10:32+00:00"
     },
     {
       "source": "ATor",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:11+00:00"
+      "checked_at": "2026-12-28T23:10:32+00:00"
     },
     {
       "source": "r/trackers",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:12+00:00"
+      "checked_at": "2026-12-28T23:10:31+00:00"
     },
     {
       "source": "r/Piracy",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:12+00:00"
+      "checked_at": "2026-12-28T23:10:31+00:00"
     },
     {
       "source": "r/Annas_Archive",
       "state": "page",
-      "checked_at": "2026-12-27T23:15:12+00:00"
+      "checked_at": "2026-12-28T23:10:33+00:00"
     }
   ],
   "save_anna": {
     "source": "Save Anna",
     "state": "page",
-    "checked_at": "2026-12-27T23:15:14+00:00",
+    "checked_at": "2026-12-28T23:10:42+00:00",
     "snapshot": {
       "total": 25386,
-      "dead": 4479,
-      "critical": 3832,
-      "endangered": 6543,
-      "healthy": 10532,
-      "scrape_time": "2026-12-27T23:10:00Z"
+      "dead": 4539,
+      "critical": 3743,
+      "endangered": 6067,
+      "healthy": 11037,
+      "scrape_time": "2026-12-28T23:10:01Z"
     }
   },
   "manual": {

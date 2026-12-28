@@ -64,7 +64,7 @@ class ReadingPagesTests(unittest.TestCase):
         # or archived observations. Check every current vetted institutional citation.
         source=(ROOT/"README.md").read_text().split("<!-- COMMUNITY_WATCH:START -->",1)[1].split("<!-- COMMUNITY_WATCH:END -->",1)[0]
         evidence={a["evidence"] for a in json.loads((DOCS/"archive-catalog.json").read_text())}
-        hosts={"blogs.loc.gov","www.loc.gov","guides.loc.gov","lil.law.harvard.edu"}
+        hosts={"blogs.loc.gov","www.loc.gov","guides.loc.gov","lil.law.harvard.edu", "ahcwyo.org", "www.uwyo.edu"}
         expected={u for u in re.findall(r"\]\((https://[^\s)]+)\)",source)
                   if u in evidence or urlsplit(u).hostname in hosts}
         self.assertTrue(expected, "Current digest must have a verified institutional citation")

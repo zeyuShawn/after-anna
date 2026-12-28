@@ -328,5 +328,27 @@
     "format": "宾夕法尼亚州历史报纸；公版样例 PDF、JP2、OCR；其余逐件核对",
     "format_en": "Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights",
     "evidence": "https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Welsh Journals Online",
+    "url": "https://journals.library.wales/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "威尔士历史期刊；单页 JPG、文章或整期 PDF、OCR；版权受限内容不显示",
+    "format_en": "Welsh historic journals; page JPG, article or issue PDF, OCR; restricted content omitted",
+    "evidence": "https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Utah Digital Newspapers",
+    "url": "https://newspapers.lib.utah.edu/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "犹他州历史报纸；单页影像、OCR、下载或打印；格式及再利用核对单件",
+    "format_en": "Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights",
+    "evidence": "https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461"
   }
 ]

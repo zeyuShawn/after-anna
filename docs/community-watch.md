@@ -8,6 +8,20 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-29 · 日更观察（北京时间）
+
+**新增馆藏目录（既有馆藏，非今日发布）**：由 [r/Genealogy 2025年10月免费报刊讨论及2026年1月评论](https://www.reddit.com/r/Genealogy/comments/1nzqn4v) 发掘威尔士国家图书馆与犹他州历史报刊。核对 [Welsh Journals 下载指南](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) 及 [Utah Digital Newspapers 馆方指南](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461)，新增两项免费查阅来源。前者提供单页 JPG、文章或整期 PDF，版权受限内容不可见；后者支持单页下载、打印及 OCR 查询，具体格式及再利用权利逐件确认。犹他站公开索引出现访问验证，不视为全球失联；本次没有下载文件。
+
+**全球馆藏动态（12月28日）：** 怀俄明大学 American Heritage Center [公开公告](https://ahcwyo.org/2026/12/28/operational-changes-coming-to-the-ahc-in-2027/) 称库房电动密集架故障令部分实体馆藏无法调阅。2027年1月起阅览室周一关闭，现场调阅须预约；研究资助暂缓。[大学官方 FAQ](https://www.uwyo.edu/ahc/faq.html) 说明受影响馆藏超过30%，没有确认恢复时间。此为实体调阅受限，不等于数字馆藏中断。
+
+**指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 热门与新帖；原有冒名及知识获取讨论持续可见；另一相关讨论的近期索引未提供可独立核实的新服务恢复证据。热门索引约4天至一周，新帖索引约一周以上，覆盖有限；未核实新增合法开放馆藏进展。仓库未见开放 Issues。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-28 · 日更观察（北京时间）
 
 **新增馆藏目录（既有网站，非今日发布）**：从 [r/Genealogy 2024年8月美国地方报刊讨论](https://www.reddit.com/r/Genealogy/comments/1etdc7m) 和 [2024年10月免费报刊讨论](https://www.reddit.com/r/Genealogy/comments/1gggrd5) 发现俄克拉荷马与宾夕法尼亚的历史报纸入口，核对 [Oklahoma 官方下载说明](https://gateway.okhistory.org/help/guide/downloading/) 和 [Penn State 公版样例](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/)。前者允许保存单页影像、裁剪、打印为 PDF；后者样例明确标注公版并提供 PDF、JP2 和文字。两项免费查阅，其他单件内容及再利用条件需另查；未实际下载。
@@ -15,12 +29,6 @@
 **数字保存方法补充（12月21日公告）**：美国国会图书馆 [新版保存网站说明](https://blogs.loc.gov/preservation/2026/12/new-look/) 更新维护指南，将原生数字资料／数字化、影音与实体保护按专业领域分开管理，提供藏品维护和应急管理资料。这是已发布的官网结构调整，不是今日新馆藏发布；过去24小时未核实重大新馆藏公告。
 
 **指定 Reddit 社区：** 重新查看 r/Annas_Archive、r/Piracy、r/trackers 热门及新帖公开索引；热门仍有冒名风险、知识获取与长期保存的既有讨论，未发现可独立核实且与合法开放馆藏有关的新进展。索引存在数天至一周以上的滞后，不能据此断言没有新帖。未核实原服务恢复；无开放仓库 Issues。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-27 · 日更观察（北京时间）
 
