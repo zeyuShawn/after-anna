@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "urls": [
     "https://www.gutenberg.org/",
     "https://librivox.org/",
@@ -57,10 +57,12 @@
     "https://gahistoricnewspapers.galileo.usg.edu/",
     "https://dea.digar.ee/?l=en",
     "https://gateway.okhistory.org/explore/collections/ODNP/",
-    "https://panewsarchive.psu.edu/"
+    "https://panewsarchive.psu.edu/",
+    "https://journals.library.wales/",
+    "https://newspapers.lib.utah.edu/"
   ],
   "added_urls": [
-    "https://gateway.okhistory.org/explore/collections/ODNP/",
-    "https://panewsarchive.psu.edu/"
+    "https://journals.library.wales/",
+    "https://newspapers.lib.utah.edu/"
   ]
 }

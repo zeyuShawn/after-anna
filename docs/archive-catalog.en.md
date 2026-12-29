@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-30 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+32 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -19,6 +19,8 @@
 | [DIGAR Estonian Articles](https://dea.digar.ee/?l=en) | Free open items / restricted on-site access | Estonian historic newspapers and periodicals; PDF and OCR for open issues; some restricted to authorized workstations | [Access policy](https://dea.digar.ee/?a=p&l=en&p=about) |
 | [Oklahoma Digital Newspaper Program](https://gateway.okhistory.org/explore/collections/ODNP/) | Free, item rights | Oklahoma historic newspapers; page images, clippings and print-to-PDF; check item rights | [Access policy / item evidence](https://gateway.okhistory.org/help/guide/downloading/) |
 | [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | Free, item rights | Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights | [Access policy / item evidence](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/) |
+| [Welsh Journals Online](https://journals.library.wales/) | Free, item rights | Welsh historic journals; page JPG, article or issue PDF, OCR; restricted content omitted | [Access policy / item evidence](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) |
+| [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | Free, item rights | Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights | [Access policy / item evidence](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461) |
 
 ### Maps and geography
 
