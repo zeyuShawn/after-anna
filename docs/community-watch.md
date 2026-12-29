@@ -8,6 +8,20 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-30 · 日更观察（北京时间）
+
+**新增馆藏目录（既有馆藏，非今日发布）**：从 [r/Genealogy 2024年6月22日家谱讨论及其评论](https://www.reddit.com/r/Genealogy/comments/1dls9gu) 和 [2026年11月 JACAR 社区介绍](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) 发现两项机构档案。荷兰国家图书馆 [Delpher 报刊数据说明](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) 阐明整期 PDF、单页 JP2 和 OCR；[网站使用条款](https://www.delpher.nl/over-delpher/gebruiksvoorwaarden) 要求逐件核对版权，受保护文件不得擅自再传播。日本国立公文书馆的亚洲历史资料中心（JACAR）[官方下载指南](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01) 支持 PDF/JPEG；[官方使用条款](https://www.jacar.go.jp/english/termsofuse.html) 说明再利用须遵守馆藏机构规定。均免费查阅，本次不下载馆藏文件。
+
+**全球学术资源动态（12月29日）：** Springer Nature 在 [发行人正式公告](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en) 中宣布 Nature.com 和 Springer Nature Link 已恢复已发表研究内容的访问，其他功能逐步恢复；新投稿系统将另行更新。此前 [12月28日相关作者讨论](https://www.reddit.com/r/AskAcademia/comments/1yvsmri/update_for_everyone_affected_by_the_springer/) 反映访问和投稿中断的担忧。北京时间30日07:07，本端点检查两站均返回跨域跳转，未独立验证全文或投稿服务；公告中的恢复不等于全部内容免费开放。
+
+**指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 热门及新帖。r/Annas_Archive 的12月28日帖子及29日评论仍在讨论后续保存与知识获取，不能独立核实其中的恢复主张；不转载未授权入口。其余两社区未发现可核实的合法开放馆藏新进展。公开热门索引滞后约5天至一周，新帖索引约一周以上；不代表没有新帖。仓库暂无开放 Issues。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-29 · 日更观察（北京时间）
 
 **新增馆藏目录（既有馆藏，非今日发布）**：由 [r/Genealogy 2025年10月免费报刊讨论及2026年1月评论](https://www.reddit.com/r/Genealogy/comments/1nzqn4v) 发掘威尔士国家图书馆与犹他州历史报刊。核对 [Welsh Journals 下载指南](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) 及 [Utah Digital Newspapers 馆方指南](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461)，新增两项免费查阅来源。前者提供单页 JPG、文章或整期 PDF，版权受限内容不可见；后者支持单页下载、打印及 OCR 查询，具体格式及再利用权利逐件确认。犹他站公开索引出现访问验证，不视为全球失联；本次没有下载文件。
@@ -15,12 +29,6 @@
 **全球馆藏动态（12月28日）：** 怀俄明大学 American Heritage Center [公开公告](https://ahcwyo.org/2026/12/28/operational-changes-coming-to-the-ahc-in-2027/) 称库房电动密集架故障令部分实体馆藏无法调阅。2027年1月起阅览室周一关闭，现场调阅须预约；研究资助暂缓。[大学官方 FAQ](https://www.uwyo.edu/ahc/faq.html) 说明受影响馆藏超过30%，没有确认恢复时间。此为实体调阅受限，不等于数字馆藏中断。
 
 **指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 热门与新帖；原有冒名及知识获取讨论持续可见；另一相关讨论的近期索引未提供可独立核实的新服务恢复证据。热门索引约4天至一周，新帖索引约一周以上，覆盖有限；未核实新增合法开放馆藏进展。仓库未见开放 Issues。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-28 · 日更观察（北京时间）
 

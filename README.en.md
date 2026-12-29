@@ -18,7 +18,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-28 23:10:25 UTC from the network running the probe.
+Last checked 2026-12-29 23:08:16 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -63,7 +63,7 @@ Last checked 2026-12-28 23:10:25 UTC from the network running the probe.
 | [Rijksmuseum](https://www.rijksmuseum.nl/en/collection) | 🟢 Responded | Page response | Page reachable | Museums and images · Free · Public-domain and CC0 collection images |
 | [NYPL Digital Collections](https://digitalcollections.nypl.org/) | 🟡 Inconclusive | Page response | Unrecognized response | Libraries and manuscripts · Free public-domain, item rights · Images, manuscripts and maps; verify item rights |
 | [US National Archives (NARA)](https://catalog.archives.gov/) | 🟡 Inconclusive | Page response | Unrecognized response | Government and historical records · Free digitized public records · US government records, photographs and documents |
-| [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | 🔴 Failed | Page response | Connection failed or upstream error | Government and historical records · Free registration / paid · Selected digitized files, paid reproduction options |
+| [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | 🟢 Responded | Page response | Page reachable | Government and historical records · Free registration / paid · Selected digitized files, paid reproduction options |
 | [Qatar Digital Library](https://www.qdl.qa/en) | 🟡 Inconclusive | Page response | Access restricted or verification required | Libraries and manuscripts · Free · Gulf historical archives, manuscripts and maps |
 | [Digital Library of the Caribbean (dLOC)](https://www.dloc.com/) | 🟢 Responded | Page response | Page reachable | Libraries and manuscripts · Free, item rights · Caribbean historic newspapers and book PDFs |
 | [JSTOR](https://www.jstor.org/) | 🟢 Responded | Page response | Page reachable | Open scholarship · Free open collections / subscription · Early Journal and OA; free reading does not imply downloads |
@@ -72,7 +72,7 @@ Last checked 2026-12-28 23:10:25 UTC from the network running the probe.
 | [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Libraries and manuscripts · Free, item rights · Multilingual manuscripts, maps and rare books |
 | [Endangered Archives Programme](https://eap.bl.uk/) | 🟡 Inconclusive | Page response | Unrecognized response | Libraries and manuscripts · Free for research · Rare archival images; redistribution requires rights review |
 | [National Screening Room](https://www.loc.gov/collections/national-screening-room/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historical audiovisual · Free viewing / selected downloads · Historical films; some public-domain downloads, check item rights |
-| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 🔴 Failed | Page response | Connection failed or upstream error | Historic newspapers · Free / paid high-resolution copies · Austrian historical newspapers and journals; PDF downloads subject to item rights |
+| [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free / paid high-resolution copies · Austrian historical newspapers and journals; PDF downloads subject to item rights |
 | [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free online holdings / paid reproduction on demand · German-language historical newspapers, scans and full-text search; downloads subject to item rights |
 | [National Library of Scotland – Map Images](https://maps.nls.uk/) | 🔴 Failed | Page response | Connection failed or upstream error | Maps and geography · Free viewing / paid copies where applicable · Historical maps and overlays; georeferenced views export JPEG, PNG or PDF; item rights vary |
 | [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 🟢 Responded | Page response | Page reachable | Government and historical records · Free, item rights · US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download |
@@ -83,26 +83,28 @@ Last checked 2026-12-28 23:10:25 UTC from the network running the probe.
 | [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | 🔴 Failed | Page response | Connection failed or upstream error | Historic newspapers · Free, item rights · Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights |
 | [Welsh Journals Online](https://journals.library.wales/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historic newspapers · Free, item rights · Welsh historic journals; page JPG, article or issue PDF, OCR; restricted content omitted |
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | 🔴 Failed | Page response | Connection failed or upstream error | Historic newspapers · Free, item rights · Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights |
-| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🔴 Failed | Automatic page response | 🔴 Timed out · 2026-12-28T23:10:40+00:00 | Historical availability observation |
-| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:29+00:00 | Historical availability observation |
-| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 Inconclusive | Automatic page response + manual report | 🔴 Connection failed or upstream error · 2026-12-28T23:10:29+00:00；🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | Historical availability observation |
-| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:29+00:00 | Historical availability observation |
-| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-28T23:10:28+00:00 | Historical availability observation |
-| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-28T23:10:27+00:00 (service recovery not verified) | Historical availability observation |
-| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-28T23:10:28+00:00 (service recovery not verified) | Historical availability observation |
-| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-28T23:10:28+00:00 (service recovery not verified) | Historical availability observation |
-| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-28T23:10:29+00:00 | Historical availability observation |
-| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:30+00:00 | Historical availability observation |
-| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-28T23:10:31+00:00 | Historical availability observation |
-| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:32+00:00 | Historical availability observation |
-| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 Inconclusive | Automatic page response | 🟡 Redirected to another domain · 2026-12-28T23:10:32+00:00 | Historical availability observation |
-| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-28T23:10:32+00:00 | Historical availability observation |
-| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:32+00:00 | Historical availability observation |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:31+00:00 | Public community observation |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:31+00:00 | Public community observation |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-28T23:10:33+00:00 | Public community observation |
+| [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free, item rights · Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse |
+| [Japan Center for Asian Historical Records (JACAR)](https://www.jacar.go.jp/english/) | 🟢 Responded | Page response | Page reachable | Government and historical records · Free, item rights · Modern historical Japan–Asia diplomatic and government records; PDF/JPEG downloads; check holding institution reuse conditions |
+| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:27+00:00 | Historical availability observation |
+| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:22+00:00 | Historical availability observation |
+| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 Inconclusive | Automatic page response + manual report | 🔴 Connection failed or upstream error · 2026-12-29T23:08:21+00:00；🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | Historical availability observation |
+| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:20+00:00 | Historical availability observation |
+| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-29T23:08:19+00:00 | Historical availability observation |
+| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-29T23:08:19+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-29T23:08:18+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-29T23:08:19+00:00 (service recovery not verified) | Historical availability observation |
+| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-29T23:08:20+00:00 | Historical availability observation |
+| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:22+00:00 | Historical availability observation |
+| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-29T23:08:22+00:00 | Historical availability observation |
+| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:22+00:00 | Historical availability observation |
+| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 Inconclusive | Automatic page response | 🟡 Redirected to another domain · 2026-12-29T23:08:23+00:00 | Historical availability observation |
+| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-29T23:08:23+00:00 | Historical availability observation |
+| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:23+00:00 | Historical availability observation |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:24+00:00 | Public community observation |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:24+00:00 | Public community observation |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:24+00:00 | Public community observation |
 
-**Scope:** 59 public resources and 18 historical/community observations. Historical names without a verified public informational page link to their observation record; observations are not access recommendations. Manual feedback is network- and date-specific.
+**Scope:** 61 public resources and 18 historical/community observations. Historical names without a verified public informational page link to their observation record; observations are not access recommendations. Manual feedback is network- and date-specific.
 
 <!-- SOURCE_STATUS:END -->
 
@@ -112,13 +114,13 @@ Last checked 2026-12-28 23:10:25 UTC from the network running the probe.
 
 <!-- COMMUNITY_WATCH:START -->
 
-### Daily watch · 2026-12-29 (Beijing time)
+### Daily watch · 2026-12-30 (Beijing time)
 
-**Newly catalogued resources (existing collections, not new launches):** an [October 2025 r/Genealogy newspaper discussion and January 2026 follow-up](https://www.reddit.com/r/Genealogy/comments/1nzqn4v) led to the National Library of Wales and Utah newspaper resources. Verified the [Welsh Journals download guide](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) and the [Utah Digital Newspapers institutional guide](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461). Both offer free browsing. Welsh Journals offers individual JPG pages and article or issue PDFs with restricted content omitted; Utah provides searchable OCR and download or print options, with item-specific format and reuse conditions. The public Utah index showed access verification; this is not evidence of global unavailability. No files were downloaded.
+**Newly catalogued resources (existing collections, not new launches):** the [June 22, 2024 r/Genealogy discussion and comments](https://www.reddit.com/r/Genealogy/comments/1dls9gu) and [November 2026 JACAR community introduction](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) provided leads. The National Library of the Netherlands [Delpher newspaper dataset guide](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) documents issue PDFs, page JP2 and OCR. Its [terms of use](https://www.delpher.nl/over-delpher/gebruiksvoorwaarden) require item-level copyright checks and prohibit unauthorized redistribution of protected items. Japan Center for Asian Historical Records (JACAR) provides PDF/JPEG downloads per its [official user guide](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01); [terms of use](https://www.jacar.go.jp/english/termsofuse.html) require observing holding-institution conditions. Both support free browsing. No collection files were downloaded.
 
-**Global collection update (December 28):** the University of Wyoming American Heritage Center [public notice](https://ahcwyo.org/2026/12/28/operational-changes-coming-to-the-ahc-in-2027/) reports that compact shelving failures have restricted access to physical collections. From January 2027 the reading room will close on Mondays, appointments are required and travel grants are suspended. The [university FAQ](https://www.uwyo.edu/ahc/faq.html) reports more than 30% of collections affected, with no confirmed recovery date. Physical access restrictions do not establish a digital outage.
+**Global scholarly-resource update (December 29):** Springer Nature [issuer announcement](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en) reports restoration of published research access on Nature.com and Springer Nature Link, with further functionality returning in stages and new-submission updates to follow. A [December 28 author discussion](https://www.reddit.com/r/AskAcademia/comments/1yvsmri/update_for_everyone_affected_by_the_springer/) reflects earlier access and submission concerns. Local endpoint checks at 07:07 Beijing on December 30 returned cross-domain redirects for both sites; full-text access and submission functionality were not independently verified. Restored access does not make all research openly licensed or free.
 
-**Designated Reddit communities:** checked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers. Existing impersonation and access discussions remain visible; no independently verifiable new original-service recovery or lawful open-collection developments surfaced. Hot index coverage lagged about four days to a week and new indexes about a week or more. No open repository Issues were found.
+**Designated Reddit communities:** checked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers. A December 28 thread and December 29 follow-up comments in r/Annas_Archive discussed preservation and knowledge access, but service restoration claims remain unverified. No unauthorized entrances are reproduced. No verified new lawful open-collection developments surfaced in the other two communities. Hot indexes lagged about five days to a week and new indexes about a week or more; absence of indexed threads does not mean no new posts. No open repository Issues were found.
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -134,13 +136,13 @@ Save Anna is an independent community preservation dashboard, not an official re
 
 **[Save Anna](https://saveanna.org/)**
 
-**Page check** 🟢 Page reachable · 2026-12-28T23:10:42+00:00
+**Page check** 🟢 Page reachable · 2026-12-29T23:08:28+00:00
 
-**Dashboard data timestamp** 2026-12-28T23:10:01Z
+**Dashboard data timestamp** 2026-12-29T22:10:02Z
 
 | Total | Dead | Critical | Endangered | Healthy |
 | ---: | ---: | ---: | ---: | ---: |
-| 25,386 | 4,539 | 3,743 | 6,067 | 11,037 |
+| 25,386 | 6,182 | 2,225 | 5,877 | 11,102 |
 
 Published aggregate counts, not file counts or proof of restored service. If a new snapshot cannot be verified, its previous timestamp is retained.
 
@@ -148,7 +150,7 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 
 ## Historical archives by category
 
-32 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+34 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -167,6 +169,7 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 | [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | Free, item rights | Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights | [Access policy / item evidence](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/) |
 | [Welsh Journals Online](https://journals.library.wales/) | Free, item rights | Welsh historic journals; page JPG, article or issue PDF, OCR; restricted content omitted | [Access policy / item evidence](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) |
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | Free, item rights | Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights | [Access policy / item evidence](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461) |
+| [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | Free, item rights | Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse | [Access policy / item evidence](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
 
 ### Maps and geography
 
@@ -203,6 +206,7 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 | [US National Archives (NARA)](https://catalog.archives.gov/) | Free digitized public records | US government records, photographs and documents | [Access policy](https://www.archives.gov/research/catalog/help/using) |
 | [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | Free registration / paid | Selected digitized files, paid reproduction options | [Access policy](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) |
 | [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | Free, item rights | US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download | [Access policy](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) |
+| [Japan Center for Asian Historical Records (JACAR)](https://www.jacar.go.jp/english/) | Free, item rights | Modern historical Japan–Asia diplomatic and government records; PDF/JPEG downloads; check holding institution reuse conditions | [Access policy / item evidence](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01) |
 
 ### Open scholarship
 
@@ -239,6 +243,9 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 - [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/zetzpi) · ANNO / digiPress
 - [r/OSmaps](https://www.reddit.com/r/OSmaps/comments/1q13j22) · National Library of Scotland maps
 - [r/internetarchive](https://www.reddit.com/r/internetarchive/comments/1ynai3s/epa_archive_going_offline/) · EPA archives (Harvard official documentation verified separately)
+
+- [r/Genealogy (2024-06-22)](https://www.reddit.com/r/Genealogy/comments/1dls9gu) · Delpher
+- [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
 
 </details>
 

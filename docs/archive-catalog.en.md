@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-32 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+34 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -21,6 +21,7 @@
 | [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | Free, item rights | Pennsylvania historic newspapers; public-domain sample PDF, JP2 and OCR; check item rights | [Access policy / item evidence](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/) |
 | [Welsh Journals Online](https://journals.library.wales/) | Free, item rights | Welsh historic journals; page JPG, article or issue PDF, OCR; restricted content omitted | [Access policy / item evidence](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) |
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | Free, item rights | Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights | [Access policy / item evidence](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461) |
+| [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | Free, item rights | Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse | [Access policy / item evidence](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
 
 ### Maps and geography
 
@@ -57,6 +58,7 @@
 | [US National Archives (NARA)](https://catalog.archives.gov/) | Free digitized public records | US government records, photographs and documents | [Access policy](https://www.archives.gov/research/catalog/help/using) |
 | [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | Free registration / paid | Selected digitized files, paid reproduction options | [Access policy](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) |
 | [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | Free, item rights | US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download | [Access policy](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) |
+| [Japan Center for Asian Historical Records (JACAR)](https://www.jacar.go.jp/english/) | Free, item rights | Modern historical Japan–Asia diplomatic and government records; PDF/JPEG downloads; check holding institution reuse conditions | [Access policy / item evidence](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01) |
 
 ### Open scholarship
 
@@ -93,5 +95,8 @@
 - [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/zetzpi) · ANNO / digiPress
 - [r/OSmaps](https://www.reddit.com/r/OSmaps/comments/1q13j22) · National Library of Scotland maps
 - [r/internetarchive](https://www.reddit.com/r/internetarchive/comments/1ynai3s/epa_archive_going_offline/) · EPA archives (Harvard official documentation verified separately)
+
+- [r/Genealogy (2024-06-22)](https://www.reddit.com/r/Genealogy/comments/1dls9gu) · Delpher
+- [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
 
 </details>

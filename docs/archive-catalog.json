@@ -350,5 +350,27 @@
     "format": "犹他州历史报纸；单页影像、OCR、下载或打印；格式及再利用核对单件",
     "format_en": "Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights",
     "evidence": "https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Delpher – National Library of the Netherlands",
+    "url": "https://www.delpher.nl/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "荷兰语历史报纸、期刊与书籍；报刊整期 PDF、单页 JP2、OCR；版权及再利用逐件核对",
+    "format_en": "Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse",
+    "evidence": "https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers"
+  },
+  {
+    "category": "政府与历史档案",
+    "category_en": "Government and historical records",
+    "name": "Japan Center for Asian Historical Records (JACAR)",
+    "url": "https://www.jacar.go.jp/english/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "日本近现代亚洲外交与政府档案；PDF、JPEG 下载；再利用须核对馆藏机构条款",
+    "format_en": "Modern historical Japan–Asia diplomatic and government records; PDF/JPEG downloads; check holding institution reuse conditions",
+    "evidence": "https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01"
   }
 ]
