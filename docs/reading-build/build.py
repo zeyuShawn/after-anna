@@ -242,7 +242,7 @@ def home(offline=False):
         metric("今日新收录来源", f"+{added_count}", "新收录不代表新发布"),
         metric("Save Anna", f"{snapshot['total']:,}" if snapshot else "—", "第三方聚合统计"),
     ])
-    return f'''<section id="home" class="hero"><div><div class="eyebrow">OPEN KNOWLEDGE / 全球开放知识库观察</div><h1>after-anna</h1><h2>人永远有检索知识的需求。</h2><p>追踪全球开放共享的知识库、公共数字馆藏与学术资源。<br>持续记录可用性、开放条件和可靠性。</p><div class="actions"><a class="button" href="{catalog_link}">浏览资源目录 →</a><a class="textlink" href="{nav_url("status",offline)}">查看来源监测 →</a></div></div>{graphic}</section>
+    return f'''<section id="home" class="hero"><div><div class="eyebrow">OPEN KNOWLEDGE / 全球开放知识库观察</div><h1>after-anna</h1><h2>人永远有检索知识的需求。</h2><div class="project-entry">{external("GitHub 开源项目 ↗","https://github.com/zeyuShawn/after-anna",cls="project-link",title="查看 after-anna 项目源码与更新记录")}</div><p>追踪全球开放共享的知识库、公共数字馆藏与学术资源。<br>持续记录可用性、开放条件和可靠性。</p><div class="actions"><a class="button" href="{catalog_link}">浏览资源目录 →</a><a class="textlink" href="{nav_url("status",offline)}">查看来源监测 →</a></div></div>{graphic}</section>
 <div class="metrics">{metrics}</div><p class="metric-time">最近一次实测：{esc(stamp)} 北京时间 · 每日更新</p>
 <div class="home-columns"><section><div class="section-header"><h2><span class="sectnum">01</span>资源目录</h2><a href="{catalog_link}">浏览全部 →</a></div>{''.join(lines)}</section>
 <section><div class="section-header"><h2><span class="sectnum">02</span>最新动态</h2><a href="{nav_url("community",offline)}">全部动态 →</a></div>{news}<p class="note">Reddit / 官方馆藏 / 新收录资源</p></section>
@@ -265,16 +265,18 @@ def status_page(offline=False):
             desc = r.get("tag", "社区观察")
         else:
             name_html = f'<a href="#{anchor}" title="该来源的公开实测记录">{esc(name)} ↗</a>'
-            desc = "历史观察 · 实测记录"
+            desc = r["tag"] + " · 历史观察"
         cls, label = ICON_DATA[r["icon"]]
         if kind == "public":
             actual = esc(r["result"]) + f'<small>{esc(date_cst(r["checked_at"]))} 北京时间</small>'
         else:
-            actual = esc(r["result"])  # retain time offsets and exact manual record
+            actual = esc(r["observed"]) + f'<small>{esc(date_cst(r["checked_at"]))} 北京时间</small>'
+            if r.get("manual_report") and r.get("manual_date"):
+                actual += f'<div class="manual-evidence">{esc(r["manual_report"])}<small>{esc(r["manual_date"])}</small></div>'
         query = esc(" ".join([name, desc, r["purpose"], r["result"]]).lower(), quote=True)
         rows.append(f'<tr id="{anchor}" data-kind="{kind}" data-category="{category}" data-status="{cls}" data-name="{esc(name,quote=True)}" data-order="{i}" data-query="{query}"><td>{name_html}<small>{esc(desc)}</small></td><td>{state_html(r["icon"])}</td><td>{esc(r["method"])}</td><td>{actual}</td><td>{esc(r["purpose"])}</td></tr>')
     summary = f'<div class="summary"><div><label>全部监测项</label><b>{nall}</b><small>公共资源与历史／社区记录</small></div><div><label>公共资源</label><b>{len(public)}</b><small>目录收录</small></div><div><label>原有观测记录</label><b>{len(legacy)}</b><small>统一纳入状态表</small></div><div><label>公共资源有响应</label><b class="green">{counts["🟢"]} / {len(public)}</b><small>{counts["🟡"]} 未确认 · {counts["🔴"]} 失败</small></div></div>'
-    copt = options([(k,v) for k,v,_ in GROUPS]+[("history","历史／社区观察")])
+    copt = options([(k,v) for k,v,_ in GROUPS]+[("monitoring","档案服务与保存监测"),("community","社区讨论")])
     return f'''<section class="page" id="status">{page_title("02 / SERVICE STATUS","来源状态监测","所有来源使用同一张状态表，包含原有历史与社区记录。页面响应与服务可用是不同的观测。",stamp+" 北京时间")}{summary}
 <div class="controls"><input id="status-q" type="search" placeholder="搜索来源名称、用途或状态" aria-label="搜索来源"><select id="status-kind" aria-label="来源类型"><option value="">全部来源 {nall}</option><option value="public">公共资源 {len(public)}</option><option value="history">历史／社区 {len(legacy)}</option></select><select id="status-category" aria-label="资源分类"><option value="">全部分类</option>{copt}</select><select id="status-filter" aria-label="连通性"><option value="">全部状态</option>{options(ICON_DATA.values())}</select><select id="status-sort" aria-label="排序"><option value="">默认顺序</option><option value="name">按名称</option><option value="state">按状态</option></select><span id="status-shown" class="shown" role="status">{nall} 项监测记录</span></div>
 <div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">来源</th><th scope="col">连通性</th><th scope="col">检测方式</th><th scope="col">实测状态</th><th scope="col">用途</th></tr></thead><tbody id="status-rows">{''.join(rows)}</tbody></table></div><p class="empty" id="status-empty" hidden>无符合条件的监测记录。</p>
