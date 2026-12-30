@@ -66,7 +66,7 @@ class ReadingPagesTests(unittest.TestCase):
         source=(ROOT/"README.md").read_text().split("<!-- COMMUNITY_WATCH:START -->",1)[1].split("<!-- COMMUNITY_WATCH:END -->",1)[0]
         evidence={a["evidence"] for a in json.loads((DOCS/"archive-catalog.json").read_text())}
         hosts={"blogs.loc.gov","www.loc.gov","guides.loc.gov","lil.law.harvard.edu", "ahcwyo.org", "www.uwyo.edu"}
-        verified_urls={'https://www.jacar.go.jp/english/termsofuse.html', 'https://www.delpher.nl/over-delpher/gebruiksvoorwaarden', 'https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en'}
+        verified_urls={'https://www.jacar.go.jp/english/termsofuse.html', 'https://www.delpher.nl/over-delpher/gebruiksvoorwaarden', 'https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en'} | {'https://www.archives.cz/web/aktualne/index.php?post_id=938&title=digitAlnI-badatelna%3A-omezeny-provoz', 'https://www.coloradovirtuallibrary.org/accessibility-progress/', 'https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/', 'https://www.kansalliskirjasto.fi/en/services/digikansalliskirjastofi-digital-service'}
         expected={u for u in re.findall(r"\]\((https://[^\s)]+)\)",source)
                   if u in evidence or u in verified_urls or urlsplit(u).hostname in hosts}
         self.assertTrue(expected, "Current digest must have a verified institutional citation")

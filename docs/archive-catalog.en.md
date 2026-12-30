@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-34 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+36 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -22,6 +22,8 @@
 | [Welsh Journals Online](https://journals.library.wales/) | Free, item rights | Welsh historic journals; page JPG, article or issue PDF, OCR; restricted content omitted | [Access policy / item evidence](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) |
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | Free, item rights | Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights | [Access policy / item evidence](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461) |
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | Free, item rights | Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse | [Access policy / item evidence](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
+| [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | Free, item rights | Colorado historical newspapers; page PDF and OCR; check item rights for reuse | [Access policy / item evidence](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) |
+| [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | Free open portion / some on-site access | Finnish newspapers, periodicals, books and manuscripts; OCR search and authorized downloads; newspaper download tool limited to pre-1919 material, other items by rights | [Access policy / item evidence](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) |
 
 ### Maps and geography
 
@@ -98,5 +100,7 @@
 
 - [r/Genealogy (2024-06-22)](https://www.reddit.com/r/Genealogy/comments/1dls9gu) · Delpher
 - [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
+- [r/Genealogy (2024-06-10)](https://www.reddit.com/r/Genealogy/comments/1da6ks8) · Colorado Historic Newspapers Collection
+- [r/Genealogy (2022-01-14)](https://www.reddit.com/r/Genealogy/comments/s3gqqr) · Digi – National Library of Finland
 
 </details>

@@ -2,7 +2,7 @@
 
 ## 历史档案分类目录
 
-本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 34 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 36 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
 
 ### 历史报刊
 
@@ -22,6 +22,8 @@
 | [Welsh Journals Online](https://journals.library.wales/) | 免费（逐件许可） | 威尔士历史期刊；单页 JPG、文章或整期 PDF、OCR；版权受限内容不显示 | [许可／样例证据](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) |
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | 免费（逐件许可） | 犹他州历史报纸；单页影像、OCR、下载或打印；格式及再利用核对单件 | [许可／样例证据](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461) |
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | 免费（逐件许可） | 荷兰语历史报纸、期刊与书籍；报刊整期 PDF、单页 JP2、OCR；版权及再利用逐件核对 | [许可／下载条件](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
+| [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | 免费（逐件许可） | 科罗拉多州历史报纸；单页 PDF、OCR；再利用核对逐件权利 | [许可／下载条件](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) |
+| [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | 免费开放部分／部分馆内访问 | 芬兰报纸、期刊、书籍及手稿；OCR 检索和授权资料下载；报纸下载工具限1919年前资料，其余按单件权利 | [许可／下载条件](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) |
 
 ### 地图与地理
 
@@ -98,5 +100,7 @@
 
 - [r/Genealogy (2024-06-22)](https://www.reddit.com/r/Genealogy/comments/1dls9gu) · Delpher
 - [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
+- [r/Genealogy (2024-06-10)](https://www.reddit.com/r/Genealogy/comments/1da6ks8) · Colorado Historic Newspapers Collection
+- [r/Genealogy (2022-01-14)](https://www.reddit.com/r/Genealogy/comments/s3gqqr) · Digi – National Library of Finland
 
 </details>

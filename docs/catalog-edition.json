@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "urls": [
     "https://www.gutenberg.org/",
     "https://librivox.org/",
@@ -61,10 +61,12 @@
     "https://journals.library.wales/",
     "https://newspapers.lib.utah.edu/",
     "https://www.delpher.nl/",
-    "https://www.jacar.go.jp/english/"
+    "https://www.jacar.go.jp/english/",
+    "https://www.coloradohistoricnewspapers.org/",
+    "https://digi.kansalliskirjasto.fi/"
   ],
   "added_urls": [
-    "https://www.delpher.nl/",
-    "https://www.jacar.go.jp/english/"
+    "https://www.coloradohistoricnewspapers.org/",
+    "https://digi.kansalliskirjasto.fi/"
   ]
 }
