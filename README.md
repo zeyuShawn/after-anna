@@ -96,7 +96,7 @@
 | [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-29T23:08:20+00:00 | 相关服务的历史入口索引；独立观察，不核验或推荐镜像。 |
 | [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 第三方影子图书馆服务在线状态监测；记录端点响应变化。 |
 | [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:22+00:00 | Open SLUM 的非官方监测页面；观察不同服务的连通性，不代表馆藏可用。 |
-| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 历史文献服务相关项目；观察站点状态，功能与授权未核实。 |
+| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 独立文献服务状态看板；记录站点响应与变动，不托管馆藏文件。 |
 | [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 未确认 | 自动页面响应 | 🟡 跨域跳转 · 2026-12-29T23:08:23+00:00 | 社区档案保存的聚合网络状态统计；仅用于长期趋势观察。 |
 | [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:23+00:00 | 保存网络历史统计接口；观察时序数据的响应，不代表原档案服务恢复。 |
 | [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:23+00:00 | 第三方档案保存网络健康观察与聚合统计项目；仅记录状态。 |

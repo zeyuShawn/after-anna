@@ -28,7 +28,7 @@ LEGACY_META = {
     "Anna’s Archive Mirror Index": ("monitoring", "档案服务观察", "相关服务的历史入口索引；独立观察，不核验或推荐镜像。", "Historical index of related services; observational record, no mirror verification or recommendation."),
     "Open SLUM": ("monitoring", "档案服务监测", "第三方影子图书馆服务在线状态监测；记录端点响应变化。", "Third-party shadow-library uptime monitoring; tracks endpoint response changes."),
     "Open SLUM 2.0": ("monitoring", "档案服务监测", "Open SLUM 的非官方监测页面；观察不同服务的连通性，不代表馆藏可用。", "Unofficial Open SLUM monitoring page; endpoint connectivity is not collection availability."),
-    "Libmirror": ("monitoring", "档案服务观察", "历史文献服务相关项目；观察站点状态，功能与授权未核实。", "Historical literature-service project; page status observed, functionality and rights unverified."),
+    "Libmirror": ("monitoring", "档案服务监测", "独立文献服务状态看板；记录站点响应与变动，不托管馆藏文件。", "Independent literature-service status board; reports endpoint changes and does not host collection files."),
     "bence 做种观测": ("monitoring", "数字保存统计", "社区档案保存的聚合网络状态统计；仅用于长期趋势观察。", "Aggregate community archive-preservation network statistics; trend observation only."),
     "bence 历史数据": ("monitoring", "数字保存统计", "保存网络历史统计接口；观察时序数据的响应，不代表原档案服务恢复。", "Preservation-network historical statistics endpoint; response does not indicate service recovery."),
     "ATor": ("monitoring", "数字保存统计", "第三方档案保存网络健康观察与聚合统计项目；仅记录状态。", "Third-party archive-preservation network health and aggregate statistics project; status observation only."),
