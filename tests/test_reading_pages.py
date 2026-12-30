@@ -104,6 +104,16 @@ print(m['inline']('**官方** [LOC](https://blogs.loc.gov/) [evil](https://evil.
         self.assertNotIn('href="https://blogs.loc.gov@',result)
         self.assertNotIn("<script>",result)
 
+    def test_home_project_entry_is_directly_below_slogan(self):
+        for page in ("index","offline"):
+            hero=self.read(page).select_one("#home")
+            slogan=hero.select_one("h2")
+            link=slogan.find_next_sibling().select_one("a.project-link")
+            self.assertEqual(link["href"],"https://github.com/zeyuShawn/after-anna")
+            self.assertEqual(link["target"],"_blank")
+            self.assertIn("noopener",link["rel"])
+            self.assertEqual(len(hero.select(".actions a")),2)
+
     def test_identity_and_protection(self):
         home=self.read("index")
         self.assertIsNotNone(home.select_one("svg.hero-graphic"))

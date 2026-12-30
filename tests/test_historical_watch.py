@@ -4,7 +4,7 @@ from pathlib import Path
 import unittest
 from bs4 import BeautifulSoup
 from sites import ARCHIVES, SITES
-from status_model import legacy_rows, legacy_markdown_rows, observation_id
+from status_model import legacy_rows, legacy_markdown_rows, observation_id, LEGACY_META
 import historical_watch as watch
 from probe import split_marked_block
 
@@ -28,6 +28,26 @@ class HistoricalWatchTests(unittest.TestCase):
     def test_notice_is_not_service_recovery(self):
         data={"legacy":[{"source":"Anna’s Archive","state":"notice","checked_at":"2026-12-25T17:00:00+00:00"}]}
         self.assertIn("未验证服务恢复",legacy_rows(data)[0]["result"])
+
+    def test_all_legacy_rows_have_specific_classification_and_description(self):
+        history=json.loads((DOCS/"historical-watch.json").read_text())
+        self.assertEqual(set(LEGACY_META), {x["source"] for x in history["legacy"]})
+        zh=legacy_rows(history)
+        en=legacy_rows(history,en=True)
+        for r,eng in zip(zh,en):
+            self.assertIn(r["group"], ("books","monitoring","community"))
+            self.assertTrue(r["tag"] and r["purpose"] and eng["purpose"])
+            self.assertNotIn("历史可用性观测",r["purpose"])
+            self.assertNotEqual(r["purpose"],eng["purpose"])
+        for name in ("status","offline"):
+            soup=BeautifulSoup((DOCS/(name+".html")).read_text(),"html.parser")
+            for r in zh:
+                row=soup.find(id=r["anchor"])
+                self.assertEqual(row["data-category"],r["group"])
+                self.assertEqual(row.select("td")[-1].get_text(),r["purpose"])
+                self.assertIn("北京时间",row.select("td")[3].select_one("small").get_text())
+            opts={o["value"] for o in soup.select("#status-category option")}
+            self.assertTrue({"books","monitoring","community"} <= opts)
 
     def test_archive_metadata_and_monitoring_match(self):
         urls={s.url for s in SITES}

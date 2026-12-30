@@ -73,24 +73,24 @@
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 历史报刊 · 免费（逐件许可） · 犹他州历史报纸；单页影像、OCR、下载或打印；格式及再利用核对单件 |
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费（逐件许可） · 荷兰语历史报纸、期刊与书籍；报刊整期 PDF、单页 JP2、OCR；版权及再利用逐件核对 |
 | [Japan Center for Asian Historical Records (JACAR)](https://www.jacar.go.jp/english/) | 🟢 有响应 | 页面响应 | 页面可达 | 政府与历史档案 · 免费（逐件许可） · 日本近现代亚洲外交与政府档案；PDF、JPEG 下载；再利用须核对馆藏机构条款 |
-| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:27+00:00 | 历史可用性观测 |
-| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 历史可用性观测 |
-| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 未确认 | 自动页面响应 + 人工反馈 | 🔴 连接失败或上游错误 · 2026-12-29T23:08:21+00:00；🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | 历史可用性观测 |
-| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:20+00:00 | 历史可用性观测 |
-| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-29T23:08:19+00:00 | 历史可用性观测 |
-| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:19+00:00（未验证服务恢复） | 历史可用性观测 |
-| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:18+00:00（未验证服务恢复） | 历史可用性观测 |
-| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:19+00:00（未验证服务恢复） | 历史可用性观测 |
-| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-29T23:08:20+00:00 | 历史可用性观测 |
-| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 历史可用性观测 |
-| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:22+00:00 | 历史可用性观测 |
-| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 历史可用性观测 |
-| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 未确认 | 自动页面响应 | 🟡 跨域跳转 · 2026-12-29T23:08:23+00:00 | 历史可用性观测 |
-| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:23+00:00 | 历史可用性观测 |
-| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:23+00:00 | 历史可用性观测 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | 社区公开动态观察 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | 社区公开动态观察 |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | 社区公开动态观察 |
+| [LibGen — .bz](https://zeyushawn.github.io/after-anna/status.html#observation-8d6acb293fdf) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:27+00:00 | 图书、学术文献的历史索引服务；馆藏授权与全文可用性未核实。 |
+| [LibGen — .vg](https://zeyushawn.github.io/after-anna/status.html#observation-537e67c6b678) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | LibGen 的另一历史端点；图书及学术文献索引，授权与全文可用性未核实。 |
+| [Z-Library](https://zeyushawn.github.io/after-anna/status.html#observation-c75e6f50f3bd) | 🟡 未确认 | 自动页面响应 + 人工反馈 | 🔴 连接失败或上游错误 · 2026-12-29T23:08:21+00:00；🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | 电子书与文献目录；登录状态因网络而异，馆藏授权未核实。 |
+| [WeLib](https://zeyushawn.github.io/after-anna/status.html#observation-759dccdb062d) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:20+00:00 | 电子书及文献目录类服务；馆藏范围、授权与访问条件未核实。 |
+| [My Anonamouse](https://zeyushawn.github.io/after-anna/status.html#observation-3394fbc7cfdf) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-29T23:08:19+00:00 | 会员制电子书、有声读物交流社区；访问受限，馆藏授权未核实。 |
+| [Anna’s Archive](https://zeyushawn.github.io/after-anna/status.html#observation-efd0aa09877b) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:19+00:00（未验证服务恢复） | 历史图书、论文与馆藏元数据聚合索引；原检索功能及授权未核实。 |
+| [Anna’s Archive — .pk](https://zeyushawn.github.io/after-anna/status.html#observation-85a53739b841) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:18+00:00（未验证服务恢复） | 原聚合文献索引的历史端点；页面响应不代表原检索功能恢复。 |
+| [Anna’s Archive — .gd](https://zeyushawn.github.io/after-anna/status.html#observation-e99f54a978fd) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:19+00:00（未验证服务恢复） | 原聚合文献索引的历史端点；页面响应不代表原检索功能恢复。 |
+| [Anna’s Archive Mirror Index](https://zeyushawn.github.io/after-anna/status.html#observation-83afc34b753b) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-29T23:08:20+00:00 | 相关服务的历史入口索引；独立观察，不核验或推荐镜像。 |
+| [Open SLUM](https://zeyushawn.github.io/after-anna/status.html#observation-56b78872cf66) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 第三方影子图书馆服务在线状态监测；记录端点响应变化。 |
+| [Open SLUM 2.0](https://zeyushawn.github.io/after-anna/status.html#observation-cb4bb76e4e6f) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:22+00:00 | Open SLUM 的非官方监测页面；观察不同服务的连通性，不代表馆藏可用。 |
+| [Libmirror](https://zeyushawn.github.io/after-anna/status.html#observation-e76d004b2494) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 历史文献服务相关项目；观察站点状态，功能与授权未核实。 |
+| [bence 做种观测](https://zeyushawn.github.io/after-anna/status.html#observation-3da73fc7ce1e) | 🟡 未确认 | 自动页面响应 | 🟡 跨域跳转 · 2026-12-29T23:08:23+00:00 | 社区档案保存的聚合网络状态统计；仅用于长期趋势观察。 |
+| [bence 历史数据](https://zeyushawn.github.io/after-anna/status.html#observation-0308a3f6b8b6) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:23+00:00 | 保存网络历史统计接口；观察时序数据的响应，不代表原档案服务恢复。 |
+| [ATor](https://zeyushawn.github.io/after-anna/status.html#observation-a27a8242b86e) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:23+00:00 | 第三方档案保存网络健康观察与聚合统计项目；仅记录状态。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | Reddit 社区：网络资源生态、服务状态和社区动态讨论。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | Reddit 社区：数字内容获取、版权和网络资源相关讨论。 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | Reddit 社区：Anna’s Archive 相关消息、服务变化和数字保存讨论。 |
 
 **监测范围：** 61 个公共资源与 18 项历史／社区观察。未经核实的历史服务入口以该项观测记录为链接，不构成访问推荐。人工反馈仅代表报告网络及时间。
 
