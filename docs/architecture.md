@@ -19,7 +19,7 @@ python docs/reading-build/build.py README.md
 
 静态站由 `docs/reading-build/build.py` 从公开来源 JSON、历史观察 JSON 与 README 社区摘要生成：首页 `docs/index.html`、状态监测 `status.html`、资源目录 `catalog.html`、社区动态 `community.html`、保护专题 `save-anna.html` 和关于 `about.html`；所有页面内嵌样式和筛选逻辑，不调用 GitHub 或第三方脚本。下载 `docs/offline.html` 可离线阅读所有板块。来源链接仍需符合各自网站的访问条件。
 
-`status_model.py` 统一历史记录与公共来源在五列表格中的呈现；历史记录原始 JSON 独立保存、不会混入正规目录。自动检查和人工证据保持各自的时间。每日运行历史探测后会重绘双语 README 与详情页的统一状态表；目录日增量由 `docs/catalog-edition.json` 随快照更新。
+`status_model.py` 统一历史记录与公共来源在五列表格中的呈现；历史记录原始 JSON 独立保存；资源目录包含单独标识的历史／社区观察分类，不计为已核实公共馆藏。链接与探测共用既有观测端点注册表 `legacy_sources.py`。自动检查和人工证据保持各自的时间。每日运行历史探测后会重绘双语 README 与详情页的统一状态表；目录日增量由 `docs/catalog-edition.json` 随快照更新。
 
 ## Architecture and maintenance
 
@@ -32,4 +32,4 @@ python docs/reading-build/build.py README.md
 - **Catalog search:** local browser → `/api/search` → `adapters.py` → `catalog.py` → edition grouping. Exact ISBN matches require source-supplied identifiers. Some catalog entries are page-monitor-only.
 - **Community watch:** official notices, open collection updates and verifiable commentary are curated separately from measurements.
 
-The multi-page observatory is built with `python docs/reading-build/build.py README.md` from the verified source snapshots and community digest. The generated home, status, catalog, community, protection and about pages use inline CSS and local filtering; `docs/offline.html` contains every section in a standalone file. Historical checks and public sources share one status table, while the public catalog remains separate. Rebuild all pages after refreshing both snapshots. `docs/catalog-edition.json` tracks daily additions without inventing new launches. External resources have their own access conditions.
+The multi-page observatory is built with `python docs/reading-build/build.py README.md` from the verified source snapshots and community digest. The generated home, status, catalog, community, protection and about pages use inline CSS and local filtering; `docs/offline.html` contains every section in a standalone file. Historical checks and public sources share one status table; catalog cards explicitly distinguish historical/community observations from verified public resources. The existing observation endpoint registry is shared between probes and presentation. Rebuild all pages after refreshing both snapshots. `docs/catalog-edition.json` tracks daily additions without inventing new launches. External resources have their own access conditions.

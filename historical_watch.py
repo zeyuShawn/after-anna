@@ -1,4 +1,4 @@
-"""Neutral legacy service monitoring, separate from the lawful resource directory.
+"""Neutral legacy service monitoring, separately classified from verified public resources.
 Only public page responsiveness and aggregate preservation statistics are observed.
 No search, sign-in, file transfer, or mirror recommendation is performed.
 """
@@ -9,88 +9,15 @@ from urllib.parse import urlsplit
 from adapters import timestamp, download, UpstreamError
 from probe import check_entrance, split_marked_block, render_status_table
 from sites import STATE_LABELS, ENGLISH_STATE_LABELS
+from legacy_sources import LEGACY
 
 ROOT = Path(__file__).resolve().parent
-LEGACY = [
-  [
-    "LibGen — .bz",
-    "https://libgen.bz/"
-  ],
-  [
-    "LibGen — .vg",
-    "https://libgen.vg/"
-  ],
-  [
-    "Z-Library",
-    "https://z-library.sk/"
-  ],
-  [
-    "WeLib",
-    "https://welib.gl/"
-  ],
-  [
-    "My Anonamouse",
-    "https://www.myanonamouse.net/"
-  ],
-  [
-    "Anna’s Archive",
-    "https://annas-archive.gl/"
-  ],
-  [
-    "Anna’s Archive — .pk",
-    "https://annas-archive.pk/"
-  ],
-  [
-    "Anna’s Archive — .gd",
-    "https://annas-archive.gd/"
-  ],
-  [
-    "Anna’s Archive Mirror Index",
-    "https://annas-archive.info/"
-  ],
-  [
-    "Open SLUM",
-    "https://open-slum.org/"
-  ],
-  [
-    "Open SLUM 2.0",
-    "https://open-slum.pages.dev/"
-  ],
-  [
-    "Libmirror",
-    "https://libmirror.com/"
-  ],
-  [
-    "bence 做种观测",
-    "https://aa.bence.gay/"
-  ],
-  [
-    "bence 历史数据",
-    "https://aa.bence.gay/api/history?range=24h"
-  ],
-  [
-    "ATor",
-    "https://project-elyx.github.io/ATor/"
-  ],
-  [
-    "r/trackers",
-    "https://www.reddit.com/r/trackers/"
-  ],
-  [
-    "r/Piracy",
-    "https://www.reddit.com/r/Piracy/"
-  ],
-  [
-    "r/Annas_Archive",
-    "https://www.reddit.com/r/Annas_Archive/"
-  ]
-]
 MANUAL = {"date": "2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8)", "zh": "🟢 人工反馈：特定网络可访问（此前可登录）", "en": "🟢 Manual report: accessible on a specific network (login previously worked)"}
 
 def observe_legacy(pair):
     name, url = pair
     row = check_entrance(name, urlsplit(url).hostname, url)
-    # No operational link or retrieved page content is published.
+    # Store only check metadata; no retrieved content, search result or file is published.
     return {k: row[k] for k in ("source", "state", "checked_at")}
 
 def save_anna():

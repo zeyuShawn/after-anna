@@ -35,6 +35,12 @@ GROUPS = [
     ("media", "自然史与影音", "科学史、历史影像"),
 ]
 groups = {key: label for key, label, _ in GROUPS}
+HISTORY_GROUPS = (
+    ("history-books", "历史图书与文献服务"),
+    ("history-monitoring", "档案服务与保存监测"),
+    ("history-community", "社区讨论"),
+)
+HISTORY_GROUP_MAP = {"books":"history-books", "monitoring":"history-monitoring", "community":"history-community"}
 archive_groups = {"历史报刊": "newspapers", "地图与地理": "visual", "博物馆与图像": "visual",
                   "公共馆藏与手稿": "books", "政府与历史档案": "government",
                   "开放学术文献": "scholarship", "自然史与科学史": "media", "历史影音": "media"}
@@ -226,6 +232,9 @@ def home(offline=False):
         link = catalog_link if offline else catalog_link + "?category=" + quote(key)
         attr = f' data-offline-category="{key}"' if offline else ""
         lines.append(f'<a class="category-line" href="{link}"{attr}><span class="num">{i:02}</span><span><b>{title}</b><small>{desc}</small></span><span class="arrow">↗</span></a>')
+    history_link = catalog_link if offline else catalog_link + "?category=history-all"
+    history_attr = ' data-offline-category="history-all"' if offline else ""
+    lines.append(f'<a class="category-line" href="{history_link}"{history_attr}><span class="num">07</span><span><b>历史／社区观察</b><small>{len(legacy)} 项观测记录 · 与公共馆藏区分</small></span><span class="arrow">↗</span></a>')
     take = []
     for kind in ("catalog", "reddit", "official"):
         r = next((s for s in stories if s["kind"] == kind and s not in take), None)
@@ -260,11 +269,15 @@ def status_page(offline=False):
         category = r.get("group", "history")
         name = r["name"]
         anchor = r.get("anchor", "public-" + str(i))
-        if kind == "public" or r.get("external"):
+        if kind == "public":
             name_html = external(name + " ↗", r["url"])
-            desc = r.get("tag", "社区观察")
+            desc = r.get("tag", "")
+        elif r.get("external"):
+            name_html = external(name + " ↗", r["url"], title="原有观测页面；非馆藏授权或可用性保证")
+            desc = r["tag"] + (" · 社区观察" if kind == "community" else " · 历史观察")
         else:
-            name_html = f'<a href="#{anchor}" title="该来源的公开实测记录">{esc(name)} ↗</a>'
+            detail = "#catalog-" + anchor if offline else "catalog.html#catalog-" + anchor
+            name_html = f'<a href="{detail}" title="查看该历史观测的目录记录">{esc(name)} →</a>'
             desc = r["tag"] + " · 历史观察"
         cls, label = ICON_DATA[r["icon"]]
         if kind == "public":
@@ -275,27 +288,45 @@ def status_page(offline=False):
                 actual += f'<div class="manual-evidence">{esc(r["manual_report"])}<small>{esc(r["manual_date"])}</small></div>'
         query = esc(" ".join([name, desc, r["purpose"], r["result"]]).lower(), quote=True)
         rows.append(f'<tr id="{anchor}" data-kind="{kind}" data-category="{category}" data-status="{cls}" data-name="{esc(name,quote=True)}" data-order="{i}" data-query="{query}"><td>{name_html}<small>{esc(desc)}</small></td><td>{state_html(r["icon"])}</td><td>{esc(r["method"])}</td><td>{actual}</td><td>{esc(r["purpose"])}</td></tr>')
-    summary = f'<div class="summary"><div><label>全部监测项</label><b>{nall}</b><small>公共资源与历史／社区记录</small></div><div><label>公共资源</label><b>{len(public)}</b><small>目录收录</small></div><div><label>原有观测记录</label><b>{len(legacy)}</b><small>统一纳入状态表</small></div><div><label>公共资源有响应</label><b class="green">{counts["🟢"]} / {len(public)}</b><small>{counts["🟡"]} 未确认 · {counts["🔴"]} 失败</small></div></div>'
+    summary = f'<div class="summary"><div><label>全部监测项</label><b>{nall}</b><small>公共资源与历史／社区记录</small></div><div><label>公共资源</label><b>{len(public)}</b><small>目录收录</small></div><div><label>原有观测记录</label><b>{len(legacy)}</b><small>状态与目录均可查阅</small></div><div><label>公共资源有响应</label><b class="green">{counts["🟢"]} / {len(public)}</b><small>{counts["🟡"]} 未确认 · {counts["🔴"]} 失败</small></div></div>'
     copt = options([(k,v) for k,v,_ in GROUPS]+[("monitoring","档案服务与保存监测"),("community","社区讨论")])
     return f'''<section class="page" id="status">{page_title("02 / SERVICE STATUS","来源状态监测","所有来源使用同一张状态表，包含原有历史与社区记录。页面响应与服务可用是不同的观测。",stamp+" 北京时间")}{summary}
 <div class="controls"><input id="status-q" type="search" placeholder="搜索来源名称、用途或状态" aria-label="搜索来源"><select id="status-kind" aria-label="来源类型"><option value="">全部来源 {nall}</option><option value="public">公共资源 {len(public)}</option><option value="history">历史／社区 {len(legacy)}</option></select><select id="status-category" aria-label="资源分类"><option value="">全部分类</option>{copt}</select><select id="status-filter" aria-label="连通性"><option value="">全部状态</option>{options(ICON_DATA.values())}</select><select id="status-sort" aria-label="排序"><option value="">默认顺序</option><option value="name">按名称</option><option value="state">按状态</option></select><span id="status-shown" class="shown" role="status">{nall} 项监测记录</span></div>
 <div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">来源</th><th scope="col">连通性</th><th scope="col">检测方式</th><th scope="col">实测状态</th><th scope="col">用途</th></tr></thead><tbody id="status-rows">{''.join(rows)}</tbody></table></div><p class="empty" id="status-empty" hidden>无符合条件的监测记录。</p>
-<div class="legend">{state_html("🟢","页面／查询有响应")}{state_html("🟡","受限或证据不一致")}{state_html("🔴","本次探测失败")}</div><p class="note">公开资源及已核实的社区名称直接打开对应网站，未核实的历史服务名称链接到该项公开观测记录。自动探测仅代表运行网络；人工反馈仅代表报告时间及网络。公告页并不代表原服务恢复。</p></section>'''
+<div class="legend">{state_html("🟢","页面／查询有响应")}{state_html("🟡","受限或证据不一致")}{state_html("🔴","本次探测失败")}</div><p class="note">来源名称打开原有观测页面或数据接口；历史记录并非合法开放馆藏或服务可用性的确认。自动探测仅代表运行网络；人工反馈仅代表报告时间及网络。公告页并不代表原服务恢复。</p></section>'''
 
 
-def catalog_page():
+def catalog_page(offline=False):
     cards = []
     for r in public:
         query = esc(" ".join([r["name"],r["category"],r["tag"],r["purpose"],r["format"],r["fee"]]).lower(),quote=True)
         cls, _ = ICON_DATA[r["icon"]]
         policy = external("官方访问说明 ↗", r["evidence"]) if r["evidence"] and safe_https(r["evidence"]) else '<span>按机构访问条件使用</span>'
         paid = " paid" if "付费" in r["fee"] or "订阅" in r["fee"] else ""
-        cards.append(f'<article class="source" data-query="{query}" data-status="{cls}" data-category="{r["group"]}" data-fee="{esc(r["fee"],quote=True)}" data-format="{esc((r["format"]+" "+r["purpose"]).lower(),quote=True)}"><div class="source-head"><span>{esc(r["tag"])}</span>{state_html(r["icon"])}</div><h3>{external(r["name"],r["url"])}</h3><p>{esc(r["format"])}</p><span class="fee-tag{paid}">{esc(r["fee"])}</span><div class="card-bottom">{policy}{external("访问馆藏 →",r["url"])}</div></article>')
-    side = [f'<button data-category-button="" aria-pressed="true">全部资源 <small>{len(public)}</small></button>']
+        cards.append(f'<article class="source" data-kind="public" data-query="{query}" data-status="{cls}" data-category="{r["group"]}" data-fee="{esc(r["fee"],quote=True)}" data-format="{esc((r["format"]+" "+r["purpose"]).lower(),quote=True)}"><div class="source-head"><span>{esc(r["tag"])}</span>{state_html(r["icon"])}</div><h3>{external(r["name"],r["url"])}</h3><p>{esc(r["format"])}</p><span class="fee-tag{paid}">{esc(r["fee"])}</span><div class="card-bottom">{policy}{external("访问馆藏 →",r["url"])}</div></article>')
+    cards.append(f'<div class="catalog-observation-heading" id="historical-observations"><div class="eyebrow">HISTORICAL / COMMUNITY OBSERVATION</div><h2>历史／社区观察 <small>{len(legacy)} 项</small></h2><p>以下为原有监测对象，与已核实的公共馆藏分开标识；页面响应不代表全文可用或取得授权。</p></div>')
+    for r in legacy:
+        group = HISTORY_GROUP_MAP.get(r["group"], "history-monitoring")
+        tag = r["tag"]
+        cls, _ = ICON_DATA[r["icon"]]
+        anchor = "catalog-" + r["anchor"]
+        status_link = "#" + r["anchor"] if offline else "status.html#" + r["anchor"]
+        detail = f'<a href="{status_link}">查看实测记录 →</a>'
+        title = external(r["name"], r["url"], title="原有监测页面；馆藏授权未核实") if r.get("external") else esc(r["name"])
+        action = external("打开观测页面 ↗", r["url"]) if r.get("external") else ""
+        query = esc(" ".join([r["name"],tag,r["purpose"],"历史 社区 观察",r["observed"]]).lower(),quote=True)
+        checked = esc(date_cst(r["checked_at"]))
+        manual = f'<small class="history-manual">{esc(r["manual_report"])} · {esc(r["manual_date"])}</small>' if r.get("manual_report") else ""
+        cards.append(f'<article class="source historical-source" id="{anchor}" data-kind="history" data-query="{query}" data-status="{cls}" data-category="{group}" data-fee="未核实" data-format=""><div class="source-head"><span>{esc(tag)} · 历史／社区</span>{state_html(r["icon"])}</div><h3>{title}</h3><p>{esc(r["purpose"])}</p><small class="history-checked">{esc(r["observed"])} · {checked} 北京时间</small>{manual}<span class="fee-tag">访问条件与授权未核实</span><div class="card-bottom">{detail}{action}</div></article>')
+    side = [f'<button data-category-button="" aria-pressed="true">全部记录 <small>{nall}</small></button>']
     for key,label,desc in GROUPS:
         side.append(f'<button data-category-button="{key}" aria-pressed="false">{label} <small>{sum(r["group"]==key for r in public)}</small></button>')
-    return f'''<section class="page" id="catalog">{page_title("03 / RESOURCE CATALOG","全球开放资源目录","按资料类型、费用与文件格式查找公开馆藏。历史服务观察归入状态监测，不混入开放资源目录。",f"收录 {len(public)} 个公共来源")}
-<div class="catalog-layout"><aside class="categories" aria-label="资源分类"><h3>分类索引</h3>{''.join(side)}</aside><div class="catalog-body"><div class="controls"><input id="q" type="search" placeholder="搜索名称、档案类型或文件格式" aria-label="搜索档案"><select id="category" aria-label="资源分类"><option value="">全部分类</option>{options([(g,l) for g,l,_ in GROUPS])}</select><select id="fee" aria-label="访问条件"><option value="">全部费用</option><option value="免费">含免费资源</option><option value="paid">含付费或订阅</option><option value="订阅">含订阅</option><option value="借阅">授权借阅</option></select><select id="format" aria-label="文件与资料类型"><option value="">全部格式</option><option value="pdf">PDF</option><option value="jpg">JPG</option><option value="png">PNG</option><option value="ocr">OCR</option><option value="图像">图像</option><option value="数据">数据</option><option value="地图">地图</option><option value="音">影音</option></select><select id="filter" aria-label="资源状态"><option value="">全部状态</option>{options(ICON_DATA.values())}</select><span id="shown" class="shown" role="status">{len(public)} 个来源</span></div><div class="catalog-grid" id="sources">{''.join(cards)}</div><p id="empty" hidden class="empty">没有匹配的资源，尝试其他关键词。</p><p class="note">费用标签描述访问路径；免费下载不代表无限制再利用。是否可下载与再传播，以具体馆藏和机构正式授权为准。</p></div></div></section>'''
+    side.append(f'<button data-category-button="history-all" aria-pressed="false">历史／社区观察 <small>{len(legacy)}</small></button>')
+    for key, label in HISTORY_GROUPS:
+        side.append(f'<button class="historical-category" data-category-button="{key}" aria-pressed="false">{label} <small>{sum(HISTORY_GROUP_MAP.get(r["group"])==key for r in legacy)}</small></button>')
+    categories = [(g,l) for g,l,_ in GROUPS] + [("history-all","全部历史／社区观察")] + list(HISTORY_GROUPS)
+    return f'''<section class="page" id="catalog">{page_title("03 / RESOURCE CATALOG","全球开放资源目录","按资料类型、费用与文件格式查找开放馆藏，并查阅独立标识的历史／社区观察。",f"{len(public)} 个公共来源 · {len(legacy)} 项历史／社区观察")}
+<div class="catalog-layout"><aside class="categories" aria-label="资源分类"><h3>分类索引</h3>{''.join(side)}</aside><div class="catalog-body"><div class="controls"><input id="q" type="search" placeholder="搜索来源名称、档案类型或文件格式" aria-label="搜索档案"><select id="category" aria-label="资源分类"><option value="">全部分类</option>{options(categories)}</select><select id="fee" aria-label="访问条件"><option value="">全部费用</option><option value="免费">含免费资源</option><option value="paid">含付费或订阅</option><option value="订阅">含订阅</option><option value="借阅">授权借阅</option><option value="未核实">访问条件未核实</option></select><select id="format" aria-label="文件与资料类型"><option value="">全部格式</option><option value="pdf">PDF</option><option value="jpg">JPG</option><option value="png">PNG</option><option value="ocr">OCR</option><option value="图像">图像</option><option value="数据">数据</option><option value="地图">地图</option><option value="音">影音</option></select><select id="filter" aria-label="资源状态"><option value="">全部状态</option>{options(ICON_DATA.values())}</select><span id="shown" class="shown" role="status">{nall} 项目录记录</span></div><div class="catalog-grid" id="sources">{''.join(cards)}</div><p id="empty" hidden class="empty">没有匹配的记录，尝试其他关键词。</p><p class="note">公共资源费用标签描述访问路径；历史／社区观察不属于已核实的开放馆藏，不提供下载或镜像推荐。免费下载不代表无限制再利用。是否可下载与再传播，以具体馆藏和机构正式授权为准。</p></div></div></section>'''
 
 
 def community_page(offline=False):
@@ -336,7 +367,7 @@ pages = {"index":home(), "status":status_page(), "catalog":catalog_page(),
          "community":community_page(), "save-anna":save_page(), "about":about_page()}
 for filename, body in pages.items():
     (DOCS / (filename+".html")).write_text(render("save" if filename=="save-anna" else filename,body),encoding="utf-8")
-offline = home(True) + "\n".join('<div class="offline-only">'+body+'</div>' for body in [status_page(True),catalog_page(),community_page(True),save_page(),about_page(True)])
+offline = home(True) + "\n".join('<div class="offline-only">'+body+'</div>' for body in [status_page(True),catalog_page(True),community_page(True),save_page(),about_page(True)])
 (DOCS/"offline.html").write_text(render("offline",offline,offline=True),encoding="utf-8")
 edition_path.write_text(json.dumps(edition,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps({"public":len(public),"legacy":len(legacy),"rows":nall,"counts":counts,"stamp":stamp,"new":added_count,"pages":list(pages)+["offline"]},ensure_ascii=False))

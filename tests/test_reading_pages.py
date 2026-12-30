@@ -49,7 +49,8 @@ class ReadingPagesTests(unittest.TestCase):
         soup=self.read("offline")
         for section in ("home","status","catalog","community","save","about"):
             self.assertIsNotNone(soup.find(id=section))
-        self.assertEqual(len(soup.select("article.source")),len(SITES))
+        self.assertEqual(len(soup.select("article.source[data-kind=public]")),len(SITES))
+        self.assertEqual(len(soup.select("article.source[data-kind=history]")),len(json.loads((DOCS/"historical-watch.json").read_text())["legacy"]))
         self.assertEqual(len(soup.select("#status-rows tr")),len(SITES)+len(json.loads((DOCS/"historical-watch.json").read_text())["legacy"]))
         self.assertIn("保护专题",soup.get_text())
 
@@ -87,6 +88,27 @@ assert(context.feeMatches('开放专区免费／订阅','paid'));
 assert(context.feeMatches('部分付费','paid'));
 assert(!context.feeMatches('完全免费','paid'));
 assert(!context.feeMatches('部分付费','订阅'));
+"""
+        subprocess.run(["node","-e",program],cwd=ROOT,input=json.dumps(records,ensure_ascii=False),text=True,check=True,capture_output=True)
+
+    @unittest.skipUnless(shutil.which("node"), "Node is not installed")
+    def test_history_catalog_filters(self):
+        soup=self.read("catalog")
+        records=[{"name":x.select_one("h3").get_text(), "dataset":{key.removeprefix("data-"):value for key,value in x.attrs.items() if key.startswith("data-")}}
+                 for x in soup.select("article.source")]
+        program="""
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const records=JSON.parse(fs.readFileSync(0,'utf8'));
+const inputs=Object.fromEntries(["q","filter","category","fee","format"].map(k=>[k,{value:"",addEventListener(){}}]));
+const nodes={...inputs,sources:{querySelectorAll(){return records}},shown:{},empty:{}, "historical-observations":{}};
+const context=vm.createContext({document:{getElementById(id){return nodes[id]||null},querySelectorAll(){return []},body:{dataset:{page:"catalog"}}},URLSearchParams,location:{search:"",hash:""}});
+vm.runInContext(fs.readFileSync('docs/reading-build/filters.js','utf8'),context);
+function visible(){return records.filter(r=>!r.hidden)}
+context.catalogFilter();assert.strictEqual(visible().length,records.length);
+inputs.category.value="history-all";context.catalogFilter();assert(visible().length>0);assert(visible().every(r=>r.dataset.kind==="history"));assert.strictEqual(nodes["historical-observations"].hidden,false);
+inputs.category.value="";inputs.q.value="z-library";context.catalogFilter();assert.strictEqual(visible().length,1);assert.strictEqual(visible()[0].name,"Z-Library");
+inputs.q.value="";inputs.fee.value="paid";context.catalogFilter();assert(visible().length>0);assert(visible().every(r=>r.dataset.kind==="public"));assert.strictEqual(nodes["historical-observations"].hidden,true);
+inputs.fee.value="未核实";context.catalogFilter();assert(visible().every(r=>r.dataset.kind==="history"));
 """
         subprocess.run(["node","-e",program],cwd=ROOT,input=json.dumps(records,ensure_ascii=False),text=True,check=True,capture_output=True)
 

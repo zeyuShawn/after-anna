@@ -165,8 +165,8 @@ def render_status_table(original, observations, *, language="zh", summary=False,
         count = len(historical.get("legacy", []))
         lines.extend(legacy_markdown_rows(historical, en=english))
         lines.extend(["", (
-            f"**Scope:** {len(observations)} public resources and {count} historical/community observations. Historical names without a verified public informational page link to their observation record; observations are not access recommendations. Manual feedback is network- and date-specific."
-            if english else f"**监测范围：** {len(observations)} 个公共资源与 {count} 项历史／社区观察。未经核实的历史服务入口以该项观测记录为链接，不构成访问推荐。人工反馈仅代表报告网络及时间。"
+            f"**Scope:** {len(observations)} public resources and {count} historical/community observations. Historical names link to the observed page or data endpoint; these are monitoring references, not verified collection-access recommendations. Manual feedback is network- and date-specific."
+            if english else f"**监测范围：** {len(observations)} 个公共资源与 {count} 项历史／社区观察。历史服务名称链接到原有观测页面或数据接口，不构成馆藏授权、全文可用或访问推荐。人工反馈仅代表报告网络及时间。"
         )])
     return before + "\n\n" + "\n".join(lines) + "\n\n" + after
 
