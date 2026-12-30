@@ -2,7 +2,7 @@
 
 ## 历史档案分类目录
 
-本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 32 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 34 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
 
 ### 历史报刊
 
@@ -21,6 +21,7 @@
 | [Pennsylvania Newspaper Archive](https://panewsarchive.psu.edu/) | 免费（逐件许可） | 宾夕法尼亚州历史报纸；公版样例 PDF、JP2、OCR；其余逐件核对 | [许可／样例证据](https://panewsarchive.psu.edu/lccn/sn86081889/1907-10-10/ed-1/seq-1/) |
 | [Welsh Journals Online](https://journals.library.wales/) | 免费（逐件许可） | 威尔士历史期刊；单页 JPG、文章或整期 PDF、OCR；版权受限内容不显示 | [许可／样例证据](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) |
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | 免费（逐件许可） | 犹他州历史报纸；单页影像、OCR、下载或打印；格式及再利用核对单件 | [许可／样例证据](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461) |
+| [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | 免费（逐件许可） | 荷兰语历史报纸、期刊与书籍；报刊整期 PDF、单页 JP2、OCR；版权及再利用逐件核对 | [许可／下载条件](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
 
 ### 地图与地理
 
@@ -57,6 +58,7 @@
 | [US National Archives (NARA)](https://catalog.archives.gov/) | 免费公开数字化资料 | 美国政府档案、照片、文件 | [许可／下载条件](https://www.archives.gov/research/catalog/help/using) |
 | [UK National Archives Discovery](https://discovery.nationalarchives.gov.uk/) | 免费注册／部分付费 | 指定数字文件可下载，另有付费复制 | [许可／下载条件](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) |
 | [Harvard Library Innovation Lab – EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) | 免费（逐件许可） | 2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载 | [许可／下载条件](https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/) |
+| [Japan Center for Asian Historical Records (JACAR)](https://www.jacar.go.jp/english/) | 免费（逐件许可） | 日本近现代亚洲外交与政府档案；PDF、JPEG 下载；再利用须核对馆藏机构条款 | [许可／下载条件](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01) |
 
 ### 开放学术文献
 
@@ -93,5 +95,8 @@
 - [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/zetzpi) · ANNO / digiPress
 - [r/OSmaps](https://www.reddit.com/r/OSmaps/comments/1q13j22) · National Library of Scotland maps
 - [r/internetarchive](https://www.reddit.com/r/internetarchive/comments/1ynai3s/epa_archive_going_offline/) · EPA archives (Harvard official documentation verified separately)
+
+- [r/Genealogy (2024-06-22)](https://www.reddit.com/r/Genealogy/comments/1dls9gu) · Delpher
+- [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
 
 </details>

@@ -8,6 +8,20 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-30 (Beijing time)
+
+**Newly catalogued resources (existing collections, not new launches):** the [June 22, 2024 r/Genealogy discussion and comments](https://www.reddit.com/r/Genealogy/comments/1dls9gu) and [November 2026 JACAR community introduction](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) provided leads. The National Library of the Netherlands [Delpher newspaper dataset guide](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) documents issue PDFs, page JP2 and OCR. Its [terms of use](https://www.delpher.nl/over-delpher/gebruiksvoorwaarden) require item-level copyright checks and prohibit unauthorized redistribution of protected items. Japan Center for Asian Historical Records (JACAR) provides PDF/JPEG downloads per its [official user guide](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01); [terms of use](https://www.jacar.go.jp/english/termsofuse.html) require observing holding-institution conditions. Both support free browsing. No collection files were downloaded.
+
+**Global scholarly-resource update (December 29):** Springer Nature [issuer announcement](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en) reports restoration of published research access on Nature.com and Springer Nature Link, with further functionality returning in stages and new-submission updates to follow. A [December 28 author discussion](https://www.reddit.com/r/AskAcademia/comments/1yvsmri/update_for_everyone_affected_by_the_springer/) reflects earlier access and submission concerns. Local endpoint checks at 07:07 Beijing on December 30 returned cross-domain redirects for both sites; full-text access and submission functionality were not independently verified. Restored access does not make all research openly licensed or free.
+
+**Designated Reddit communities:** checked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers. A December 28 thread and December 29 follow-up comments in r/Annas_Archive discussed preservation and knowledge access, but service restoration claims remain unverified. No unauthorized entrances are reproduced. No verified new lawful open-collection developments surfaced in the other two communities. Hot indexes lagged about five days to a week and new indexes about a week or more; absence of indexed threads does not mean no new posts. No open repository Issues were found.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-29 (Beijing time)
 
 **Newly catalogued resources (existing collections, not new launches):** an [October 2025 r/Genealogy newspaper discussion and January 2026 follow-up](https://www.reddit.com/r/Genealogy/comments/1nzqn4v) led to the National Library of Wales and Utah newspaper resources. Verified the [Welsh Journals download guide](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) and the [Utah Digital Newspapers institutional guide](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461). Both offer free browsing. Welsh Journals offers individual JPG pages and article or issue PDFs with restricted content omitted; Utah provides searchable OCR and download or print options, with item-specific format and reuse conditions. The public Utah index showed access verification; this is not evidence of global unavailability. No files were downloaded.
@@ -15,12 +29,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 **Global collection update (December 28):** the University of Wyoming American Heritage Center [public notice](https://ahcwyo.org/2026/12/28/operational-changes-coming-to-the-ahc-in-2027/) reports that compact shelving failures have restricted access to physical collections. From January 2027 the reading room will close on Mondays, appointments are required and travel grants are suspended. The [university FAQ](https://www.uwyo.edu/ahc/faq.html) reports more than 30% of collections affected, with no confirmed recovery date. Physical access restrictions do not establish a digital outage.
 
 **Designated Reddit communities:** checked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers. Existing impersonation and access discussions remain visible; no independently verifiable new original-service recovery or lawful open-collection developments surfaced. Hot index coverage lagged about four days to a week and new indexes about a week or more. No open repository Issues were found.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-28 (Beijing time)
 
