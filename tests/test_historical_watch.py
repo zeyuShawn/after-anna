@@ -5,6 +5,7 @@ import unittest
 from bs4 import BeautifulSoup
 from sites import ARCHIVES, SITES
 from status_model import legacy_rows, legacy_markdown_rows, observation_id, LEGACY_META
+from legacy_sources import LEGACY_ENDPOINTS
 import historical_watch as watch
 from probe import split_marked_block
 
@@ -19,11 +20,11 @@ class HistoricalWatchTests(unittest.TestCase):
         self.assertIn("🔴 连接失败",row["result"])
         self.assertIn("🟢 人工反馈",row["result"])
         self.assertIn("2026-12-26 01:05",row["result"])
-        self.assertFalse(row["external"])
-        self.assertTrue(row["url"].endswith("#"+observation_id("Z-Library")))
+        self.assertTrue(row["external"])
+        self.assertEqual(row["url"],LEGACY_ENDPOINTS["Z-Library"])
         md=legacy_markdown_rows(data)[0]
         self.assertEqual(len(md.strip("|").split("|")),5)
-        self.assertNotIn("z-library.sk",md)
+        self.assertIn(LEGACY_ENDPOINTS["Z-Library"],md)
 
     def test_notice_is_not_service_recovery(self):
         data={"legacy":[{"source":"Anna’s Archive","state":"notice","checked_at":"2026-12-25T17:00:00+00:00"}]}
@@ -32,6 +33,7 @@ class HistoricalWatchTests(unittest.TestCase):
     def test_all_legacy_rows_have_specific_classification_and_description(self):
         history=json.loads((DOCS/"historical-watch.json").read_text())
         self.assertEqual(set(LEGACY_META), {x["source"] for x in history["legacy"]})
+        self.assertEqual(set(LEGACY_ENDPOINTS),set(LEGACY_META))
         zh=legacy_rows(history)
         en=legacy_rows(history,en=True)
         for r,eng in zip(zh,en):
@@ -67,13 +69,28 @@ class HistoricalWatchTests(unittest.TestCase):
         self.assertTrue(all(len(row.select("td"))==5 for row in rows))
         self.assertTrue(all(row.select_one("td a[href]") for row in rows))
         self.assertEqual(len(status.select("#status-rows tr[data-kind=public]")),len(SITES))
-        self.assertEqual(len(catalog.select("article.source")),len(SITES))
+        self.assertEqual(len(catalog.select("article.source[data-kind=public]")),len(SITES))
+        self.assertEqual(len(catalog.select("article.source[data-kind=history]")),len(history))
+        self.assertEqual(len(catalog.select("article.source")),len(SITES)+len(history))
         for entry in ARCHIVES:
             self.assertIn(entry["url"],str(catalog))
         for row in history:
-            if row["source"] not in ("r/trackers","r/Piracy","r/Annas_Archive"):
-                elem=status.find(id=observation_id(row["source"]))
-                self.assertEqual(elem.select_one("td a")["href"],"#"+observation_id(row["source"]))
+            name=row["source"]
+            anchor=observation_id(name)
+            url=LEGACY_ENDPOINTS[name]
+            elem=status.find(id=anchor)
+            link=elem.select_one("td a")
+            self.assertEqual(link["href"],url)
+            self.assertEqual(link["target"],"_blank")
+            self.assertIn("noopener",link["rel"])
+            card=catalog.find(id="catalog-"+anchor)
+            self.assertEqual(card["data-kind"],"history")
+            self.assertEqual(card["data-fee"],"未核实")
+            self.assertTrue(card["data-category"].startswith("history-"))
+            self.assertEqual(card.select_one("h3 a")["href"],url)
+            self.assertEqual(card.select_one(".card-bottom a")["href"],"status.html#"+anchor)
+            self.assertIn("授权未核实",card.get_text())
+        self.assertIsNotNone(catalog.select_one("#category option[value=history-all]"))
         self.assertIsNotNone(catalog.select_one("#category"))
         self.assertIsNotNone(catalog.select_one("#fee"))
         self.assertNotIn("id=\"legacy\"",str(status))

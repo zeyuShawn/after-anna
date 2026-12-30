@@ -1,11 +1,12 @@
 """Shared presentation model for public and historical source observations.
 
-Historical records share the monitoring table, not the public-resource catalog.
-Only known public community pages are external links for historical entries.
-Other names link to their timestamped observation in the public status page.
+Historical records share the status table and a distinct catalog category.
+Direct links identify the existing observation endpoints; they do not certify rights,
+functionality, or recommend downloading material.
 """
 from hashlib import sha256
 from sites import ENGLISH_STATE_LABELS, STATE_LABELS
+from legacy_sources import LEGACY_ENDPOINTS
 
 RESPONDED = {"matched", "empty", "page", "notice", "data"}
 FAILED = {"failed", "timeout", "tls", "not_found"}
@@ -65,10 +66,10 @@ def legacy_rows(historical, *, en=False):
                 overall = "🟡"
         aid = observation_id(name)
         is_community = name in COMMUNITIES
-        url = COMMUNITIES.get(name, STATUS_PAGE + "#" + aid)
+        url = LEGACY_ENDPOINTS.get(name, STATUS_PAGE + "#" + aid)
         group, tag, purpose_zh, purpose_en = LEGACY_META.get(name, ("monitoring", "档案服务观察", "服务页面与状态记录；具体功能、馆藏及授权未核实。", "Service page and status record; functionality, collections and rights unverified."))
         purpose = purpose_en if en else purpose_zh
-        rows.append({"name": name, "url": url, "external": is_community, "anchor": aid,
+        rows.append({"name": name, "url": url, "external": name in LEGACY_ENDPOINTS, "anchor": aid,
                      "icon": overall, "actual_icon": actual, "method": method,
                      "result": result, "purpose": purpose, "state": state, "group": group, "tag": tag,
                      "observed": labels.get(state, state) + ((" (service recovery not verified)" if en else "（未验证服务恢复）") if state == "notice" else ""),

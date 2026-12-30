@@ -23,16 +23,32 @@ for(const id of ["status-q","status-kind","status-filter","status-category","sta
 function catalogFilter(){
   const body=byId("sources"); if(!body)return;
   const q=norm(byId("q").value), st=byId("filter").value, group=byId("category").value, fee=byId("fee").value, format=byId("format").value;
-  let n=0;for(const el of body.querySelectorAll(".source")){
-    el.hidden=!(el.dataset.query.includes(q)&&(!st||st===el.dataset.status)&&(!group||group===el.dataset.category)&&feeMatches(el.dataset.fee,fee)&&(!format||el.dataset.format.includes(format)));if(!el.hidden)n++;
+  let n=0, nh=0;for(const el of body.querySelectorAll(".source")){
+    const categoryMatch=!group || (group==="history-all" ? el.dataset.kind==="history" : group===el.dataset.category);
+    el.hidden=!(el.dataset.query.includes(q)&&(!st||st===el.dataset.status)&&categoryMatch&&feeMatches(el.dataset.fee,fee)&&(!format||el.dataset.format.includes(format)));
+    if(!el.hidden){n++;if(el.dataset.kind==="history")nh++;}
   }
-  byId("shown").textContent=n+" 个来源";byId("empty").hidden=n!==0;
+  const heading=byId("historical-observations");if(heading)heading.hidden=nh===0;
+  byId("shown").textContent=n+" 项目录记录";byId("empty").hidden=n!==0;
   document.querySelectorAll("[data-category-button]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.categoryButton===group)));
 }
 for(const id of ["q","filter","category","fee","format"]){const el=byId(id);if(el)el.addEventListener(id==="q"?"input":"change",catalogFilter)}
 document.querySelectorAll("[data-category-button]").forEach(b=>b.addEventListener("click",()=>{byId("category").value=b.dataset.categoryButton;catalogFilter()}));
 const incoming=new URLSearchParams(location.search).get("category");if(byId("category")&&incoming&&[...byId("category").options].some(o=>o.value===incoming)){byId("category").value=incoming;catalogFilter()}
 document.querySelectorAll("[data-offline-category]").forEach(a=>a.addEventListener("click",()=>{if(byId("category")){byId("category").value=a.dataset.offlineCategory;catalogFilter()}}));
+function revealAnchoredRecord(){
+  let id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}const target=byId(id);
+  if(target&&target.dataset.kind==="history"&&target.closest("#sources")&&target.hidden){
+    for(const id of ["q","filter","category","fee","format"])if(byId(id))byId(id).value="";
+    catalogFilter();target.scrollIntoView();
+  }
+  if(target&&target.closest("#status-rows")&&target.hidden){
+    for(const id of ["status-q","status-kind","status-category","status-filter","status-sort"])if(byId(id))byId(id).value="";
+    tableFilter();target.scrollIntoView();
+  }
+}
+if(location.hash)revealAnchoredRecord();
+if(typeof window!=="undefined")window.addEventListener("hashchange",revealAnchoredRecord);
 document.querySelectorAll("[data-story-filter]").forEach(b=>b.addEventListener("click",()=>{
   document.querySelectorAll("[data-story-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
   document.querySelectorAll(".story").forEach(x=>x.hidden=!!b.dataset.storyFilter&&x.dataset.kind!==b.dataset.storyFilter);

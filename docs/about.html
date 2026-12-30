@@ -10,6 +10,8 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .project-entry{margin:-5px 0 14px}.project-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:13px;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding:2px 0}.project-link:hover,.project-link:focus-visible{color:var(--ink)}.manual-evidence{margin-top:7px;padding-top:7px;border-top:1px solid #d8d8d1}
+
+.catalog-observation-heading{grid-column:1/-1;border-top:2px solid var(--ink);margin:12px 0 0;padding:18px 0 6px}.catalog-observation-heading h2{font-size:1.45rem;margin:4px 0}.catalog-observation-heading h2 small{font-size:12px;color:var(--sub);font-weight:400}.catalog-observation-heading p{font-size:12px;color:var(--sub)}.historical-source{border-left:3px solid #b3a38c;background:#fbf9f4}.historical-source:target{outline:2px solid var(--accent);outline-offset:-2px;scroll-margin-top:18px}.history-checked,.history-manual{display:block;color:var(--sub);font-size:11px;margin-top:6px}.history-manual{color:var(--green)}.categories button.historical-category{padding-left:18px;font-size:12px}
 </style></head>
 <body data-page="about"><a class="skip" href="#main">跳到主要内容</a>
 <header class="sitehead"><div class="wrap masthead"><a class="wordmark" href="index.html">after-anna</a><span class="mastlabel">GLOBAL OPEN KNOWLEDGE OBSERVATORY</span><nav aria-label="主要导航"><a href="index.html">首页</a><a href="status.html">状态监测</a><a href="catalog.html">资源目录</a><a href="community.html">社区动态</a><a href="save-anna.html">Save Anna</a><a href="about.html" aria-current="page">关于</a></nav><a class="language" href="https://github.com/zeyuShawn/after-anna/blob/main/README.en.md" target="_blank" rel="noopener noreferrer">English ↗</a></div></header>
@@ -40,16 +42,32 @@ for(const id of ["status-q","status-kind","status-filter","status-category","sta
 function catalogFilter(){
   const body=byId("sources"); if(!body)return;
   const q=norm(byId("q").value), st=byId("filter").value, group=byId("category").value, fee=byId("fee").value, format=byId("format").value;
-  let n=0;for(const el of body.querySelectorAll(".source")){
-    el.hidden=!(el.dataset.query.includes(q)&&(!st||st===el.dataset.status)&&(!group||group===el.dataset.category)&&feeMatches(el.dataset.fee,fee)&&(!format||el.dataset.format.includes(format)));if(!el.hidden)n++;
+  let n=0, nh=0;for(const el of body.querySelectorAll(".source")){
+    const categoryMatch=!group || (group==="history-all" ? el.dataset.kind==="history" : group===el.dataset.category);
+    el.hidden=!(el.dataset.query.includes(q)&&(!st||st===el.dataset.status)&&categoryMatch&&feeMatches(el.dataset.fee,fee)&&(!format||el.dataset.format.includes(format)));
+    if(!el.hidden){n++;if(el.dataset.kind==="history")nh++;}
   }
-  byId("shown").textContent=n+" 个来源";byId("empty").hidden=n!==0;
+  const heading=byId("historical-observations");if(heading)heading.hidden=nh===0;
+  byId("shown").textContent=n+" 项目录记录";byId("empty").hidden=n!==0;
   document.querySelectorAll("[data-category-button]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.categoryButton===group)));
 }
 for(const id of ["q","filter","category","fee","format"]){const el=byId(id);if(el)el.addEventListener(id==="q"?"input":"change",catalogFilter)}
 document.querySelectorAll("[data-category-button]").forEach(b=>b.addEventListener("click",()=>{byId("category").value=b.dataset.categoryButton;catalogFilter()}));
 const incoming=new URLSearchParams(location.search).get("category");if(byId("category")&&incoming&&[...byId("category").options].some(o=>o.value===incoming)){byId("category").value=incoming;catalogFilter()}
 document.querySelectorAll("[data-offline-category]").forEach(a=>a.addEventListener("click",()=>{if(byId("category")){byId("category").value=a.dataset.offlineCategory;catalogFilter()}}));
+function revealAnchoredRecord(){
+  let id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}const target=byId(id);
+  if(target&&target.dataset.kind==="history"&&target.closest("#sources")&&target.hidden){
+    for(const id of ["q","filter","category","fee","format"])if(byId(id))byId(id).value="";
+    catalogFilter();target.scrollIntoView();
+  }
+  if(target&&target.closest("#status-rows")&&target.hidden){
+    for(const id of ["status-q","status-kind","status-category","status-filter","status-sort"])if(byId(id))byId(id).value="";
+    tableFilter();target.scrollIntoView();
+  }
+}
+if(location.hash)revealAnchoredRecord();
+if(typeof window!=="undefined")window.addEventListener("hashchange",revealAnchoredRecord);
 document.querySelectorAll("[data-story-filter]").forEach(b=>b.addEventListener("click",()=>{
   document.querySelectorAll("[data-story-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
   document.querySelectorAll(".story").forEach(x=>x.hidden=!!b.dataset.storyFilter&&x.dataset.kind!==b.dataset.storyFilter);
