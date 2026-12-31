@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-36 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+38 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -24,6 +24,7 @@
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | Free, item rights | Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse | [Access policy / item evidence](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
 | [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | Free, item rights | Colorado historical newspapers; page PDF and OCR; check item rights for reuse | [Access policy / item evidence](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) |
 | [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | Free open portion / some on-site access | Finnish newspapers, periodicals, books and manuscripts; OCR search and authorized downloads; newspaper download tool limited to pre-1919 material, other items by rights | [Access policy / item evidence](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) |
+| [Hemeroteca Digital Brasileira – Fundação Biblioteca Nacional](https://memoria.bn.gov.br/hdb/periodico.aspx) | Free, item rights | Brazilian newspapers, periodicals and yearbooks; OCR, page image saving and printing; verify item rights and attribution for reuse | [Access policy](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/) |
 
 ### Maps and geography
 
@@ -52,6 +53,7 @@
 | [Digital Library of the Caribbean (dLOC)](https://www.dloc.com/) | Free, item rights | Caribbean historic newspapers and book PDFs | [Access policy](https://dloc.com/AA00040791/00004/downloads) |
 | [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | Free, item rights | Multilingual manuscripts, maps and rare books | [Access policy](https://www.loc.gov/collections/world-digital-library/about-this-collection/rights-and-access/) |
 | [Endangered Archives Programme](https://eap.bl.uk/) | Free for research | Rare archival images; redistribution requires rights review | [Access policy](https://eap.bl.uk/tools) |
+| [Memoria Chilena – Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/) | Free, item rights | Chilean history and culture, books, periodicals and manuscripts; PDFs with OCR; check item rights for reuse of licensed materials | [Access policy](https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile) |
 
 ### Government and historical records
 
@@ -102,5 +104,9 @@
 - [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
 - [r/Genealogy (2024-06-10)](https://www.reddit.com/r/Genealogy/comments/1da6ks8) · Colorado Historic Newspapers Collection
 - [r/Genealogy (2022-01-14)](https://www.reddit.com/r/Genealogy/comments/s3gqqr) · Digi – National Library of Finland
+
+
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/vzpxws) · Hemeroteca Digital Brasileira
+- [r/chile](https://www.reddit.com/r/chile/comments/1ifatda) · Memoria Chilena
 
 </details>

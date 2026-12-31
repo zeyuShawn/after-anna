@@ -2,7 +2,7 @@
 
 ## 历史档案分类目录
 
-本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 36 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 38 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
 
 ### 历史报刊
 
@@ -24,6 +24,7 @@
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | 免费（逐件许可） | 荷兰语历史报纸、期刊与书籍；报刊整期 PDF、单页 JP2、OCR；版权及再利用逐件核对 | [许可／下载条件](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
 | [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | 免费（逐件许可） | 科罗拉多州历史报纸；单页 PDF、OCR；再利用核对逐件权利 | [许可／下载条件](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) |
 | [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | 免费开放部分／部分馆内访问 | 芬兰报纸、期刊、书籍及手稿；OCR 检索和授权资料下载；报纸下载工具限1919年前资料，其余按单件权利 | [许可／下载条件](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) |
+| [Hemeroteca Digital Brasileira – Fundação Biblioteca Nacional](https://memoria.bn.gov.br/hdb/periodico.aspx) | 免费（逐件许可） | 巴西历史报纸、期刊与年鉴；OCR、单页图像保存与打印；再利用核对单件版权及来源标注 | [许可／下载条件](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/) |
 
 ### 地图与地理
 
@@ -52,6 +53,7 @@
 | [Digital Library of the Caribbean (dLOC)](https://www.dloc.com/) | 免费（逐件许可） | 加勒比历史报刊、书籍 PDF | [许可／下载条件](https://dloc.com/AA00040791/00004/downloads) |
 | [World Digital Library](https://www.loc.gov/collections/world-digital-library/) | 免费（逐件许可） | 多语言手稿、地图、古籍文件 | [许可／下载条件](https://www.loc.gov/collections/world-digital-library/about-this-collection/rights-and-access/) |
 | [Endangered Archives Programme](https://eap.bl.uk/) | 免费研究使用 | 珍稀档案影像；再传播须核对许可 | [许可／下载条件](https://eap.bl.uk/tools) |
+| [Memoria Chilena – Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/) | 免费（逐件许可） | 智利历史文化、书籍、期刊与手稿；PDF（含 OCR）；授权作品再利用核对具体权利 | [许可／下载条件](https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile) |
 
 ### 政府与历史档案
 
@@ -102,5 +104,9 @@
 - [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
 - [r/Genealogy (2024-06-10)](https://www.reddit.com/r/Genealogy/comments/1da6ks8) · Colorado Historic Newspapers Collection
 - [r/Genealogy (2022-01-14)](https://www.reddit.com/r/Genealogy/comments/s3gqqr) · Digi – National Library of Finland
+
+
+- [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/vzpxws) · Hemeroteca Digital Brasileira
+- [r/chile](https://www.reddit.com/r/chile/comments/1ifatda) · Memoria Chilena
 
 </details>

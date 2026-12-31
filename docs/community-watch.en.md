@@ -8,6 +8,20 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2027-01-01 (Beijing time)
+
+**Newly catalogued resources (existing collections, not new launches):** comments on a [July 2022 r/Genealogy discussion](https://www.reddit.com/r/Genealogy/comments/vzpxws) and a [February 2025 r/chile newspaper discussion](https://www.reddit.com/r/chile/comments/1ifatda) provided two Latin American leads. Brazil's National Library [Hemeroteca overview and OCR/printing guidance](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/conheca-a-hemeroteca-digital-brasileira/) documents free access; page image saving and reuse are subject to the [digital resource rights guidance](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/), item rights and attribution. An [October 23 announcement, updated December 14](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/aos-usuarios-da-hemeroteca-digital-brasileira-3/) confirms the portal's restoration and gradual replenishment of online holdings. Chile's National Library [Memoria Chilena overview](https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile) documents free PDF/OCR downloads; public-domain and authorized works require [item-specific rights checks](https://www.memoriachilena.gob.cl/602/w3-article-123834.html) for reuse. Only public pages were checked; no collection files were downloaded.
+
+**Preservation (December 30 publication, newly identified today):** the Library of Congress [Preservation blog](https://blogs.loc.gov/preservation/2026/12/for-your-eyes-only-exposed-wastepaper-texts-in-book-bindings/) shows historic advertisements, maps and other printed fragments exposed in the bindings of deteriorating nineteenth-century books. The library says these out-of-copyright books are to be digitized and made publicly available through its catalog. This is preservation work and a digitization plan, not a completed online release. No more substantial fresh official collection opening was verified in the last 24 hours.
+
+**Designated Reddit communities:** checked hot and new public indexes for r/Annas_Archive, r/Piracy and r/trackers, supplementing with December 30 comments on a December 28 discussion. No independent evidence of the original service's restoration or new verified lawful open-collection developments in the other two communities was established. Public indexes lagged about a week or more; supplemental checks do not imply complete real-time coverage. Unverified entrances, downloads and circumvention instructions are omitted. No open repository Issues were found.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-31 (Beijing time)
 
 **Newly catalogued resources (existing collections, not new launches):** [June 2024 Colorado newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1da6ks8) and [January 2022 Finland genealogy discussion](https://www.reddit.com/r/Genealogy/comments/s3gqqr) provided leads. The Colorado State Library [collection overview](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/) confirms free browsing and searching; its [PDF / OCR accessibility information](https://www.coloradovirtuallibrary.org/accessibility-progress/) and [copyright guidance](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) document formats and item rights. The National Library of Finland [Digi service](https://www.kansalliskirjasto.fi/en/services/digikansalliskirjastofi-digital-service) has an open-access portion; its [download tool guide](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) limits newspaper downloads to pre-1919 content and other material by rights metadata and date. Some protected materials are only available at legal deposit workstations. No collection files were downloaded.
@@ -15,12 +29,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 **Archive access restrictions (December 27 notice, newly discovered rather than published today):** the Czech Regional Archives in Opava [official notice](https://www.archives.cz/web/aktualne/index.php?post_id=938&title=digitAlnI-badatelna%3A-omezeny-provoz) reports temporarily restricting its digital reading application to most EU countries following abusive automated traffic; some scans may still fail to display. No new automated probe was added and no restrictions were bypassed. No more substantial fresh official collection opening was verified in the last 24 hours.
 
 **Designated Reddit communities:** checked hot and new public indexes for r/Annas_Archive, r/Piracy and r/trackers. A December 29 preservation discussion in the first community received December 30 comments, but no independent original-service restoration evidence was established. No new verified lawful open-collection developments surfaced in the other two communities. Indexes lagged about six days to over a week; individual recent threads and comments were also checked, not complete real-time coverage. No open repository Issues were found.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-30 (Beijing time)
 
