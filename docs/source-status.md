@@ -6,7 +6,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-最近一次实测 2026-12-29 23:08:16 UTC。状态来自运行探测的网络。
+最近一次实测 2026-12-30 23:11:11 UTC。状态来自运行探测的网络。
 
 🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。
 
@@ -23,7 +23,7 @@
 | [Library of Congress](https://www.loc.gov/collections/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
 | [Digital Public Library of America](https://dp.la/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
 | [Europeana](https://www.europeana.eu/en) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏联合发现 |
-| [Gallica / BnF](https://gallica.bnf.fr/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 公共馆藏及数字档案 |
 | [British Library](https://www.bl.uk/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
 | [中国国家图书馆](https://www.nlc.cn/) | 🟢 有响应 | 页面响应 | 页面可达 | 公共馆藏及数字档案 |
@@ -35,7 +35,7 @@
 | [Zenodo](https://zenodo.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 科研数据与成果，访问按记录 |
 | [OpenAlex](https://openalex.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放学术元数据 |
 | [Crossref](https://www.crossref.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 学术元数据与 DOI |
-| [World Bank Open Data](https://data.worldbank.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放发展数据 |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 开放发展数据 |
 | [UN Data](https://data.un.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 开放统计数据 |
 | [Libby](https://libbyapp.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 凭参与图书馆的借阅证查询 |
@@ -44,7 +44,7 @@
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费专区／付费 · 历史报纸；部分订阅或按页，授权下载 |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 未确认 | 页面响应 | 响应无法识别 | 历史报刊 · 免费 · 新西兰报纸、杂志、书信；逐件版权 |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 有响应 | 页面响应 | 页面可达 | 地图与地理 · 免费（许可有条件） · 历史地图 JPG/JP2 |
-| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 博物馆与图像 · 免费 · CC0 图像、三维模型、数据 |
 | [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 未确认 | 页面响应 | 请求受限 | 博物馆与图像 · 免费 · CC0 公版作品图像 |
 | [LACMA Collections](https://collections.lacma.org/) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费公版／部分付费许可 · 公版图像及部分授权复制 |
 | [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 有响应 | 页面响应 | 页面可达 | 博物馆与图像 · 免费 · CC0 开放艺术图片 |
@@ -73,26 +73,28 @@
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 历史报刊 · 免费（逐件许可） · 犹他州历史报纸；单页影像、OCR、下载或打印；格式及再利用核对单件 |
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | 🟢 有响应 | 页面响应 | 页面可达 | 历史报刊 · 免费（逐件许可） · 荷兰语历史报纸、期刊与书籍；报刊整期 PDF、单页 JP2、OCR；版权及再利用逐件核对 |
 | [Japan Center for Asian Historical Records (JACAR)](https://www.jacar.go.jp/english/) | 🟢 有响应 | 页面响应 | 页面可达 | 政府与历史档案 · 免费（逐件许可） · 日本近现代亚洲外交与政府档案；PDF、JPEG 下载；再利用须核对馆藏机构条款 |
-| [LibGen — .bz](https://libgen.bz/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:27+00:00 | 图书、学术文献的历史索引服务；馆藏授权与全文可用性未核实。 |
-| [LibGen — .vg](https://libgen.vg/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | LibGen 的另一历史端点；图书及学术文献索引，授权与全文可用性未核实。 |
-| [Z-Library](https://z-library.sk/) | 🟡 未确认 | 自动页面响应 + 人工反馈 | 🔴 连接失败或上游错误 · 2026-12-29T23:08:21+00:00；🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | 电子书与文献目录；登录状态因网络而异，馆藏授权未核实。 |
-| [WeLib](https://welib.gl/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:20+00:00 | 电子书及文献目录类服务；馆藏范围、授权与访问条件未核实。 |
-| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-29T23:08:19+00:00 | 会员制电子书、有声读物交流社区；访问受限，馆藏授权未核实。 |
-| [Anna’s Archive](https://annas-archive.gl/) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:19+00:00（未验证服务恢复） | 历史图书、论文与馆藏元数据聚合索引；原检索功能及授权未核实。 |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:18+00:00（未验证服务恢复） | 原聚合文献索引的历史端点；页面响应不代表原检索功能恢复。 |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-29T23:08:19+00:00（未验证服务恢复） | 原聚合文献索引的历史端点；页面响应不代表原检索功能恢复。 |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-29T23:08:20+00:00 | 相关服务的历史入口索引；独立观察，不核验或推荐镜像。 |
-| [Open SLUM](https://open-slum.org/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 第三方影子图书馆服务在线状态监测；记录端点响应变化。 |
-| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:22+00:00 | Open SLUM 的非官方监测页面；观察不同服务的连通性，不代表馆藏可用。 |
-| [Libmirror](https://libmirror.com/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:22+00:00 | 独立文献服务状态看板；记录站点响应与变动，不托管馆藏文件。 |
-| [bence 做种观测](https://aa.bence.gay/) | 🟡 未确认 | 自动页面响应 | 🟡 跨域跳转 · 2026-12-29T23:08:23+00:00 | 社区档案保存的聚合网络状态统计；仅用于长期趋势观察。 |
-| [bence 历史数据](https://aa.bence.gay/api/history?range=24h) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-29T23:08:23+00:00 | 保存网络历史统计接口；观察时序数据的响应，不代表原档案服务恢复。 |
-| [ATor](https://project-elyx.github.io/ATor/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:23+00:00 | 第三方档案保存网络健康观察与聚合统计项目；仅记录状态。 |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | Reddit 社区：网络资源生态、服务状态和社区动态讨论。 |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | Reddit 社区：数字内容获取、版权和网络资源相关讨论。 |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-29T23:08:24+00:00 | Reddit 社区：Anna’s Archive 相关消息、服务变化和数字保存讨论。 |
+| [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | 🟡 未确认 | 页面响应 | 访问受限或要求验证 | 历史报刊 · 免费（逐件许可） · 科罗拉多州历史报纸；单页 PDF、OCR；再利用核对逐件权利 |
+| [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | 🔴 检测失败 | 页面响应 | 连接失败或上游错误 | 历史报刊 · 免费开放部分／部分馆内访问 · 芬兰报纸、期刊、书籍及手稿；OCR 检索和授权资料下载；报纸下载工具限1919年前资料，其余按单件权利 |
+| [LibGen — .bz](https://libgen.bz/) | 🔴 检测失败 | 自动页面响应 | 🔴 超时 · 2026-12-30T23:11:27+00:00 | 图书、学术文献的历史索引服务；馆藏授权与全文可用性未核实。 |
+| [LibGen — .vg](https://libgen.vg/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:14+00:00 | LibGen 的另一历史端点；图书及学术文献索引，授权与全文可用性未核实。 |
+| [Z-Library](https://z-library.sk/) | 🟡 未确认 | 自动页面响应 + 人工反馈 | 🔴 连接失败或上游错误 · 2026-12-30T23:11:16+00:00；🟢 人工反馈：特定网络可访问（此前可登录） · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | 电子书与文献目录；登录状态因网络而异，馆藏授权未核实。 |
+| [WeLib](https://welib.gl/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:16+00:00 | 电子书及文献目录类服务；馆藏范围、授权与访问条件未核实。 |
+| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-30T23:11:15+00:00 | 会员制电子书、有声读物交流社区；访问受限，馆藏授权未核实。 |
+| [Anna’s Archive](https://annas-archive.gl/) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-30T23:11:14+00:00（未验证服务恢复） | 历史图书、论文与馆藏元数据聚合索引；原检索功能及授权未核实。 |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-30T23:11:14+00:00（未验证服务恢复） | 原聚合文献索引的历史端点；页面响应不代表原检索功能恢复。 |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 有响应 | 自动页面响应 | 🟢 返回公告页 · 2026-12-30T23:11:14+00:00（未验证服务恢复） | 原聚合文献索引的历史端点；页面响应不代表原检索功能恢复。 |
+| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 未确认 | 自动页面响应 | 🟡 访问受限或要求验证 · 2026-12-30T23:11:16+00:00 | 相关服务的历史入口索引；独立观察，不核验或推荐镜像。 |
+| [Open SLUM](https://open-slum.org/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:18+00:00 | 第三方影子图书馆服务在线状态监测；记录端点响应变化。 |
+| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-30T23:11:19+00:00 | Open SLUM 的非官方监测页面；观察不同服务的连通性，不代表馆藏可用。 |
+| [Libmirror](https://libmirror.com/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:19+00:00 | 独立文献服务状态看板；记录站点响应与变动，不托管馆藏文件。 |
+| [bence 做种观测](https://aa.bence.gay/) | 🟡 未确认 | 自动页面响应 | 🟡 跨域跳转 · 2026-12-30T23:11:18+00:00 | 社区档案保存的聚合网络状态统计；仅用于长期趋势观察。 |
+| [bence 历史数据](https://aa.bence.gay/api/history?range=24h) | 🟡 未确认 | 自动页面响应 | 🟡 响应无法识别 · 2026-12-30T23:11:18+00:00 | 保存网络历史统计接口；观察时序数据的响应，不代表原档案服务恢复。 |
+| [ATor](https://project-elyx.github.io/ATor/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:19+00:00 | 第三方档案保存网络健康观察与聚合统计项目；仅记录状态。 |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:19+00:00 | Reddit 社区：网络资源生态、服务状态和社区动态讨论。 |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:19+00:00 | Reddit 社区：数字内容获取、版权和网络资源相关讨论。 |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 有响应 | 自动页面响应 | 🟢 页面可达 · 2026-12-30T23:11:19+00:00 | Reddit 社区：Anna’s Archive 相关消息、服务变化和数字保存讨论。 |
 
-**监测范围：** 61 个公共资源与 18 项历史／社区观察。历史服务名称链接到原有观测页面或数据接口，不构成馆藏授权、全文可用或访问推荐。人工反馈仅代表报告网络及时间。
+**监测范围：** 63 个公共资源与 18 项历史／社区观察。历史服务名称链接到原有观测页面或数据接口，不构成馆藏授权、全文可用或访问推荐。人工反馈仅代表报告网络及时间。
 
 <!-- SOURCE_STATUS:END -->
 

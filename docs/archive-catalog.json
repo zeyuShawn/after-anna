@@ -372,5 +372,27 @@
     "format": "日本近现代亚洲外交与政府档案；PDF、JPEG 下载；再利用须核对馆藏机构条款",
     "format_en": "Modern historical Japan–Asia diplomatic and government records; PDF/JPEG downloads; check holding institution reuse conditions",
     "evidence": "https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Colorado Historic Newspapers Collection",
+    "url": "https://www.coloradohistoricnewspapers.org/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "科罗拉多州历史报纸；单页 PDF、OCR；再利用核对逐件权利",
+    "format_en": "Colorado historical newspapers; page PDF and OCR; check item rights for reuse",
+    "evidence": "https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Digi – National Library of Finland",
+    "url": "https://digi.kansalliskirjasto.fi/",
+    "fee": "免费开放部分／部分馆内访问",
+    "fee_en": "Free open portion / some on-site access",
+    "format": "芬兰报纸、期刊、书籍及手稿；OCR 检索和授权资料下载；报纸下载工具限1919年前资料，其余按单件权利",
+    "format_en": "Finnish newspapers, periodicals, books and manuscripts; OCR search and authorized downloads; newspaper download tool limited to pre-1919 material, other items by rights",
+    "evidence": "https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service"
   }
 ]

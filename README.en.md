@@ -18,7 +18,7 @@
 
 <!-- SOURCE_STATUS:START -->
 
-Last checked 2026-12-29 23:08:16 UTC from the network running the probe.
+Last checked 2026-12-30 23:11:11 UTC from the network running the probe.
 
 🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works.
 
@@ -35,7 +35,7 @@ Last checked 2026-12-29 23:08:16 UTC from the network running the probe.
 | [Library of Congress](https://www.loc.gov/collections/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
 | [Digital Public Library of America](https://dp.la/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
 | [Europeana](https://www.europeana.eu/en) | 🟡 Inconclusive | Page response | Access restricted or verification required | Federated public collection discovery |
-| [Gallica / BnF](https://gallica.bnf.fr/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
+| [Gallica / BnF](https://gallica.bnf.fr/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Public collections and digital archives |
 | [British Library](https://www.bl.uk/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [Japan National Diet Library](https://www.ndl.go.jp/en/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
 | [National Library of China](https://www.nlc.cn/) | 🟢 Responded | Page response | Page reachable | Public collections and digital archives |
@@ -47,7 +47,7 @@ Last checked 2026-12-29 23:08:16 UTC from the network running the probe.
 | [Zenodo](https://zenodo.org/) | 🟢 Responded | Page response | Page reachable | Research outputs and datasets, access varies |
 | [OpenAlex](https://openalex.org/) | 🟢 Responded | Page response | Page reachable | Open scholarly metadata |
 | [Crossref](https://www.crossref.org/) | 🟢 Responded | Page response | Page reachable | Scholarly metadata and DOIs |
-| [World Bank Open Data](https://data.worldbank.org/) | 🟢 Responded | Page response | Page reachable | Open development data |
+| [World Bank Open Data](https://data.worldbank.org/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Open development data |
 | [UN Data](https://data.un.org/) | 🟢 Responded | Page response | Page reachable | Open statistics |
 | [Libby](https://libbyapp.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
 | [BorrowBox](https://www.borrowbox.com/) | 🟢 Responded | Page response | Page reachable | Search and borrowing through participating libraries |
@@ -56,7 +56,7 @@ Last checked 2026-12-29 23:08:16 UTC from the network running the probe.
 | [British Newspaper Archive](https://www.britishnewspaperarchive.com/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historic newspapers · Free collection / paid · Historic newspapers; subscription or pay-per-view, authorized downloads |
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 🟡 Inconclusive | Page response | Unrecognized response | Historic newspapers · Free · New Zealand newspapers, magazines and letters; item rights vary |
 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | 🟢 Responded | Page response | Page reachable | Maps and geography · Free, license conditions · Historical maps in JPG/JP2 |
-| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟢 Responded | Page response | Page reachable | Museums and images · Free · CC0 images, 3D models and data |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | 🟡 Inconclusive | Page response | Access restricted or verification required | Museums and images · Free · CC0 images, 3D models and data |
 | [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 🟡 Inconclusive | Page response | Rate limited | Museums and images · Free · CC0 public-domain artwork images |
 | [LACMA Collections](https://collections.lacma.org/) | 🟢 Responded | Page response | Page reachable | Museums and images · Free public-domain / paid licensing · Public-domain images and licensed reproductions |
 | [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | 🟢 Responded | Page response | Page reachable | Museums and images · Free · CC0 open artwork images |
@@ -85,26 +85,28 @@ Last checked 2026-12-29 23:08:16 UTC from the network running the probe.
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | 🔴 Failed | Page response | Connection failed or upstream error | Historic newspapers · Free, item rights · Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights |
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | 🟢 Responded | Page response | Page reachable | Historic newspapers · Free, item rights · Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse |
 | [Japan Center for Asian Historical Records (JACAR)](https://www.jacar.go.jp/english/) | 🟢 Responded | Page response | Page reachable | Government and historical records · Free, item rights · Modern historical Japan–Asia diplomatic and government records; PDF/JPEG downloads; check holding institution reuse conditions |
-| [LibGen — .bz](https://libgen.bz/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:27+00:00 | Historical book and academic literature index; rights and full-text availability unverified. |
-| [LibGen — .vg](https://libgen.vg/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:22+00:00 | Another historical LibGen endpoint; book and academic literature index, rights and full-text availability unverified. |
-| [Z-Library](https://z-library.sk/) | 🟡 Inconclusive | Automatic page response + manual report | 🔴 Connection failed or upstream error · 2026-12-29T23:08:21+00:00；🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | Digital book and literature catalog; login access may vary by network, rights unverified. |
-| [WeLib](https://welib.gl/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:20+00:00 | Digital book and literature catalog; collection scope, rights and access unverified. |
-| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-29T23:08:19+00:00 | Membership-based ebook and audiobook community; restricted access, rights unverified. |
-| [Anna’s Archive](https://annas-archive.gl/) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-29T23:08:19+00:00 (service recovery not verified) | Historical aggregated index of books, papers and collection metadata; search function and rights unverified. |
-| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-29T23:08:18+00:00 (service recovery not verified) | Historical endpoint of the aggregated literature index; a page response does not verify search recovery. |
-| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-29T23:08:19+00:00 (service recovery not verified) | Historical endpoint of the aggregated literature index; a page response does not verify search recovery. |
-| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-29T23:08:20+00:00 | Historical index of related services; observational record, no mirror verification or recommendation. |
-| [Open SLUM](https://open-slum.org/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:22+00:00 | Third-party shadow-library uptime monitoring; tracks endpoint response changes. |
-| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-29T23:08:22+00:00 | Unofficial Open SLUM monitoring page; endpoint connectivity is not collection availability. |
-| [Libmirror](https://libmirror.com/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:22+00:00 | Independent literature-service status board; reports endpoint changes and does not host collection files. |
-| [bence 做种观测](https://aa.bence.gay/) | 🟡 Inconclusive | Automatic page response | 🟡 Redirected to another domain · 2026-12-29T23:08:23+00:00 | Aggregate community archive-preservation network statistics; trend observation only. |
-| [bence 历史数据](https://aa.bence.gay/api/history?range=24h) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-29T23:08:23+00:00 | Preservation-network historical statistics endpoint; response does not indicate service recovery. |
-| [ATor](https://project-elyx.github.io/ATor/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:23+00:00 | Third-party archive-preservation network health and aggregate statistics project; status observation only. |
-| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:24+00:00 | Reddit community discussing network-resource ecosystems, service status and community developments. |
-| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:24+00:00 | Reddit community discussing digital-content access, copyright and online resources. |
-| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-29T23:08:24+00:00 | Reddit community discussing Anna's Archive news, service changes and digital preservation. |
+| [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | 🟡 Inconclusive | Page response | Access restricted or verification required | Historic newspapers · Free, item rights · Colorado historical newspapers; page PDF and OCR; check item rights for reuse |
+| [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | 🔴 Failed | Page response | Connection failed or upstream error | Historic newspapers · Free open portion / some on-site access · Finnish newspapers, periodicals, books and manuscripts; OCR search and authorized downloads; newspaper download tool limited to pre-1919 material, other items by rights |
+| [LibGen — .bz](https://libgen.bz/) | 🔴 Failed | Automatic page response | 🔴 Timed out · 2026-12-30T23:11:27+00:00 | Historical book and academic literature index; rights and full-text availability unverified. |
+| [LibGen — .vg](https://libgen.vg/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:14+00:00 | Another historical LibGen endpoint; book and academic literature index, rights and full-text availability unverified. |
+| [Z-Library](https://z-library.sk/) | 🟡 Inconclusive | Automatic page response + manual report | 🔴 Connection failed or upstream error · 2026-12-30T23:11:16+00:00；🟢 Manual report: accessible on a specific network (login previously worked) · 2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8) | Digital book and literature catalog; login access may vary by network, rights unverified. |
+| [WeLib](https://welib.gl/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:16+00:00 | Digital book and literature catalog; collection scope, rights and access unverified. |
+| [My Anonamouse](https://www.myanonamouse.net/) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-30T23:11:15+00:00 | Membership-based ebook and audiobook community; restricted access, rights unverified. |
+| [Anna’s Archive](https://annas-archive.gl/) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-30T23:11:14+00:00 (service recovery not verified) | Historical aggregated index of books, papers and collection metadata; search function and rights unverified. |
+| [Anna’s Archive — .pk](https://annas-archive.pk/) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-30T23:11:14+00:00 (service recovery not verified) | Historical endpoint of the aggregated literature index; a page response does not verify search recovery. |
+| [Anna’s Archive — .gd](https://annas-archive.gd/) | 🟢 Responded | Automatic page response | 🟢 Notice page returned · 2026-12-30T23:11:14+00:00 (service recovery not verified) | Historical endpoint of the aggregated literature index; a page response does not verify search recovery. |
+| [Anna’s Archive Mirror Index](https://annas-archive.info/) | 🟡 Inconclusive | Automatic page response | 🟡 Access restricted or verification required · 2026-12-30T23:11:16+00:00 | Historical index of related services; observational record, no mirror verification or recommendation. |
+| [Open SLUM](https://open-slum.org/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:18+00:00 | Third-party shadow-library uptime monitoring; tracks endpoint response changes. |
+| [Open SLUM 2.0](https://open-slum.pages.dev/) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-30T23:11:19+00:00 | Unofficial Open SLUM monitoring page; endpoint connectivity is not collection availability. |
+| [Libmirror](https://libmirror.com/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:19+00:00 | Independent literature-service status board; reports endpoint changes and does not host collection files. |
+| [bence 做种观测](https://aa.bence.gay/) | 🟡 Inconclusive | Automatic page response | 🟡 Redirected to another domain · 2026-12-30T23:11:18+00:00 | Aggregate community archive-preservation network statistics; trend observation only. |
+| [bence 历史数据](https://aa.bence.gay/api/history?range=24h) | 🟡 Inconclusive | Automatic page response | 🟡 Unrecognized response · 2026-12-30T23:11:18+00:00 | Preservation-network historical statistics endpoint; response does not indicate service recovery. |
+| [ATor](https://project-elyx.github.io/ATor/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:19+00:00 | Third-party archive-preservation network health and aggregate statistics project; status observation only. |
+| [r/trackers](https://www.reddit.com/r/trackers/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:19+00:00 | Reddit community discussing network-resource ecosystems, service status and community developments. |
+| [r/Piracy](https://www.reddit.com/r/Piracy/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:19+00:00 | Reddit community discussing digital-content access, copyright and online resources. |
+| [r/Annas_Archive](https://www.reddit.com/r/Annas_Archive/) | 🟢 Responded | Automatic page response | 🟢 Page reachable · 2026-12-30T23:11:19+00:00 | Reddit community discussing Anna's Archive news, service changes and digital preservation. |
 
-**Scope:** 61 public resources and 18 historical/community observations. Historical names link to the observed page or data endpoint; these are monitoring references, not verified collection-access recommendations. Manual feedback is network- and date-specific.
+**Scope:** 63 public resources and 18 historical/community observations. Historical names link to the observed page or data endpoint; these are monitoring references, not verified collection-access recommendations. Manual feedback is network- and date-specific.
 
 <!-- SOURCE_STATUS:END -->
 
@@ -114,13 +116,13 @@ Last checked 2026-12-29 23:08:16 UTC from the network running the probe.
 
 <!-- COMMUNITY_WATCH:START -->
 
-### Daily watch · 2026-12-30 (Beijing time)
+### Daily watch · 2026-12-31 (Beijing time)
 
-**Newly catalogued resources (existing collections, not new launches):** the [June 22, 2024 r/Genealogy discussion and comments](https://www.reddit.com/r/Genealogy/comments/1dls9gu) and [November 2026 JACAR community introduction](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) provided leads. The National Library of the Netherlands [Delpher newspaper dataset guide](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) documents issue PDFs, page JP2 and OCR. Its [terms of use](https://www.delpher.nl/over-delpher/gebruiksvoorwaarden) require item-level copyright checks and prohibit unauthorized redistribution of protected items. Japan Center for Asian Historical Records (JACAR) provides PDF/JPEG downloads per its [official user guide](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01); [terms of use](https://www.jacar.go.jp/english/termsofuse.html) require observing holding-institution conditions. Both support free browsing. No collection files were downloaded.
+**Newly catalogued resources (existing collections, not new launches):** [June 2024 Colorado newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1da6ks8) and [January 2022 Finland genealogy discussion](https://www.reddit.com/r/Genealogy/comments/s3gqqr) provided leads. The Colorado State Library [collection overview](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/) confirms free browsing and searching; its [PDF / OCR accessibility information](https://www.coloradovirtuallibrary.org/accessibility-progress/) and [copyright guidance](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) document formats and item rights. The National Library of Finland [Digi service](https://www.kansalliskirjasto.fi/en/services/digikansalliskirjastofi-digital-service) has an open-access portion; its [download tool guide](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) limits newspaper downloads to pre-1919 content and other material by rights metadata and date. Some protected materials are only available at legal deposit workstations. No collection files were downloaded.
 
-**Global scholarly-resource update (December 29):** Springer Nature [issuer announcement](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en) reports restoration of published research access on Nature.com and Springer Nature Link, with further functionality returning in stages and new-submission updates to follow. A [December 28 author discussion](https://www.reddit.com/r/AskAcademia/comments/1yvsmri/update_for_everyone_affected_by_the_springer/) reflects earlier access and submission concerns. Local endpoint checks at 07:07 Beijing on December 30 returned cross-domain redirects for both sites; full-text access and submission functionality were not independently verified. Restored access does not make all research openly licensed or free.
+**Archive access restrictions (December 27 notice, newly discovered rather than published today):** the Czech Regional Archives in Opava [official notice](https://www.archives.cz/web/aktualne/index.php?post_id=938&title=digitAlnI-badatelna%3A-omezeny-provoz) reports temporarily restricting its digital reading application to most EU countries following abusive automated traffic; some scans may still fail to display. No new automated probe was added and no restrictions were bypassed. No more substantial fresh official collection opening was verified in the last 24 hours.
 
-**Designated Reddit communities:** checked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers. A December 28 thread and December 29 follow-up comments in r/Annas_Archive discussed preservation and knowledge access, but service restoration claims remain unverified. No unauthorized entrances are reproduced. No verified new lawful open-collection developments surfaced in the other two communities. Hot indexes lagged about five days to a week and new indexes about a week or more; absence of indexed threads does not mean no new posts. No open repository Issues were found.
+**Designated Reddit communities:** checked hot and new public indexes for r/Annas_Archive, r/Piracy and r/trackers. A December 29 preservation discussion in the first community received December 30 comments, but no independent original-service restoration evidence was established. No new verified lawful open-collection developments surfaced in the other two communities. Indexes lagged about six days to over a week; individual recent threads and comments were also checked, not complete real-time coverage. No open repository Issues were found.
 
 <!-- COMMUNITY_WATCH:END -->
 
@@ -136,13 +138,13 @@ Save Anna is an independent community preservation dashboard, not an official re
 
 **[Save Anna](https://saveanna.org/)**
 
-**Page check** 🟢 Page reachable · 2026-12-29T23:08:28+00:00
+**Page check** 🟢 Page reachable · 2026-12-30T23:11:29+00:00
 
-**Dashboard data timestamp** 2026-12-29T22:10:02Z
+**Dashboard data timestamp** 2026-12-30T23:09:54Z
 
 | Total | Dead | Critical | Endangered | Healthy |
 | ---: | ---: | ---: | ---: | ---: |
-| 25,386 | 6,182 | 2,225 | 5,877 | 11,102 |
+| 25,386 | 4,670 | 3,353 | 5,653 | 11,710 |
 
 Published aggregate counts, not file counts or proof of restored service. If a new snapshot cannot be verified, its previous timestamp is retained.
 
@@ -150,7 +152,7 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 
 ## Historical archives by category
 
-34 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+36 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -170,6 +172,8 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 | [Welsh Journals Online](https://journals.library.wales/) | Free, item rights | Welsh historic journals; page JPG, article or issue PDF, OCR; restricted content omitted | [Access policy / item evidence](https://www.library.wales/digitisation-projects/welsh-journals-online/welsh-journals-help) |
 | [Utah Digital Newspapers](https://newspapers.lib.utah.edu/) | Free, item rights | Utah historic newspapers; page images, OCR, download or print; verify item formats and reuse rights | [Access policy / item evidence](https://campusguides.lib.utah.edu/c.php?g=1388869&p=10272461) |
 | [Delpher – National Library of the Netherlands](https://www.delpher.nl/) | Free, item rights | Dutch historical newspapers, periodicals and books; issue PDF, page JP2 and OCR for newspapers; verify item rights and reuse | [Access policy / item evidence](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) |
+| [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | Free, item rights | Colorado historical newspapers; page PDF and OCR; check item rights for reuse | [Access policy / item evidence](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) |
+| [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | Free open portion / some on-site access | Finnish newspapers, periodicals, books and manuscripts; OCR search and authorized downloads; newspaper download tool limited to pre-1919 material, other items by rights | [Access policy / item evidence](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) |
 
 ### Maps and geography
 
@@ -246,6 +250,8 @@ Published aggregate counts, not file counts or proof of restored service. If a n
 
 - [r/Genealogy (2024-06-22)](https://www.reddit.com/r/Genealogy/comments/1dls9gu) · Delpher
 - [r/ImperialJapanPics (2026-11)](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) · JACAR
+- [r/Genealogy (2024-06-10)](https://www.reddit.com/r/Genealogy/comments/1da6ks8) · Colorado Historic Newspapers Collection
+- [r/Genealogy (2022-01-14)](https://www.reddit.com/r/Genealogy/comments/s3gqqr) · Digi – National Library of Finland
 
 </details>
 

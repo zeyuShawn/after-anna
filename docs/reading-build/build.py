@@ -138,7 +138,7 @@ added_count = len(edition["added_urls"])
 # Community copy is untrusted. Escape all text and preserve only vetted institutional references.
 evidence_urls = {a["evidence"] for a in ARCHIVES if safe_https(a["evidence"])}
 VERIFIED_HOSTS = {"blogs.loc.gov", "www.loc.gov", "guides.loc.gov", "lil.law.harvard.edu", "ahcwyo.org", "www.uwyo.edu"}
-VERIFIED_URLS = {'https://www.jacar.go.jp/english/termsofuse.html', 'https://www.delpher.nl/over-delpher/gebruiksvoorwaarden', 'https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en'}
+VERIFIED_URLS = {'https://www.jacar.go.jp/english/termsofuse.html', 'https://www.delpher.nl/over-delpher/gebruiksvoorwaarden', 'https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en'} | {'https://www.archives.cz/web/aktualne/index.php?post_id=938&title=digitAlnI-badatelna%3A-omezeny-provoz', 'https://www.coloradovirtuallibrary.org/accessibility-progress/', 'https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/', 'https://www.kansalliskirjasto.fi/en/services/digikansalliskirjastofi-digital-service'}
 TOKEN = re.compile(r"\[([^\]\n]+)\]\((https?://[^\s)]+)\)|\*\*([^*\n]+)\*\*")
 def vetted(url):
     return bool(safe_https(url) and (url in evidence_urls or url in VERIFIED_URLS or urlsplit(url).hostname in VERIFIED_HOSTS))

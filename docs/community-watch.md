@@ -8,6 +8,20 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2026-12-31 · 日更观察（北京时间）
+
+**新增馆藏目录（既有馆藏，非今日发布）**：从 [r/Genealogy 2024年6月科罗拉多报刊评论](https://www.reddit.com/r/Genealogy/comments/1da6ks8) 和 [2022年1月芬兰家谱讨论](https://www.reddit.com/r/Genealogy/comments/s3gqqr) 发现两项官方馆藏。美国科罗拉多州图书馆 [馆藏介绍](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/) 说明免费浏览与检索， [PDF / OCR 无障碍说明](https://www.coloradovirtuallibrary.org/accessibility-progress/) 与 [版权说明](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) 确认可用格式与逐件权利要求。芬兰国家图书馆 [Digi 服务](https://www.kansalliskirjasto.fi/en/services/digikansalliskirjastofi-digital-service) 提供开放部分；[下载工具说明](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) 将报纸下载限定在1919年前，其他材料按元数据权利及年代确定；部分版权材料只限馆内工作站。此次未下载馆藏文件。
+
+**档案服务限制（12月27日公告，本期新发现而非今日发布）**：捷克奥帕瓦地区档案馆 [官网公告](https://www.archives.cz/web/aktualne/index.php?post_id=938&title=digitAlnI-badatelna%3A-omezeny-provoz) 称因异常自动化访问暂将数字阅览应用限制在大部分欧盟国家，部分影像仍可能无法显示。本期不新设自动访问探针，不尝试绕过限制。未核实过去24小时内更重大官方馆藏开放公告。
+
+**指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 的热门与新帖索引；前者12月29日的保存讨论有30日评论，对原服务是否恢复仍无独立证据。其余两社区未核实新的合法开放馆藏进展。热门及新帖索引滞后约6天至一周以上；已补查个别近期帖子和评论，不代表完整实时覆盖。仓库暂无开放 Issues。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-30 · 日更观察（北京时间）
 
 **新增馆藏目录（既有馆藏，非今日发布）**：从 [r/Genealogy 2024年6月22日家谱讨论及其评论](https://www.reddit.com/r/Genealogy/comments/1dls9gu) 和 [2026年11月 JACAR 社区介绍](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) 发现两项机构档案。荷兰国家图书馆 [Delpher 报刊数据说明](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) 阐明整期 PDF、单页 JP2 和 OCR；[网站使用条款](https://www.delpher.nl/over-delpher/gebruiksvoorwaarden) 要求逐件核对版权，受保护文件不得擅自再传播。日本国立公文书馆的亚洲历史资料中心（JACAR）[官方下载指南](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01) 支持 PDF/JPEG；[官方使用条款](https://www.jacar.go.jp/english/termsofuse.html) 说明再利用须遵守馆藏机构规定。均免费查阅，本次不下载馆藏文件。
@@ -15,12 +29,6 @@
 **全球学术资源动态（12月29日）：** Springer Nature 在 [发行人正式公告](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en) 中宣布 Nature.com 和 Springer Nature Link 已恢复已发表研究内容的访问，其他功能逐步恢复；新投稿系统将另行更新。此前 [12月28日相关作者讨论](https://www.reddit.com/r/AskAcademia/comments/1yvsmri/update_for_everyone_affected_by_the_springer/) 反映访问和投稿中断的担忧。北京时间30日07:07，本端点检查两站均返回跨域跳转，未独立验证全文或投稿服务；公告中的恢复不等于全部内容免费开放。
 
 **指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 热门及新帖。r/Annas_Archive 的12月28日帖子及29日评论仍在讨论后续保存与知识获取，不能独立核实其中的恢复主张；不转载未授权入口。其余两社区未发现可核实的合法开放馆藏新进展。公开热门索引滞后约5天至一周，新帖索引约一周以上；不代表没有新帖。仓库暂无开放 Issues。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-29 · 日更观察（北京时间）
 

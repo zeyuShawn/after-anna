@@ -8,6 +8,20 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-31 (Beijing time)
+
+**Newly catalogued resources (existing collections, not new launches):** [June 2024 Colorado newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1da6ks8) and [January 2022 Finland genealogy discussion](https://www.reddit.com/r/Genealogy/comments/s3gqqr) provided leads. The Colorado State Library [collection overview](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/) confirms free browsing and searching; its [PDF / OCR accessibility information](https://www.coloradovirtuallibrary.org/accessibility-progress/) and [copyright guidance](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) document formats and item rights. The National Library of Finland [Digi service](https://www.kansalliskirjasto.fi/en/services/digikansalliskirjastofi-digital-service) has an open-access portion; its [download tool guide](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) limits newspaper downloads to pre-1919 content and other material by rights metadata and date. Some protected materials are only available at legal deposit workstations. No collection files were downloaded.
+
+**Archive access restrictions (December 27 notice, newly discovered rather than published today):** the Czech Regional Archives in Opava [official notice](https://www.archives.cz/web/aktualne/index.php?post_id=938&title=digitAlnI-badatelna%3A-omezeny-provoz) reports temporarily restricting its digital reading application to most EU countries following abusive automated traffic; some scans may still fail to display. No new automated probe was added and no restrictions were bypassed. No more substantial fresh official collection opening was verified in the last 24 hours.
+
+**Designated Reddit communities:** checked hot and new public indexes for r/Annas_Archive, r/Piracy and r/trackers. A December 29 preservation discussion in the first community received December 30 comments, but no independent original-service restoration evidence was established. No new verified lawful open-collection developments surfaced in the other two communities. Indexes lagged about six days to over a week; individual recent threads and comments were also checked, not complete real-time coverage. No open repository Issues were found.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-30 (Beijing time)
 
 **Newly catalogued resources (existing collections, not new launches):** the [June 22, 2024 r/Genealogy discussion and comments](https://www.reddit.com/r/Genealogy/comments/1dls9gu) and [November 2026 JACAR community introduction](https://www.reddit.com/r/ImperialJapanPics/comments/1xnahnm/not_a_photo_but_yall_know_of_jacar/) provided leads. The National Library of the Netherlands [Delpher newspaper dataset guide](https://www.kb.nl/en/research-find/kb-datasets/delpher-newspapers) documents issue PDFs, page JP2 and OCR. Its [terms of use](https://www.delpher.nl/over-delpher/gebruiksvoorwaarden) require item-level copyright checks and prohibit unauthorized redistribution of protected items. Japan Center for Asian Historical Records (JACAR) provides PDF/JPEG downloads per its [official user guide](https://www.jacar.archives.go.jp/aj/howto/en/helpKbun_02_01); [terms of use](https://www.jacar.go.jp/english/termsofuse.html) require observing holding-institution conditions. Both support free browsing. No collection files were downloaded.
@@ -15,12 +29,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 **Global scholarly-resource update (December 29):** Springer Nature [issuer announcement](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en) reports restoration of published research access on Nature.com and Springer Nature Link, with further functionality returning in stages and new-submission updates to follow. A [December 28 author discussion](https://www.reddit.com/r/AskAcademia/comments/1yvsmri/update_for_everyone_affected_by_the_springer/) reflects earlier access and submission concerns. Local endpoint checks at 07:07 Beijing on December 30 returned cross-domain redirects for both sites; full-text access and submission functionality were not independently verified. Restored access does not make all research openly licensed or free.
 
 **Designated Reddit communities:** checked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers. A December 28 thread and December 29 follow-up comments in r/Annas_Archive discussed preservation and knowledge access, but service restoration claims remain unverified. No unauthorized entrances are reproduced. No verified new lawful open-collection developments surfaced in the other two communities. Hot indexes lagged about five days to a week and new indexes about a week or more; absence of indexed threads does not mean no new posts. No open repository Issues were found.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-29 (Beijing time)
 
