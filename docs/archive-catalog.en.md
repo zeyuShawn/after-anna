@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-38 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+39 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -25,6 +25,7 @@
 | [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | Free, item rights | Colorado historical newspapers; page PDF and OCR; check item rights for reuse | [Access policy / item evidence](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) |
 | [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | Free open portion / some on-site access | Finnish newspapers, periodicals, books and manuscripts; OCR search and authorized downloads; newspaper download tool limited to pre-1919 material, other items by rights | [Access policy / item evidence](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) |
 | [Hemeroteca Digital Brasileira – Fundação Biblioteca Nacional](https://memoria.bn.gov.br/hdb/periodico.aspx) | Free, item rights | Brazilian newspapers, periodicals and yearbooks; OCR, page image saving and printing; verify item rights and attribution for reuse | [Access policy](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/) |
+| [Svenska tidningar – National Library of Sweden](https://tidningar.kb.se/) | Free open portion / some on-site access | Swedish historic newspapers; single-page download or print to PDF for personal use; newspapers over 150 years old via open API; verify rights for reuse | [Access policy](https://tidningar.kb.se/om-tjansten/anvandningsvillkor-och-upphovsratt) |
 
 ### Maps and geography
 
@@ -108,5 +109,7 @@
 
 - [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/vzpxws) · Hemeroteca Digital Brasileira
 - [r/chile](https://www.reddit.com/r/chile/comments/1ifatda) · Memoria Chilena
+
+- [r/Genealogy (2022-12-07)](https://www.reddit.com/r/Genealogy/comments/zetzpi) · Svenska tidningar
 
 </details>

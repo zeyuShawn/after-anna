@@ -2,7 +2,7 @@
 
 ## 历史档案分类目录
 
-本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 38 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 39 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
 
 ### 历史报刊
 
@@ -25,6 +25,7 @@
 | [Colorado Historic Newspapers Collection](https://www.coloradohistoricnewspapers.org/) | 免费（逐件许可） | 科罗拉多州历史报纸；单页 PDF、OCR；再利用核对逐件权利 | [许可／下载条件](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) |
 | [Digi – National Library of Finland](https://digi.kansalliskirjasto.fi/) | 免费开放部分／部分馆内访问 | 芬兰报纸、期刊、书籍及手稿；OCR 检索和授权资料下载；报纸下载工具限1919年前资料，其余按单件权利 | [许可／下载条件](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) |
 | [Hemeroteca Digital Brasileira – Fundação Biblioteca Nacional](https://memoria.bn.gov.br/hdb/periodico.aspx) | 免费（逐件许可） | 巴西历史报纸、期刊与年鉴；OCR、单页图像保存与打印；再利用核对单件版权及来源标注 | [许可／下载条件](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/) |
+| [Svenska tidningar – National Library of Sweden](https://tidningar.kb.se/) | 免费开放部分／部分馆内访问 | 瑞典历史报刊；单页下载或打印 PDF 供个人使用；超过150年的报刊可通过馆方开放 API 下载，再利用核对具体权利 | [许可／下载条件](https://tidningar.kb.se/om-tjansten/anvandningsvillkor-och-upphovsratt) |
 
 ### 地图与地理
 
@@ -108,5 +109,7 @@
 
 - [r/Genealogy](https://www.reddit.com/r/Genealogy/comments/vzpxws) · Hemeroteca Digital Brasileira
 - [r/chile](https://www.reddit.com/r/chile/comments/1ifatda) · Memoria Chilena
+
+- [r/Genealogy (2022-12-07)](https://www.reddit.com/r/Genealogy/comments/zetzpi) · Svenska tidningar
 
 </details>
