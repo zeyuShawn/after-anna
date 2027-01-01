@@ -44,25 +44,29 @@ def connectivity(state):
 
 
 SERVICE_LABELS = {
-    "🟢": ("功能已验证", "Function verified"),
-    "🟡": ("部分可用／未验证", "Partial / unverified"),
-    "🔴": ("服务异常", "Service issue"),
+    "🟢": ("正常网页可达", "Page opens normally"),
+    "🟡": ("受限／待确认", "Restricted / unconfirmed"),
+    "🔴": ("网页异常", "Page unavailable"),
     "⚪": ("未检测", "Not checked"),
 }
 
 
+def browser_evidence(row):
+    """A fresh visible-page retest can resolve an inconclusive HTML-only check."""
+    checked = row.get("browser_checked_at", "")
+    base = row.get("page_checked_at", row.get("checked_at", ""))
+    return row.get("browser_state") if checked and base and checked >= base and checked[:10] == base[:10] else None
+
+
 def service_icon(row):
-    """Conservative assessment: a responding web page is NOT functional proof."""
-    state = row.get("state")
+    """Access-status badge: normal entrance page, not universal feature availability."""
+    state = row.get("page_state", row.get("state") if row.get("method", "page") == "page" else None)
     if state == "notice":
         return "🔴"
-    if state in FAILED and (row.get("attempts", 1) >= 2 or row.get("page_attempts", 1) >= 2):
+    if state in FAILED and max(row.get("attempts", 1), row.get("page_attempts", 1)) >= 2:
         return "🔴"
-    if row.get("page_state") == "notice":
-        return "🔴"
-    if state in {"matched", "data", "sample"} and row.get("page_state", "page") == "page":
-        # Old snapshots without independent page evidence cannot certify usability.
-        return "🟢" if row.get("page_state") == "page" else "🟡"
+    if state == "page" or (state == "unexpected" and browser_evidence(row) == "page"):
+        return "🟢"
     if not state or state == "skipped":
         return "⚪"
     return "🟡"
@@ -74,6 +78,10 @@ def service_label(icon, en=False):
 
 def reachability(row, en=False):
     state = row.get("page_state", row.get("state") if row.get("method", "page") == "page" else None)
+    browser = browser_evidence(row)
+    if state == "unexpected" and browser in {"page", "protected"}:
+        label = ("Browser page opens" if browser == "page" else "Browser verification required") if en else ("浏览器正常打开" if browser == "page" else "浏览器要求验证")
+        return label + " · " + row["browser_checked_at"].replace("T", " ").replace("+00:00", " UTC")
     if state in {"page", "notice", "matched", "empty", "data", "sample"}:
         return "Page responds" if en else "网页有响应"
     if state in FAILED:
@@ -102,7 +110,7 @@ def legacy_rows(historical, *, en=False):
         if name == "Z-Library" and manual.get("date") and manual.get("en" if en else "zh"):
             method += " + manual report" if en else " + 人工反馈"
             result += "；" + manual["en" if en else "zh"] + " · " + manual["date"]
-            if state != "notice":
+            if state not in {"notice", "page"}:
                 overall = "🟡"
         aid = observation_id(name)
         is_community = name in COMMUNITIES

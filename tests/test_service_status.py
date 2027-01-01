@@ -6,19 +6,37 @@ from probe import check_entrance_repeated, check_entrance, check_site, render_st
 from sites import SITES
 
 class ServiceStatusTests(unittest.TestCase):
-    def test_page_only_never_green(self):
-        self.assertEqual(service_icon({"state":"page"}),"🟡")
+    def test_normal_page_can_be_green_without_feature_probe(self):
+        self.assertEqual(service_icon({"state":"page"}),"🟢")
         self.assertEqual(service_icon({"state":"notice"}),"🔴")
         self.assertEqual(reachability({"state":"notice"}),"网页有响应")
         self.assertEqual(service_icon({"state":"skipped"}),"⚪")
         self.assertEqual(service_icon({"state":"failed","attempts":1}),"🟡")
         self.assertEqual(service_icon({"state":"failed","attempts":2}),"🔴")
-    def test_function_requires_independent_page(self):
+    def test_page_status_is_independent_of_function_result(self):
         for state in ("matched","data","sample"):
             self.assertEqual(service_icon({"state":state,"page_state":"page"}),"🟢")
             self.assertEqual(service_icon({"state":state,"page_state":"protected"}),"🟡")
             self.assertEqual(service_icon({"state":state}),"🟡")
-        self.assertEqual(service_icon({"state":"empty","page_state":"page"}),"🟡")
+        self.assertEqual(service_icon({"state":"empty","page_state":"page"}),"🟢")
+        self.assertEqual(service_icon({"state":"failed","page_state":"page"}),"🟢")
+        self.assertEqual(service_icon({"state":"sample","page_state":"failed","page_attempts":2}),"🔴")
+    def test_title_only_and_error_page_are_not_normal(self):
+        for html, expected in [
+            ("<title>Empty catalog</title>", "unexpected"),
+            ("<title>Bad gateway</title><p>Server error</p>", "failed"),
+            ("<title>Catalog</title><p>Verify you are human</p>", "protected"),
+            ("<title>Library</title><body><a href='/search'>Search</a><a href='/about'>About</a></body>", "page"),
+        ]:
+            with self.subTest(html=html), patch("probe.fetch", return_value=html):
+                self.assertEqual(check_entrance("Example","example.org")["state"], expected)
+    def test_browser_retest_is_current_and_does_not_override_notice(self):
+        r = {"state":"unexpected","page_state":"unexpected","checked_at":"2027-01-01T12:38:00+00:00","browser_state":"page","browser_checked_at":"2027-01-01T12:41:00+00:00"}
+        self.assertEqual(service_icon(r),"🟢")
+        self.assertIn("浏览器正常打开",reachability(r))
+        self.assertEqual(service_icon({**r,"browser_checked_at":"2026-12-31T12:41:00+00:00"}),"🟡")
+        self.assertEqual(service_icon({**r,"page_state":"notice"}),"🔴")
+        self.assertEqual(service_icon({**r,"browser_state":"protected"}),"🟡")
     def test_retry_requires_two_failures(self):
         with patch("probe.check_entrance",side_effect=[{"state":"timeout"},{"state":"page"}]):
             self.assertEqual(check_entrance_repeated("test","example.org","https://example.org/")["attempts"],1)
@@ -39,7 +57,7 @@ class ServiceStatusTests(unittest.TestCase):
         self.assertEqual(service_icon(row),"🔴")
     def test_public_sample_status_does_not_confuse_content_with_entire_archive(self):
         site=next(x for x in SITES if x.name=="Project Gutenberg")
-        with patch("probe.check_entrance_repeated",return_value={"state":"protected","attempts":1}),patch("probe.check_public_sample",return_value={"state":"sample","count":1,"checked_at":"2027-01-01T00:00:00+00:00","sample_label":"Example"}):
+        with patch("probe.check_entrance_repeated",return_value={"state":"protected","attempts":1,"checked_at":"2027-01-01T00:00:00+00:00"}),patch("probe.check_public_sample",return_value={"state":"sample","count":1,"checked_at":"2027-01-01T00:00:00+00:00","sample_label":"Example"}):
             row=check_site(site)
         self.assertEqual(service_icon(row),"🟡")
         self.assertEqual(reachability(row),"受限／跳转")

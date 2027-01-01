@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 from adapters import timestamp, download, UpstreamError
 from probe import check_entrance_repeated, split_marked_block, render_status_table
 from sites import STATE_LABELS, ENGLISH_STATE_LABELS
+from status_model import service_icon
 from legacy_sources import LEGACY
 
 ROOT = Path(__file__).resolve().parent
@@ -47,7 +48,7 @@ def render_save(data, en=False):
     title = ("Save Anna is an independent community preservation dashboard, not an official restoration announcement." if en else "Save Anna 是独立社区档案保存看板，不是原服务恢复的官方公告。")
     label = (ENGLISH_STATE_LABELS if en else STATE_LABELS)[r["state"]]
     lines = [title, "", "**[Save Anna](https://saveanna.org/)**",
-             "", f"**{('Page check' if en else '网站检测')}** {icon(r['state'])} {label} · {r['checked_at']}"]
+             "", f"**{('Page check' if en else '网站检测')}** {service_icon(r)} {label} · {r['checked_at']}"]
     s = r.get("snapshot")
     if s:
         lines.extend(["", f"**{('Dashboard data timestamp' if en else '看板数据时间')}** {s['scrape_time']}", "",

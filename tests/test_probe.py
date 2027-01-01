@@ -100,7 +100,7 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(candidate["entries"], [unrelated])
 
     def test_homepage_response_does_not_claim_search_is_available(self):
-        with patch("probe.fetch", return_value="<title>Sample catalog</title>"):
+        with patch("probe.fetch", return_value="<html><title>Sample catalog</title><body><p>Welcome to the public library collection and historical archive resources. Browse the catalog here.</p></body></html>"):
             observation = probe.check_entrance("Sample", "example.org")
         self.assertEqual(observation["state"], "page")
         self.assertEqual(observation["count"], 0)

@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 from adapters import UpstreamError, fetch, run_query, timestamp
 from public_samples import check_public_sample, SAMPLES
 from catalog import group_hits, isbn13
-from status_model import legacy_markdown_rows, service_icon, service_label, reachability, FAILED
+from status_model import legacy_markdown_rows, service_icon, service_label, reachability, browser_evidence, FAILED
 from sites import ENGLISH_SITE_NAMES, ENGLISH_SITE_ROLES, ENGLISH_STATE_LABELS, SITES, STATE_LABELS
 
 ROOT = Path(__file__).resolve().parent
@@ -31,12 +31,20 @@ def check_entrance(source, host, url=None):
     try:
         page = BeautifulSoup(fetch(url or f"https://{host}/"), "html.parser")
         heading = " ".join(tag.get_text(" ", strip=True) for tag in page.find_all(["title", "h1"])).casefold()
-        state = "page" if heading else "unexpected"
-        if any(term in heading for term in ("captcha", "verify", "just a moment", "access denied", "log in", "sign in")):
+        # Require actual page content, not just a generic HTML title or a blank app shell.
+        body = page.body or page
+        for tag in body.find_all(["script", "style", "noscript", "template"]):
+            tag.decompose()
+        visible = body.get_text(" ", strip=True)
+        has_body = len(visible) >= 60 or len(body.select("a[href]")) >= 2
+        state = "page" if heading and has_body else "unexpected"
+        if any(term in heading for term in ("captcha", "verify", "just a moment", "access denied", "log in", "sign in", "checking your browser")):
             state = "protected"
         sample = page.get_text(" ", strip=True)[:1000].casefold()
-        if any(term in heading for term in ("domain for sale", "service unavailable", "site suspended", "maintenance mode")):
+        if any(term in heading for term in ("domain for sale", "service unavailable", "site suspended", "maintenance mode", "bad gateway", "gateway timeout", "internal server error", "404 not found", "page not found", "website unavailable")):
             state = "failed"
+        if any(term in sample for term in ("please enable javascript and cookies to continue", "verify you are human", "checking your browser before accessing", "request unsuccessful. incapsula incident id")):
+            state = "protected"
         if any(term in sample for term in ("the end of anna", "domain seized", "we are locked out of our servers")):
             state = "notice"
     except UpstreamError as error:
@@ -67,7 +75,8 @@ def check_site(site):
         method = "page"
         result = entrance
     row = {**result, "source": site.name, "url": site.url, "role": site.role,
-           "method": method, "page_state": entrance["state"], "page_attempts": entrance["attempts"]}
+           "method": method, "page_state": entrance["state"], "page_attempts": entrance["attempts"],
+           "page_checked_at": entrance["checked_at"]}
     return row
 
 
@@ -117,7 +126,7 @@ def sync_community(root):
 
 def render_status_table(original, observations, *, language="zh", summary=False, historical=None):
     before, _, after = split_marked_block(original, "SOURCE_STATUS")
-    checked_at = max(result["checked_at"] for result in observations).replace("T", " ").replace("+00:00", " UTC")
+    checked_at = max(max(result["checked_at"], result.get("browser_checked_at", "")) for result in observations).replace("T", " ").replace("+00:00", " UTC")
     english = language == "en"
     methods = (
         {"search": "Sample search", "page": "Page response", "data": "Data API", "sample": "Public sample content"}
@@ -125,8 +134,8 @@ def render_status_table(original, observations, *, language="zh", summary=False,
     )
     labels = ENGLISH_STATE_LABELS if english else STATE_LABELS
     time_note = (
-        f"Last checked {checked_at} from the network running the probe (region unverified)."
-        if english else f"最近一次实测 {checked_at}。状态来自运行探测的网络（地区未核实）。"
+        f"Last checked {checked_at} from the test networks (probe and browser where noted; region unverified)."
+        if english else f"最近一次实测 {checked_at}。状态来自自动探测及注明的浏览器复核网络（地区未核实）。"
     )
     if summary:
         search_checks = [item for item in observations if item["method"] == "search"]
@@ -148,12 +157,12 @@ def render_status_table(original, observations, *, language="zh", summary=False,
             note = f"共 {len(observations)} 项检测：{search_note}；另有 {page_count} 项页面检测、{data_count} 项数据接口检测、{sample_count} 项公开内容检测。"
         return f"{before}\n\n{time_note}\n\n{note}\n\n{after}"
     headings = (
-        "| Source | Service status | Web connectivity | Check | Observed status | Purpose |"
-        if english else "| 来源 | 服务状态 | 网页连通性 | 检测方式 | 实测状态 | 用途 |"
+        "| Source | Access status | Web connectivity | Check | Observed status | Purpose |"
+        if english else "| 来源 | 访问状态 | 网页连通性 | 检测方式 | 实测状态 | 用途 |"
     )
     legend = (
-        "🟢 Function verified · 🟡 Partial or unverified · 🔴 Service issue (notice or repeated failure) · ⚪ Not checked. A successful sample does not certify every item or region."
-        if english else "🟢 功能已验证 · 🟡 部分可用／未验证 · 🔴 服务异常（停服公告或多次失败） · ⚪ 未检测。仅有网页响应不判绿；样例成功不代表全部资料或地区可用。"
+        "🟢 Normal page opens · 🟡 Restricted or unconfirmed · 🔴 Page unavailable (shutdown notice or repeated failure) · ⚪ Not checked. Access checks do not certify search, download, or other features; any extra sample evidence is listed separately."
+        if english else "🟢 正常网页可达 · 🟡 受限／待确认 · 🔴 网页异常（停服公告或多次失败） · ⚪ 未检测。只判断正常入口能否打开；检索、登录、下载不属于绿色判定条件，已有功能样例结果单独列示。"
     )
     lines = [
         time_note, "", legend, "", headings, "| --- | --- | --- | --- | --- | --- |",
@@ -169,6 +178,8 @@ def render_status_table(original, observations, *, language="zh", summary=False,
         icon = service_icon(item)
         status = f"{icon} {service_label(icon, english)}"
         connectivity = reachability(item, english)
+        if browser_evidence(item):
+            method += " + browser retest" if english else "＋浏览器复核"
         if item.get("sample_label"):
             method += " — " + item["sample_label"] + " (" + item["endpoint"] + ")"
         if item.get("page_attempts", 1) > 1:
@@ -178,6 +189,8 @@ def render_status_table(original, observations, *, language="zh", summary=False,
             state += f" ({count} {'record' if count == 1 else 'records'})" if english else f"（{count} 条）"
         elif item["state"] == "data":
             state += f" ({count} {'point' if count == 1 else 'points'})" if english else f"（{count} 个观测点）"
+        if browser_evidence(item):
+            state = ("Automatic: " if english else "自动：") + state
         state += " · " + item["checked_at"].replace("T", " ").replace("+00:00", " UTC")
         name = ENGLISH_SITE_NAMES.get(item["source"], item["source"]) if english else item["source"]
         role = ENGLISH_SITE_ROLES.get(item["role"], item["role"]) if english else item["role"]
