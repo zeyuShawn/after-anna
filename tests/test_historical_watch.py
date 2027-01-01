@@ -17,18 +17,20 @@ class HistoricalWatchTests(unittest.TestCase):
         data={"legacy":[{"source":"Z-Library","state":"failed","checked_at":"2026-12-25T17:00:00+00:00"}],"manual":watch.MANUAL}
         row=legacy_rows(data)[0]
         self.assertEqual(row["icon"],"🟡")
-        self.assertIn("🔴 连接失败",row["result"])
+        self.assertIn("连接失败",row["result"])
         self.assertIn("🟢 人工反馈",row["result"])
         self.assertIn("2026-12-26 01:05",row["result"])
         self.assertTrue(row["external"])
         self.assertEqual(row["url"],LEGACY_ENDPOINTS["Z-Library"])
         md=legacy_markdown_rows(data)[0]
-        self.assertEqual(len(md.strip("|").split("|")),5)
+        self.assertEqual(len(md.strip("|").split("|")),6)
         self.assertIn(LEGACY_ENDPOINTS["Z-Library"],md)
 
     def test_notice_is_not_service_recovery(self):
         data={"legacy":[{"source":"Anna’s Archive","state":"notice","checked_at":"2026-12-25T17:00:00+00:00"}]}
         self.assertIn("未验证服务恢复",legacy_rows(data)[0]["result"])
+        self.assertEqual(legacy_rows(data)[0]["icon"],"🔴")
+        self.assertEqual(legacy_rows(data)[0]["reachability"],"网页有响应")
 
     def test_all_legacy_rows_have_specific_classification_and_description(self):
         history=json.loads((DOCS/"historical-watch.json").read_text())
@@ -47,7 +49,7 @@ class HistoricalWatchTests(unittest.TestCase):
                 row=soup.find(id=r["anchor"])
                 self.assertEqual(row["data-category"],r["group"])
                 self.assertEqual(row.select("td")[-1].get_text(),r["purpose"])
-                self.assertIn("北京时间",row.select("td")[3].select_one("small").get_text())
+                self.assertIn("北京时间",row.select("td")[4].select_one("small").get_text())
             opts={o["value"] for o in soup.select("#status-category option")}
             self.assertTrue({"books","monitoring","community"} <= opts)
 
@@ -66,7 +68,7 @@ class HistoricalWatchTests(unittest.TestCase):
         history=json.loads((DOCS/"historical-watch.json").read_text())["legacy"]
         rows=status.select("#status-rows tr")
         self.assertEqual(len(rows),len(SITES)+len(history))
-        self.assertTrue(all(len(row.select("td"))==5 for row in rows))
+        self.assertTrue(all(len(row.select("td"))==6 for row in rows))
         self.assertTrue(all(row.select_one("td a[href]") for row in rows))
         self.assertEqual(len(status.select("#status-rows tr[data-kind=public]")),len(SITES))
         self.assertEqual(len(catalog.select("article.source[data-kind=public]")),len(SITES))

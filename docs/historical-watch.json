@@ -2,106 +2,125 @@
   "legacy": [
     {
       "source": "LibGen — .bz",
-      "state": "timeout",
-      "checked_at": "2026-12-30T23:11:27+00:00"
+      "state": "page",
+      "checked_at": "2027-01-01T12:39:01+00:00",
+      "attempts": 1
     },
     {
       "source": "LibGen — .vg",
       "state": "page",
-      "checked_at": "2026-12-30T23:11:14+00:00"
+      "checked_at": "2027-01-01T12:38:59+00:00",
+      "attempts": 1
     },
     {
       "source": "Z-Library",
       "state": "failed",
-      "checked_at": "2026-12-30T23:11:16+00:00"
+      "checked_at": "2027-01-01T12:39:12+00:00",
+      "attempts": 2
     },
     {
       "source": "WeLib",
       "state": "page",
-      "checked_at": "2026-12-30T23:11:16+00:00"
+      "checked_at": "2027-01-01T12:39:00+00:00",
+      "attempts": 1
     },
     {
       "source": "My Anonamouse",
       "state": "protected",
-      "checked_at": "2026-12-30T23:11:15+00:00"
+      "checked_at": "2027-01-01T12:38:59+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive",
       "state": "notice",
-      "checked_at": "2026-12-30T23:11:14+00:00"
+      "checked_at": "2027-01-01T12:38:59+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive — .pk",
       "state": "notice",
-      "checked_at": "2026-12-30T23:11:14+00:00"
+      "checked_at": "2027-01-01T12:38:59+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive — .gd",
       "state": "notice",
-      "checked_at": "2026-12-30T23:11:14+00:00"
+      "checked_at": "2027-01-01T12:39:00+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive Mirror Index",
       "state": "protected",
-      "checked_at": "2026-12-30T23:11:16+00:00"
+      "checked_at": "2027-01-01T12:39:00+00:00",
+      "attempts": 1
     },
     {
       "source": "Open SLUM",
       "state": "page",
-      "checked_at": "2026-12-30T23:11:18+00:00"
+      "checked_at": "2027-01-01T12:39:02+00:00",
+      "attempts": 1
     },
     {
       "source": "Open SLUM 2.0",
       "state": "unexpected",
-      "checked_at": "2026-12-30T23:11:19+00:00"
+      "checked_at": "2027-01-01T12:39:02+00:00",
+      "attempts": 1
     },
     {
       "source": "Libmirror",
       "state": "page",
-      "checked_at": "2026-12-30T23:11:19+00:00"
+      "checked_at": "2027-01-01T12:39:02+00:00",
+      "attempts": 1
     },
     {
       "source": "bence 做种观测",
       "state": "redirected",
-      "checked_at": "2026-12-30T23:11:18+00:00"
+      "checked_at": "2027-01-01T12:39:03+00:00",
+      "attempts": 1
     },
     {
       "source": "bence 历史数据",
       "state": "unexpected",
-      "checked_at": "2026-12-30T23:11:18+00:00"
+      "checked_at": "2027-01-01T12:39:03+00:00",
+      "attempts": 1
     },
     {
       "source": "ATor",
       "state": "page",
-      "checked_at": "2026-12-30T23:11:19+00:00"
+      "checked_at": "2027-01-01T12:39:02+00:00",
+      "attempts": 1
     },
     {
       "source": "r/trackers",
-      "state": "page",
-      "checked_at": "2026-12-30T23:11:19+00:00"
+      "state": "unexpected",
+      "checked_at": "2027-01-01T12:39:02+00:00",
+      "attempts": 1
     },
     {
       "source": "r/Piracy",
-      "state": "page",
-      "checked_at": "2026-12-30T23:11:19+00:00"
+      "state": "unexpected",
+      "checked_at": "2027-01-01T12:39:02+00:00",
+      "attempts": 1
     },
     {
       "source": "r/Annas_Archive",
-      "state": "page",
-      "checked_at": "2026-12-30T23:11:19+00:00"
+      "state": "unexpected",
+      "checked_at": "2027-01-01T12:39:02+00:00",
+      "attempts": 1
     }
   ],
   "save_anna": {
     "source": "Save Anna",
     "state": "page",
-    "checked_at": "2026-12-30T23:11:29+00:00",
+    "checked_at": "2027-01-01T12:39:14+00:00",
+    "attempts": 1,
     "snapshot": {
       "total": 25386,
-      "dead": 4670,
-      "critical": 3353,
-      "endangered": 5653,
-      "healthy": 11710,
-      "scrape_time": "2026-12-30T23:09:54Z"
+      "dead": 5493,
+      "critical": 2530,
+      "endangered": 5871,
+      "healthy": 11492,
+      "scrape_time": "2027-01-01T12:32:59Z"
     }
   },
   "manual": {

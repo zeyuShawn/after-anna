@@ -100,12 +100,12 @@ class RefreshCliTests(unittest.TestCase):
              "source": state, "url": "https://example.org/"}
             for state in ("notice", "empty", "protected", "timeout", "redirected")
         ]
-        for lang, heading in (("zh", "连通性"), ("en", "Connectivity")):
+        for lang, heading in (("zh", "网页连通性"), ("en", "Web connectivity")):
             with self.subTest(lang=lang):
                 page = probe.render_status_table(FIXTURE, observations, language=lang)
                 self.assertIn(f"| {heading} |", page)
-                for state, dot in (("notice", "🟢"), ("empty", "🟢"), ("protected", "🟡"),
-                                   ("timeout", "🔴"), ("redirected", "🟡")):
+                for state, dot in (("notice", "🔴"), ("empty", "🟡"), ("protected", "🟡"),
+                                   ("timeout", "🟡"), ("redirected", "🟡")):
                     self.assertIn(f"| [{state}](https://example.org/) | {dot}", page)
                 self.assertIn("返回公告页" if lang == "zh" else "Notice page returned", page)
 

@@ -394,5 +394,27 @@
     "format": "芬兰报纸、期刊、书籍及手稿；OCR 检索和授权资料下载；报纸下载工具限1919年前资料，其余按单件权利",
     "format_en": "Finnish newspapers, periodicals, books and manuscripts; OCR search and authorized downloads; newspaper download tool limited to pre-1919 material, other items by rights",
     "evidence": "https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Hemeroteca Digital Brasileira – Fundação Biblioteca Nacional",
+    "url": "https://memoria.bn.gov.br/hdb/periodico.aspx",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "巴西历史报纸、期刊与年鉴；OCR、单页图像保存与打印；再利用核对单件版权及来源标注",
+    "format_en": "Brazilian newspapers, periodicals and yearbooks; OCR, page image saving and printing; verify item rights and attribution for reuse",
+    "evidence": "https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/"
+  },
+  {
+    "category": "公共馆藏与手稿",
+    "category_en": "Libraries and manuscripts",
+    "name": "Memoria Chilena – Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "智利历史文化、书籍、期刊与手稿；PDF（含 OCR）；授权作品再利用核对具体权利",
+    "format_en": "Chilean history and culture, books, periodicals and manuscripts; PDFs with OCR; check item rights for reuse of licensed materials",
+    "evidence": "https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile"
   }
 ]

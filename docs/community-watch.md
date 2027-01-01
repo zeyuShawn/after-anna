@@ -8,6 +8,20 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2027-01-01 · 日更观察（北京时间）
+
+**新增馆藏目录（既有馆藏，非今日发布）**：从 [r/Genealogy 家谱讨论（2022年7月）](https://www.reddit.com/r/Genealogy/comments/vzpxws) 的评论及 [r/chile 历史报刊讨论（2025年2月）](https://www.reddit.com/r/chile/comments/1ifatda) 发现两处拉丁美洲官方馆藏。巴西国家图书馆 [Hemeroteca 馆藏及 OCR、打印说明](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/conheca-a-hemeroteca-digital-brasileira/) 欢迎免费查阅，单页图像保存及再利用须按 [数字资源版权指引](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/) 核对单件授权及标注来源；馆方 [10月23日公告（12月14日更新）](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/aos-usuarios-da-hemeroteca-digital-brasileira-3/) 表示入口恢复但在线馆藏仍逐步补齐。智利国家图书馆 [Memoria Chilena 馆方说明](https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile) 确认免费 PDF/OCR 下载，公版及授权作品按 [网站权利说明](https://www.memoriachilena.gob.cl/602/w3-article-123834.html) 逐件判断再利用。两处本期仅检查公开网页，未下载馆藏文件。
+
+**档案保存（12月30日发布，本期新发现）**：美国国会图书馆 [馆藏保护博客](https://blogs.loc.gov/preservation/2026/12/for-your-eyes-only-exposed-wastepaper-texts-in-book-bindings/) 展示修护19世纪旧书时发现装帧夹衬中的旧广告、地图等印刷碎片。馆方称相关已过版权期的书将进行数字化并通过目录向全球公开；目前是保护与拟数字化计划，并非已全部上线的新馆藏。过去24小时未核实更重大官方开放公告。
+
+**指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 热门及新帖公开索引，并补查12月28日讨论的30日评论；原站恢复仍无独立证据。其余两社区未核实新的合法开放馆藏进展。公开索引约一周或更久的滞后，补查并非实时全量覆盖；不转载未经核实的入口、下载或规避方法。仓库本期未见开放 Issues。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2026-12-31 · 日更观察（北京时间）
 
 **新增馆藏目录（既有馆藏，非今日发布）**：从 [r/Genealogy 2024年6月科罗拉多报刊评论](https://www.reddit.com/r/Genealogy/comments/1da6ks8) 和 [2022年1月芬兰家谱讨论](https://www.reddit.com/r/Genealogy/comments/s3gqqr) 发现两项官方馆藏。美国科罗拉多州图书馆 [馆藏介绍](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/) 说明免费浏览与检索， [PDF / OCR 无障碍说明](https://www.coloradovirtuallibrary.org/accessibility-progress/) 与 [版权说明](https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/finding-fabulous-pictures-in-historic-newspapers/) 确认可用格式与逐件权利要求。芬兰国家图书馆 [Digi 服务](https://www.kansalliskirjasto.fi/en/services/digikansalliskirjastofi-digital-service) 提供开放部分；[下载工具说明](https://www.kansalliskirjasto.fi/en/services/download-tool-digikansalliskirjastofi-service) 将报纸下载限定在1919年前，其他材料按元数据权利及年代确定；部分版权材料只限馆内工作站。此次未下载馆藏文件。
@@ -15,12 +29,6 @@
 **档案服务限制（12月27日公告，本期新发现而非今日发布）**：捷克奥帕瓦地区档案馆 [官网公告](https://www.archives.cz/web/aktualne/index.php?post_id=938&title=digitAlnI-badatelna%3A-omezeny-provoz) 称因异常自动化访问暂将数字阅览应用限制在大部分欧盟国家，部分影像仍可能无法显示。本期不新设自动访问探针，不尝试绕过限制。未核实过去24小时内更重大官方馆藏开放公告。
 
 **指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 的热门与新帖索引；前者12月29日的保存讨论有30日评论，对原服务是否恢复仍无独立证据。其余两社区未核实新的合法开放馆藏进展。热门及新帖索引滞后约6天至一周以上；已补查个别近期帖子和评论，不代表完整实时覆盖。仓库暂无开放 Issues。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-30 · 日更观察（北京时间）
 

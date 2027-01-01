@@ -16,7 +16,7 @@ DOCS = ROOT.parent
 REPO = DOCS.parent
 sys.path.insert(0, str(REPO))
 from sites import SITES, ARCHIVES, STATE_LABELS
-from status_model import connectivity, legacy_rows, COMMUNITIES
+from status_model import connectivity, service_icon, service_label, reachability, browser_evidence, legacy_rows, COMMUNITIES
 
 esc = html.escape
 CST = dt.timezone(dt.timedelta(hours=8))
@@ -61,8 +61,8 @@ base_fees = {
     "BorrowBox": "授权借阅 · 需读者证", "Internet Archive": "免费专区／授权借阅",
     "Open Library": "免费检索／授权借阅", "HathiTrust": "免费检索／按权限阅读",
 }
-ICON_DATA = {"🟢": ("green", "有响应"), "🟡": ("amber", "未确认"), "🔴": ("red", "检测失败")}
-METHODS = {"page": "页面响应", "search": "样例检索", "data": "数据接口"}
+ICON_DATA = {"🟢": ("green", service_label("🟢")), "🟡": ("amber", service_label("🟡")), "🔴": ("red", service_label("🔴")), "⚪": ("gray", service_label("⚪"))}
+METHODS = {"page": "页面响应", "search": "样例检索", "data": "数据接口", "sample": "公开样例内容"}
 
 
 def safe_https(url):
@@ -108,11 +108,16 @@ for item in raw:
     if item["state"] == "notice":
         result += "（未验证服务恢复）"
     method = METHODS[item["method"]]
+    if browser_evidence(item):
+        method += "＋浏览器复核"
+        result = "自动：" + result
+    if item.get("sample_label"):
+        method += " · " + item["sample_label"] + " (" + item["endpoint"] + ")"
     if item["method"] == "search" and item.get("endpoint") not in (None, urlsplit(url).hostname, urlsplit(url).hostname.removeprefix("www.")):
         method += "（" + item["endpoint"] + "）"
     public.append(dict(name=name, url=url, group=group, category=groups[group], kind="public",
-                       tag=meta.get("category", groups[group]), icon=connectivity(item["state"]),
-                       method=method, result=result, purpose=item["role"], checked_at=item["checked_at"],
+                       tag=meta.get("category", groups[group]), icon=service_icon(item), reachability=reachability(item) + ("（2 次探测）" if item.get("page_attempts",1)>1 else ""),
+                       method=method, result=result, purpose=item["role"], checked_at=max(item["checked_at"], item.get("browser_checked_at", "")),
                        fee=meta.get("fee", base_fees.get(name, "访问与费用按馆藏条件")),
                        format=meta.get("format", item["role"]),
                        evidence=meta.get("evidence", "")))
@@ -247,7 +252,7 @@ def home(offline=False):
     graphic = (DOCS / "assets/knowledge-mark.svg").read_text(encoding="utf-8").replace("<svg ", '<svg class="hero-graphic" ', 1)
     metrics = "".join([
         metric("全部监测项", nall, f"{len(public)} 公共资源 + {len(legacy)} 历史记录"),
-        metric("公共资源有响应", counts["🟢"], f"{counts['🟡']} 未确认 · {counts['🔴']} 检测失败"),
+        metric("公共资源网页可达", counts["🟢"], f"{counts['🟡']} 待确认 · {counts['🔴']} 异常 · {counts['⚪']} 未测"),
         metric("今日新收录来源", f"+{added_count}", "新收录不代表新发布"),
         metric("Save Anna", f"{snapshot['total']:,}" if snapshot else "—", "第三方聚合统计"),
     ])
@@ -287,13 +292,13 @@ def status_page(offline=False):
             if r.get("manual_report") and r.get("manual_date"):
                 actual += f'<div class="manual-evidence">{esc(r["manual_report"])}<small>{esc(r["manual_date"])}</small></div>'
         query = esc(" ".join([name, desc, r["purpose"], r["result"]]).lower(), quote=True)
-        rows.append(f'<tr id="{anchor}" data-kind="{kind}" data-category="{category}" data-status="{cls}" data-name="{esc(name,quote=True)}" data-order="{i}" data-query="{query}"><td>{name_html}<small>{esc(desc)}</small></td><td>{state_html(r["icon"])}</td><td>{esc(r["method"])}</td><td>{actual}</td><td>{esc(r["purpose"])}</td></tr>')
-    summary = f'<div class="summary"><div><label>全部监测项</label><b>{nall}</b><small>公共资源与历史／社区记录</small></div><div><label>公共资源</label><b>{len(public)}</b><small>目录收录</small></div><div><label>原有观测记录</label><b>{len(legacy)}</b><small>状态与目录均可查阅</small></div><div><label>公共资源有响应</label><b class="green">{counts["🟢"]} / {len(public)}</b><small>{counts["🟡"]} 未确认 · {counts["🔴"]} 失败</small></div></div>'
+        rows.append(f'<tr id="{anchor}" data-kind="{kind}" data-category="{category}" data-status="{cls}" data-name="{esc(name,quote=True)}" data-order="{i}" data-query="{query}"><td>{name_html}<small>{esc(desc)}</small></td><td>{state_html(r["icon"])}</td><td>{esc(r["reachability"])}</td><td>{esc(r["method"])}</td><td>{actual}</td><td>{esc(r["purpose"])}</td></tr>')
+    summary = f'<div class="summary"><div><label>全部监测项</label><b>{nall}</b><small>公共资源与历史／社区记录</small></div><div><label>公共资源</label><b>{len(public)}</b><small>目录收录</small></div><div><label>原有观测记录</label><b>{len(legacy)}</b><small>状态与目录均可查阅</small></div><div><label>公共资源网页可达</label><b class="green">{counts["🟢"]} / {len(public)}</b><small>{counts["🟡"]} 待确认 · {counts["🔴"]} 异常 · {counts["⚪"]} 未测</small></div></div>'
     copt = options([(k,v) for k,v,_ in GROUPS]+[("monitoring","档案服务与保存监测"),("community","社区讨论")])
-    return f'''<section class="page" id="status">{page_title("02 / SERVICE STATUS","来源状态监测","所有来源使用同一张状态表，包含原有历史与社区记录。页面响应与服务可用是不同的观测。",stamp+" 北京时间")}{summary}
-<div class="controls"><input id="status-q" type="search" placeholder="搜索来源名称、用途或状态" aria-label="搜索来源"><select id="status-kind" aria-label="来源类型"><option value="">全部来源 {nall}</option><option value="public">公共资源 {len(public)}</option><option value="history">历史／社区 {len(legacy)}</option></select><select id="status-category" aria-label="资源分类"><option value="">全部分类</option>{copt}</select><select id="status-filter" aria-label="连通性"><option value="">全部状态</option>{options(ICON_DATA.values())}</select><select id="status-sort" aria-label="排序"><option value="">默认顺序</option><option value="name">按名称</option><option value="state">按状态</option></select><span id="status-shown" class="shown" role="status">{nall} 项监测记录</span></div>
-<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">来源</th><th scope="col">连通性</th><th scope="col">检测方式</th><th scope="col">实测状态</th><th scope="col">用途</th></tr></thead><tbody id="status-rows">{''.join(rows)}</tbody></table></div><p class="empty" id="status-empty" hidden>无符合条件的监测记录。</p>
-<div class="legend">{state_html("🟢","页面／查询有响应")}{state_html("🟡","受限或证据不一致")}{state_html("🔴","本次探测失败")}</div><p class="note">来源名称打开原有观测页面或数据接口；历史记录并非合法开放馆藏或服务可用性的确认。自动探测仅代表运行网络；人工反馈仅代表报告时间及网络。公告页并不代表原服务恢复。</p></section>'''
+    return f'''<section class="page" id="status">{page_title("02 / SERVICE STATUS","来源状态监测","所有来源使用同一张状态表，包含原有历史与社区记录。逐个验证正常入口能否打开；功能检索与下载并不等同于网页可达。",stamp+" 北京时间")}{summary}
+<div class="controls"><input id="status-q" type="search" placeholder="搜索来源名称、用途或状态" aria-label="搜索来源"><select id="status-kind" aria-label="来源类型"><option value="">全部来源 {nall}</option><option value="public">公共资源 {len(public)}</option><option value="history">历史／社区 {len(legacy)}</option></select><select id="status-category" aria-label="资源分类"><option value="">全部分类</option>{copt}</select><select id="status-filter" aria-label="访问状态"><option value="">全部状态</option>{options(ICON_DATA.values())}</select><select id="status-sort" aria-label="排序"><option value="">默认顺序</option><option value="name">按名称</option><option value="state">按状态</option></select><span id="status-shown" class="shown" role="status">{nall} 项监测记录</span></div>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">来源</th><th scope="col">访问状态</th><th scope="col">网页连通性</th><th scope="col">检测方式</th><th scope="col">实测状态</th><th scope="col">用途</th></tr></thead><tbody id="status-rows">{''.join(rows)}</tbody></table></div><p class="empty" id="status-empty" hidden>无符合条件的监测记录。</p>
+<div class="legend">{state_html("🟢","正常网页可达")}{state_html("🟡","受限或待确认")}{state_html("🔴","停服公告或多次失败")}{state_html("⚪","未检测")}</div><p class="note">来源名称打开原有观测页面或数据接口；历史记录并非合法开放馆藏或服务可用性的确认。自动探测及注明的浏览器复核仅代表各自网络（地区未核实）；人工反馈仅代表报告时间及网络。绿标仅确认正常入口可达，不保证检索、登录、下载、其他内容或地区。公告页不代表原服务恢复。</p></section>'''
 
 
 def catalog_page(offline=False):
@@ -303,7 +308,7 @@ def catalog_page(offline=False):
         cls, _ = ICON_DATA[r["icon"]]
         policy = external("官方访问说明 ↗", r["evidence"]) if r["evidence"] and safe_https(r["evidence"]) else '<span>按机构访问条件使用</span>'
         paid = " paid" if "付费" in r["fee"] or "订阅" in r["fee"] else ""
-        cards.append(f'<article class="source" data-kind="public" data-query="{query}" data-status="{cls}" data-category="{r["group"]}" data-fee="{esc(r["fee"],quote=True)}" data-format="{esc((r["format"]+" "+r["purpose"]).lower(),quote=True)}"><div class="source-head"><span>{esc(r["tag"])}</span>{state_html(r["icon"])}</div><h3>{external(r["name"],r["url"])}</h3><p>{esc(r["format"])}</p><span class="fee-tag{paid}">{esc(r["fee"])}</span><div class="card-bottom">{policy}{external("访问馆藏 →",r["url"])}</div></article>')
+        cards.append(f'<article class="source" data-kind="public" data-query="{query}" data-status="{cls}" data-category="{r["group"]}" data-fee="{esc(r["fee"],quote=True)}" data-format="{esc((r["format"]+" "+r["purpose"]).lower(),quote=True)}"><div class="source-head"><span>{esc(r["tag"])}</span>{state_html(r["icon"])}</div><h3>{external(r["name"],r["url"])}</h3><p>{esc(r["format"])}</p><small class="history-checked">{esc(r["method"])} · {esc(r["result"])}</small><span class="fee-tag{paid}">{esc(r["fee"])}</span><div class="card-bottom">{policy}{external("访问馆藏 →",r["url"])}</div></article>')
     cards.append(f'<div class="catalog-observation-heading" id="historical-observations"><div class="eyebrow">HISTORICAL / COMMUNITY OBSERVATION</div><h2>历史／社区观察 <small>{len(legacy)} 项</small></h2><p>以下为原有监测对象，与已核实的公共馆藏分开标识；页面响应不代表全文可用或取得授权。</p></div>')
     for r in legacy:
         group = HISTORY_GROUP_MAP.get(r["group"], "history-monitoring")
@@ -339,12 +344,12 @@ def community_page(offline=False):
 
 
 def save_page():
-    return f'''<section class="page" id="save">{page_title("05 / PROTECTION SPOTLIGHT","Save Anna · 保护专题","记录独立社区档案保存项目的聚合统计及页面状态。")}<div class="save-hero">{spotlight(False,full=True)}<div class="save-info"><div class="eyebrow">独立社区项目</div><h3>Save Anna · 档案保存看板</h3><p>{state_html(connectivity(save["state"]))} {esc(STATE_LABELS.get(save["state"],save["state"]))} · {esc(date_cst(save["checked_at"]))} 北京时间</p><p>项目发布的聚合种群统计供保护进展观察，不能被解释为文件数、可下载量或原服务恢复的公告；当更新未能核实时，仍显示上一快照真实时间。</p><p>{external("了解 Save Anna 项目 ↗","https://saveanna.org/")}</p></div></div></section>'''
+    return f'''<section class="page" id="save">{page_title("05 / PROTECTION SPOTLIGHT","Save Anna · 保护专题","记录独立社区档案保存项目的聚合统计及页面状态。")}<div class="save-hero">{spotlight(False,full=True)}<div class="save-info"><div class="eyebrow">独立社区项目</div><h3>Save Anna · 档案保存看板</h3><p>{state_html(service_icon(save))} {esc(STATE_LABELS.get(save["state"],save["state"]))} · {esc(date_cst(save["checked_at"]))} 北京时间</p><p>项目发布的聚合种群统计供保护进展观察，不能被解释为文件数、可下载量或原服务恢复的公告；当更新未能核实时，仍显示上一快照真实时间。</p><p>{external("了解 Save Anna 项目 ↗","https://saveanna.org/")}</p></div></div></section>'''
 
 
 def about_page(offline=False):
     offline_link = '本文件已包含完整离线阅读内容。' if offline else '<a href="offline.html" download>下载独立离线阅读版 ↓</a>'
-    return f'''<section class="page" id="about">{page_title("06 / ABOUT","关于 after-anna","人永远有检索知识的需求。知识不应依赖任何一个平台的存续。")}<div class="about-grid"><article id="method"><div class="eyebrow">01 / METHOD</div><h3>监测口径</h3><p>公开资源来自机构官方馆藏与有明确合法使用路径的服务。页面响应、样例检索与数据接口分别记录；超时、受限、未确认与手动证据不混同。</p><p>各地网络可能不同；开放检索不意味着全部全文均可免费下载。</p></article><article id="example"><div class="eyebrow">02 / EVIDENCE</div><h3>如何核对馆藏：以《海国图志》为例</h3><p>魏源 · 中国近代史文献。先核对著者、刊刻时间、卷数、序跋与实际数字化范围。</p><p>LOC/WDL 相关记录包含卷一影像及百卷目录，不能据此断言整个百卷藏本均有完整电子影像。</p>{external("美国国会图书馆公开馆藏记录 ↗","https://www.loc.gov/item/2021666430/")}</article><article><div class="eyebrow">03 / OFFLINE</div><h3>独立阅读与可用性</h3><p>所有页面采用本地内嵌样式、静态快照和筛选逻辑，不依赖 GitHub 登录、海外 CDN 或第三方脚本。外部来源仍有各自网络和访问条件。</p>{offline_link}</article><article><div class="eyebrow">04 / PROJECT</div><h3>项目与贡献</h3><p>本项目不代表任何图书馆、平台或社区的官方立场，不托管第三方内容。欢迎反馈来源状态、官方馆藏及证据。</p>{external("GitHub 项目 ↗","https://github.com/zeyuShawn/after-anna")} · {external("反馈问题 ↗","https://github.com/zeyuShawn/after-anna/issues")}</article></div></section>'''
+    return f'''<section class="page" id="about">{page_title("06 / ABOUT","关于 after-anna","人永远有检索知识的需求。知识不应依赖任何一个平台的存续。")}<div class="about-grid"><article id="method"><div class="eyebrow">01 / METHOD</div><h3>监测口径</h3><p>公开资源来自机构官方馆藏与有明确合法使用路径的服务。正常入口可达即标绿；HTML 无法确认时可用当次浏览器可见页面复核；只有标题、空白、登录验证或访问受限不标绿；停服公告或多次探测失败标红；功能样例单独列示，不作为绿标的必要条件。</p><p>各地网络可能不同；开放检索不意味着全部全文均可免费下载。</p></article><article id="example"><div class="eyebrow">02 / EVIDENCE</div><h3>如何核对馆藏：以《海国图志》为例</h3><p>魏源 · 中国近代史文献。先核对著者、刊刻时间、卷数、序跋与实际数字化范围。</p><p>LOC/WDL 相关记录包含卷一影像及百卷目录，不能据此断言整个百卷藏本均有完整电子影像。</p>{external("美国国会图书馆公开馆藏记录 ↗","https://www.loc.gov/item/2021666430/")}</article><article><div class="eyebrow">03 / OFFLINE</div><h3>独立阅读与可用性</h3><p>所有页面采用本地内嵌样式、静态快照和筛选逻辑，不依赖 GitHub 登录、海外 CDN 或第三方脚本。外部来源仍有各自网络和访问条件。</p>{offline_link}</article><article><div class="eyebrow">04 / PROJECT</div><h3>项目与贡献</h3><p>本项目不代表任何图书馆、平台或社区的官方立场，不托管第三方内容。欢迎反馈来源状态、官方馆藏及证据。</p>{external("GitHub 项目 ↗","https://github.com/zeyuShawn/after-anna")} · {external("反馈问题 ↗","https://github.com/zeyuShawn/after-anna/issues")}</article></div></section>'''
 
 
 def render(page, body, offline=False):

@@ -43,6 +43,54 @@ def connectivity(state):
     return "🟢" if state in RESPONDED else "🔴" if state in FAILED else "🟡"
 
 
+SERVICE_LABELS = {
+    "🟢": ("正常网页可达", "Page opens normally"),
+    "🟡": ("受限／待确认", "Restricted / unconfirmed"),
+    "🔴": ("网页异常", "Page unavailable"),
+    "⚪": ("未检测", "Not checked"),
+}
+
+
+def browser_evidence(row):
+    """A fresh visible-page retest can resolve an inconclusive HTML-only check."""
+    checked = row.get("browser_checked_at", "")
+    base = row.get("page_checked_at", row.get("checked_at", ""))
+    return row.get("browser_state") if checked and base and checked >= base and checked[:10] == base[:10] else None
+
+
+def service_icon(row):
+    """Access-status badge: normal entrance page, not universal feature availability."""
+    state = row.get("page_state", row.get("state") if row.get("method", "page") == "page" else None)
+    if state == "notice":
+        return "🔴"
+    if state in FAILED and max(row.get("attempts", 1), row.get("page_attempts", 1)) >= 2:
+        return "🔴"
+    if state == "page" or (state == "unexpected" and browser_evidence(row) == "page"):
+        return "🟢"
+    if not state or state == "skipped":
+        return "⚪"
+    return "🟡"
+
+
+def service_label(icon, en=False):
+    return SERVICE_LABELS[icon][int(en)]
+
+
+def reachability(row, en=False):
+    state = row.get("page_state", row.get("state") if row.get("method", "page") == "page" else None)
+    browser = browser_evidence(row)
+    if state == "unexpected" and browser in {"page", "protected"}:
+        label = ("Browser page opens" if browser == "page" else "Browser verification required") if en else ("浏览器正常打开" if browser == "page" else "浏览器要求验证")
+        return label + " · " + row["browser_checked_at"].replace("T", " ").replace("+00:00", " UTC")
+    if state in {"page", "notice", "matched", "empty", "data", "sample"}:
+        return "Page responds" if en else "网页有响应"
+    if state in FAILED:
+        return "Page check failed" if en else "网页探测失败"
+    if state in {"protected", "limited", "redirected"}:
+        return "Restricted / redirect" if en else "受限／跳转"
+    return "Not confirmed" if en else "未确认"
+
+
 def observation_id(name):
     return "observation-" + sha256(name.encode("utf-8")).hexdigest()[:12]
 
@@ -54,15 +102,15 @@ def legacy_rows(historical, *, en=False):
     for item in historical.get("legacy", []):
         name, state = item["source"], item["state"]
         actual = connectivity(state)
-        overall = actual
+        overall = service_icon(item)
         method = "Automatic page response" if en else "自动页面响应"
-        result = f"{actual} {labels.get(state, state)} · {item['checked_at']}"
+        result = f"{labels.get(state, state)} · {item['checked_at']}" + (f" · {item['attempts']} " + ("attempts" if en else "次探测") if item.get("attempts", 1) > 1 else "")
         if state == "notice":
             result += " (service recovery not verified)" if en else "（未验证服务恢复）"
         if name == "Z-Library" and manual.get("date") and manual.get("en" if en else "zh"):
             method += " + manual report" if en else " + 人工反馈"
             result += "；" + manual["en" if en else "zh"] + " · " + manual["date"]
-            if actual != "🟢":
+            if state not in {"notice", "page"}:
                 overall = "🟡"
         aid = observation_id(name)
         is_community = name in COMMUNITIES
@@ -70,7 +118,7 @@ def legacy_rows(historical, *, en=False):
         group, tag, purpose_zh, purpose_en = LEGACY_META.get(name, ("monitoring", "档案服务观察", "服务页面与状态记录；具体功能、馆藏及授权未核实。", "Service page and status record; functionality, collections and rights unverified."))
         purpose = purpose_en if en else purpose_zh
         rows.append({"name": name, "url": url, "external": name in LEGACY_ENDPOINTS, "anchor": aid,
-                     "icon": overall, "actual_icon": actual, "method": method,
+                     "icon": overall, "actual_icon": actual, "reachability": reachability(item, en), "method": method,
                      "result": result, "purpose": purpose, "state": state, "group": group, "tag": tag,
                      "observed": labels.get(state, state) + ((" (service recovery not verified)" if en else "（未验证服务恢复）") if state == "notice" else ""),
                      "manual_report": manual.get("en" if en else "zh") if name == "Z-Library" and manual.get("date") else None,
@@ -81,9 +129,8 @@ def legacy_rows(historical, *, en=False):
 
 
 def legacy_markdown_rows(historical, *, en=False):
-    names = {"🟢": "Responded", "🟡": "Inconclusive", "🔴": "Failed"} if en else {
-        "🟢": "有响应", "🟡": "未确认", "🔴": "检测失败"}
+    names = {icon: service_label(icon, en) for icon in SERVICE_LABELS}
     return [
-        f"| [{r['name']}]({r['url']}) | {r['icon']} {names[r['icon']]} | {r['method']} | {r['result']} | {r['purpose']} |"
+        f"| [{r['name']}]({r['url']}) | {r['icon']} {names[r['icon']]} | {r['reachability']} | {r['method']} | {r['result']} | {r['purpose']} |"
         for r in legacy_rows(historical, en=en)
     ]
