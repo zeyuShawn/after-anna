@@ -12,8 +12,9 @@ from urllib.parse import parse_qs, urlsplit
 from bs4 import BeautifulSoup
 
 from adapters import UpstreamError, fetch, run_query, timestamp
+from public_samples import check_public_sample, SAMPLES
 from catalog import group_hits, isbn13
-from status_model import legacy_markdown_rows
+from status_model import legacy_markdown_rows, service_icon, service_label, reachability, FAILED
 from sites import ENGLISH_SITE_NAMES, ENGLISH_SITE_ROLES, ENGLISH_STATE_LABELS, SITES, STATE_LABELS
 
 ROOT = Path(__file__).resolve().parent
@@ -34,6 +35,8 @@ def check_entrance(source, host, url=None):
         if any(term in heading for term in ("captcha", "verify", "just a moment", "access denied", "log in", "sign in")):
             state = "protected"
         sample = page.get_text(" ", strip=True)[:1000].casefold()
+        if any(term in heading for term in ("domain for sale", "service unavailable", "site suspended", "maintenance mode")):
+            state = "failed"
         if any(term in sample for term in ("the end of anna", "domain seized", "we are locked out of our servers")):
             state = "notice"
     except UpstreamError as error:
@@ -41,16 +44,31 @@ def check_entrance(source, host, url=None):
     return {"source": source, "endpoint": host, "state": state, "checked_at": timestamp(), "count": 0}
 
 
+def check_entrance_repeated(source, host, url):
+    result = check_entrance(source, host, url)
+    result["attempts"] = 1
+    if result["state"] in FAILED:
+        retry = check_entrance(source, host, url)
+        retry["attempts"] = 2 if retry["state"] in FAILED else 1
+        result = retry
+    return result
+
+
 def check_site(site):
     host = urlsplit(site.url).hostname
-    if site.adapter:
+    entrance = check_entrance_repeated(site.name, host, site.url)
+    if site.name in SAMPLES:
+        method = SAMPLES[site.name][0]
+        result = check_public_sample(site.name)
+    elif site.adapter:
         method = "search"
         result, _ = run_query(site, site.sample)
     else:
         method = "page"
-        result = check_entrance(site.name, host, site.url)
-    return {**result, "source": site.name, "url": site.url, "role": site.role,
-            "method": method}
+        result = entrance
+    row = {**result, "source": site.name, "url": site.url, "role": site.role,
+           "method": method, "page_state": entrance["state"], "page_attempts": entrance["attempts"]}
+    return row
 
 
 def check_sources():
@@ -102,13 +120,13 @@ def render_status_table(original, observations, *, language="zh", summary=False,
     checked_at = max(result["checked_at"] for result in observations).replace("T", " ").replace("+00:00", " UTC")
     english = language == "en"
     methods = (
-        {"search": "Sample search", "page": "Page response", "data": "Data API"}
-        if english else {"search": "样例检索", "page": "页面响应", "data": "数据接口"}
+        {"search": "Sample search", "page": "Page response", "data": "Data API", "sample": "Public sample content"}
+        if english else {"search": "样例检索", "page": "页面响应", "data": "数据接口", "sample": "公开样例内容"}
     )
     labels = ENGLISH_STATE_LABELS if english else STATE_LABELS
     time_note = (
-        f"Last checked {checked_at} from the network running the probe."
-        if english else f"最近一次实测 {checked_at}。状态来自运行探测的网络。"
+        f"Last checked {checked_at} from the network running the probe (region unverified)."
+        if english else f"最近一次实测 {checked_at}。状态来自运行探测的网络（地区未核实）。"
     )
     if summary:
         search_checks = [item for item in observations if item["method"] == "search"]
@@ -116,6 +134,7 @@ def render_status_table(original, observations, *, language="zh", summary=False,
         search_count = len(search_checks)
         page_count = sum(item["method"] == "page" for item in observations)
         data_count = sum(item["method"] == "data" for item in observations)
+        sample_count = sum(item["method"] == "sample" for item in observations)
         if english:
             search_note = (
                 f"{matched}/{search_count} sample searches returned records"
@@ -123,21 +142,21 @@ def render_status_table(original, observations, *, language="zh", summary=False,
             )
             page_label = "page check" if page_count == 1 else "page checks"
             data_label = "data API check" if data_count == 1 else "data API checks"
-            note = f"{len(observations)} checks: {search_note}; {page_count} {page_label}, {data_count} {data_label}."
+            note = f"{len(observations)} checks: {search_note}; {page_count} {page_label}, {data_count} {data_label}, {sample_count} public content checks."
         else:
             search_note = f"{matched}/{search_count} 项样例检索返回书目" if search_count else "未做样例检索"
-            note = f"共 {len(observations)} 项检测：{search_note}；另有 {page_count} 项页面检测、{data_count} 项数据接口检测。"
+            note = f"共 {len(observations)} 项检测：{search_note}；另有 {page_count} 项页面检测、{data_count} 项数据接口检测、{sample_count} 项公开内容检测。"
         return f"{before}\n\n{time_note}\n\n{note}\n\n{after}"
     headings = (
-        "| Source | Connectivity | Check | Observed status | Purpose |"
-        if english else "| 来源 | 连通性 | 检测方式 | 实测状态 | 用途 |"
+        "| Source | Service status | Web connectivity | Check | Observed status | Purpose |"
+        if english else "| 来源 | 服务状态 | 网页连通性 | 检测方式 | 实测状态 | 用途 |"
     )
     legend = (
-        "🟢 Endpoint responded · 🔴 Endpoint check failed · 🟡 Inconclusive. A notice page is a response, not proof the service works."
-        if english else "🟢 端点有响应 · 🔴 端点检测失败 · 🟡 未能确认。公告页有响应，不代表原服务可用。"
+        "🟢 Function verified · 🟡 Partial or unverified · 🔴 Service issue (notice or repeated failure) · ⚪ Not checked. A successful sample does not certify every item or region."
+        if english else "🟢 功能已验证 · 🟡 部分可用／未验证 · 🔴 服务异常（停服公告或多次失败） · ⚪ 未检测。仅有网页响应不判绿；样例成功不代表全部资料或地区可用。"
     )
     lines = [
-        time_note, "", legend, "", headings, "| --- | --- | --- | --- | --- |",
+        time_note, "", legend, "", headings, "| --- | --- | --- | --- | --- | --- |",
     ]
     for item in observations:
         method = methods[item["method"]]
@@ -147,20 +166,22 @@ def render_status_table(original, observations, *, language="zh", summary=False,
             method += f" ({endpoint.replace('LibriVox 馆藏', 'LibriVox collection')})" if english else f"（{endpoint}）"
         state_key = item["state"]
         state = labels[state_key]
-        if state_key in {"matched", "empty", "page", "notice", "data"}:
-            connectivity = "🟢 Responded" if english else "🟢 有响应"
-        elif state_key in {"failed", "timeout", "tls", "not_found"}:
-            connectivity = "🔴 Failed" if english else "🔴 检测失败"
-        else:
-            connectivity = "🟡 Inconclusive" if english else "🟡 未确认"
+        icon = service_icon(item)
+        status = f"{icon} {service_label(icon, english)}"
+        connectivity = reachability(item, english)
+        if item.get("sample_label"):
+            method += " — " + item["sample_label"] + " (" + item["endpoint"] + ")"
+        if item.get("page_attempts", 1) > 1:
+            connectivity += " (2 attempts)" if english else "（2 次探测）"
         count = item["count"]
         if item["state"] == "matched":
             state += f" ({count} {'record' if count == 1 else 'records'})" if english else f"（{count} 条）"
         elif item["state"] == "data":
             state += f" ({count} {'point' if count == 1 else 'points'})" if english else f"（{count} 个观测点）"
+        state += " · " + item["checked_at"].replace("T", " ").replace("+00:00", " UTC")
         name = ENGLISH_SITE_NAMES.get(item["source"], item["source"]) if english else item["source"]
         role = ENGLISH_SITE_ROLES.get(item["role"], item["role"]) if english else item["role"]
-        lines.append(f"| [{name}]({item['url']}) | {connectivity} | {method} | {state} | {role} |")
+        lines.append(f"| [{name}]({item['url']}) | {status} | {connectivity} | {method} | {state} | {role} |")
     if historical:
         count = len(historical.get("legacy", []))
         lines.extend(legacy_markdown_rows(historical, en=english))
@@ -233,7 +254,7 @@ class Handler(BaseHTTPRequestHandler):
             else:
                 self.send_json(HTTPStatus.OK, search(query))
         elif url.path == "/api/sources":
-            self.send_json(HTTPStatus.OK, {"observations": check_sources()})
+            self.send_json(HTTPStatus.OK, {"observations": [{**r, "service_status": service_label(service_icon(r)), "service_icon": service_icon(r), "web_connectivity": reachability(r)} for r in check_sources()]})
         else:
             self.send_json(HTTPStatus.NOT_FOUND, {"error": "页面不存在。"})
 

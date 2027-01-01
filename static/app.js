@@ -1,5 +1,6 @@
 const $ = (id) => document.getElementById(id);
 const stateText = {
+  sample: "公开样例内容验证成功",
   matched: "返回书目",
   page: "页面可达",
   notice: "返回公告页",
@@ -108,10 +109,10 @@ function renderObservations(observations, list = $("observations")) {
       else if (typeof item.exact_count === "number") description = `目标 ISBN ${item.exact_count} 条 · 共返回 ${item.count} 条`;
       else description = `${item.count} 条候选记录`;
     }
-    const badge = element("span", description, "state");
-    badge.dataset.state = item.state;
+    const badge = element("span", item.service_status ? `${item.service_icon} ${item.service_status} · ${description}` : description, "state");
+    badge.dataset.state = item.service_status ? item.service_icon : item.state;
     row.append(item.url ? externalLink(item.url, item.source) : element("strong", item.source), badge);
-    const detail = [item.endpoint, item.checked_at && displayTime(item.checked_at), item.role].filter(Boolean).join(" · ");
+    const detail = [item.web_connectivity, item.sample_label, item.endpoint, item.checked_at && displayTime(item.checked_at), item.role].filter(Boolean).join(" · ");
     row.append(element("span", detail, "observation-note"));
     return row;
   }));

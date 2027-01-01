@@ -144,7 +144,7 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(actual.count("[Example](https://example.org/)"), 1)
         self.assertIn("2026-12-19 12:00:00 UTC", actual)
         self.assertIn("Last checked 2026-12-19 12:00:00 UTC", translated)
-        self.assertIn("| Page response | Page reachable | Community discussion |", translated)
+        self.assertIn("| Page response | Page reachable · 2026-12-19 12:00:00 UTC | Community discussion |", translated)
 
     def test_status_summary_uses_same_snapshot_as_detail_table(self):
         original = "Intro\n<!-- SOURCE_STATUS:START -->\nold\n<!-- SOURCE_STATUS:END -->\nTail\n"
@@ -154,8 +154,8 @@ class SourceTests(unittest.TestCase):
             {"checked_at": "2026-12-20T01:02:00+00:00", "method": "page", "state": "page"},
         ]
         for language, expected in (
-            ("zh", "共 3 项检测：1/2 项样例检索返回书目；另有 1 项页面检测、0 项数据接口检测。"),
-            ("en", "3 checks: 1/2 sample searches returned records; 1 page check, 0 data API checks."),
+            ("zh", "共 3 项检测：1/2 项样例检索返回书目；另有 1 项页面检测、0 项数据接口检测、0 项公开内容检测。"),
+            ("en", "3 checks: 1/2 sample searches returned records; 1 page check, 0 data API checks, 0 public content checks."),
         ):
             with self.subTest(language=language):
                 result = probe.render_status_table(original, records, language=language, summary=True)

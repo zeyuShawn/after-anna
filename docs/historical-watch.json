@@ -2,106 +2,125 @@
   "legacy": [
     {
       "source": "LibGen — .bz",
-      "state": "timeout",
-      "checked_at": "2026-12-31T23:11:05+00:00"
+      "state": "page",
+      "checked_at": "2027-01-01T11:25:53+00:00",
+      "attempts": 1
     },
     {
       "source": "LibGen — .vg",
-      "state": "timeout",
-      "checked_at": "2026-12-31T23:11:06+00:00"
+      "state": "page",
+      "checked_at": "2027-01-01T11:25:52+00:00",
+      "attempts": 1
     },
     {
       "source": "Z-Library",
       "state": "failed",
-      "checked_at": "2026-12-31T23:11:01+00:00"
+      "checked_at": "2027-01-01T11:26:10+00:00",
+      "attempts": 2
     },
     {
       "source": "WeLib",
       "state": "page",
-      "checked_at": "2026-12-31T23:11:01+00:00"
+      "checked_at": "2027-01-01T11:25:51+00:00",
+      "attempts": 1
     },
     {
       "source": "My Anonamouse",
       "state": "protected",
-      "checked_at": "2026-12-31T23:10:58+00:00"
+      "checked_at": "2027-01-01T11:25:51+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive",
       "state": "notice",
-      "checked_at": "2026-12-31T23:10:58+00:00"
+      "checked_at": "2027-01-01T11:25:52+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive — .pk",
       "state": "notice",
-      "checked_at": "2026-12-31T23:10:59+00:00"
+      "checked_at": "2027-01-01T11:25:52+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive — .gd",
       "state": "notice",
-      "checked_at": "2026-12-31T23:10:59+00:00"
+      "checked_at": "2027-01-01T11:25:51+00:00",
+      "attempts": 1
     },
     {
       "source": "Anna’s Archive Mirror Index",
       "state": "protected",
-      "checked_at": "2026-12-31T23:11:01+00:00"
+      "checked_at": "2027-01-01T11:25:52+00:00",
+      "attempts": 1
     },
     {
       "source": "Open SLUM",
-      "state": "timeout",
-      "checked_at": "2026-12-31T23:11:05+00:00"
+      "state": "page",
+      "checked_at": "2027-01-01T11:25:53+00:00",
+      "attempts": 1
     },
     {
       "source": "Open SLUM 2.0",
       "state": "unexpected",
-      "checked_at": "2026-12-31T23:11:03+00:00"
+      "checked_at": "2027-01-01T11:25:54+00:00",
+      "attempts": 1
     },
     {
       "source": "Libmirror",
       "state": "page",
-      "checked_at": "2026-12-31T23:11:04+00:00"
+      "checked_at": "2027-01-01T11:25:54+00:00",
+      "attempts": 1
     },
     {
       "source": "bence 做种观测",
       "state": "redirected",
-      "checked_at": "2026-12-31T23:11:03+00:00"
+      "checked_at": "2027-01-01T11:25:54+00:00",
+      "attempts": 1
     },
     {
       "source": "bence 历史数据",
       "state": "unexpected",
-      "checked_at": "2026-12-31T23:11:03+00:00"
+      "checked_at": "2027-01-01T11:25:54+00:00",
+      "attempts": 1
     },
     {
       "source": "ATor",
       "state": "page",
-      "checked_at": "2026-12-31T23:11:04+00:00"
+      "checked_at": "2027-01-01T11:25:54+00:00",
+      "attempts": 1
     },
     {
       "source": "r/trackers",
       "state": "page",
-      "checked_at": "2026-12-31T23:11:05+00:00"
+      "checked_at": "2027-01-01T11:25:55+00:00",
+      "attempts": 1
     },
     {
       "source": "r/Piracy",
       "state": "page",
-      "checked_at": "2026-12-31T23:11:05+00:00"
+      "checked_at": "2027-01-01T11:25:55+00:00",
+      "attempts": 1
     },
     {
       "source": "r/Annas_Archive",
       "state": "page",
-      "checked_at": "2026-12-31T23:11:05+00:00"
+      "checked_at": "2027-01-01T11:25:55+00:00",
+      "attempts": 1
     }
   ],
   "save_anna": {
     "source": "Save Anna",
     "state": "page",
-    "checked_at": "2026-12-31T23:11:08+00:00",
+    "checked_at": "2027-01-01T11:26:12+00:00",
+    "attempts": 1,
     "snapshot": {
       "total": 25386,
-      "dead": 5766,
-      "critical": 2303,
-      "endangered": 6084,
-      "healthy": 11233,
-      "scrape_time": "2026-12-31T23:03:07Z"
+      "dead": 1279,
+      "critical": 6715,
+      "endangered": 5697,
+      "healthy": 11695,
+      "scrape_time": "2027-01-01T11:23:08Z"
     }
   },
   "manual": {

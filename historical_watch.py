@@ -7,7 +7,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit
 from adapters import timestamp, download, UpstreamError
-from probe import check_entrance, split_marked_block, render_status_table
+from probe import check_entrance_repeated, split_marked_block, render_status_table
 from sites import STATE_LABELS, ENGLISH_STATE_LABELS
 from legacy_sources import LEGACY
 
@@ -16,9 +16,9 @@ MANUAL = {"date": "2026-12-26 01:05 (UTC+8); 2026-12-23 18:28 (UTC+8)", "zh": "ð
 
 def observe_legacy(pair):
     name, url = pair
-    row = check_entrance(name, urlsplit(url).hostname, url)
+    row = check_entrance_repeated(name, urlsplit(url).hostname, url)
     # Store only check metadata; no retrieved content, search result or file is published.
-    return {k: row[k] for k in ("source", "state", "checked_at")}
+    return {k: row[k] for k in ("source", "state", "checked_at", "attempts")}
 
 def save_anna():
     check = observe_legacy(("Save Anna", "https://saveanna.org/"))

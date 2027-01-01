@@ -142,3 +142,5 @@ footer {
   .top, main, footer { padding-inline: 15px; }
   .search-input button { padding-inline: 9px; }
 }
+
+.state[data-state="🟢"]{color:var(--green)} .state[data-state="🔴"]{color:var(--rust)}

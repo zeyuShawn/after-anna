@@ -45,6 +45,7 @@ SITES = (
 
 STATE_LABELS = {
     "matched": "样例查询成功",
+    "sample": "公开样例内容验证成功",
     "empty": "搜索响应正常，样例未命中",
     "page": "页面可达",
     "protected": "访问受限或要求验证",
@@ -63,6 +64,7 @@ STATE_LABELS = {
 
 ENGLISH_STATE_LABELS = {
     "matched": "Sample search succeeded",
+    "sample": "Public sample content verified",
     "empty": "Search responded with no sample match",
     "page": "Page reachable",
     "protected": "Access restricted or verification required",
