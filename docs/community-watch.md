@@ -8,6 +8,20 @@
 
 <!-- COMMUNITY_WATCH:START -->
 
+### 2027-01-02 · 日更观察（北京时间）
+
+**公共领域日（1月1日）**：[杜克大学公共领域研究中心](https://cspd.law.duke.edu/publicdomainday/2027) 说明，美国原则上有1931年出版的作品及1926年录音进入公共领域；澳大利亚国家图书馆同日发布 [馆藏专题](https://www.library.gov.au/news-media/public-domain-day-2027)，介绍部分1956年去世作者的著作、匿名作品与1976年政府出版物。各司法辖区版权期限不同，作品的版本、衍生材料及单件权利仍须核对；版权届满不代表所有数字副本已上线。
+
+**新增馆藏目录（既有馆藏，非今日发布）**：[r/Genealogy 2022年12月讨论](https://www.reddit.com/r/Genealogy/comments/zetzpi) 提供瑞典旧报刊线索。瑞典国家图书馆 [Svenska tidningar](https://tidningar.kb.se/) 可免费访问开放部分；[馆方使用条款](https://tidningar.kb.se/om-tjansten/anvandningsvillkor-och-upphovsratt) 说明100至150年历史馆藏通常对外开放，单页下载或打印供个人使用；超过150年的开放馆藏可通过 [馆方 API](https://data.kb.se/) 下载。较新的版权材料通常限馆内访问，再利用须核对逐件权利。本期仅检查入口，未下载馆藏文件。
+
+**指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 的公开热门和新帖索引，并补查12月31日发布的保存进展讨论及1月1日评论。评论有人指出不同看板显示的聚合状态并不一致，不能据此认定原站恢复或真实文件损失。本期未核实另外两社区有新的合法开放馆藏进展。索引滞后约一至两周，补查仅为有限公开样本；不转载未授权入口、下载或规避方法。
+
+<!-- COMMUNITY_WATCH:END -->
+
+**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
+
+## 历史观察
+
 ### 2027-01-01 · 日更观察（北京时间）
 
 **新增馆藏目录（既有馆藏，非今日发布）**：从 [r/Genealogy 家谱讨论（2022年7月）](https://www.reddit.com/r/Genealogy/comments/vzpxws) 的评论及 [r/chile 历史报刊讨论（2025年2月）](https://www.reddit.com/r/chile/comments/1ifatda) 发现两处拉丁美洲官方馆藏。巴西国家图书馆 [Hemeroteca 馆藏及 OCR、打印说明](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/conheca-a-hemeroteca-digital-brasileira/) 欢迎免费查阅，单页图像保存及再利用须按 [数字资源版权指引](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/) 核对单件授权及标注来源；馆方 [10月23日公告（12月14日更新）](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/aos-usuarios-da-hemeroteca-digital-brasileira-3/) 表示入口恢复但在线馆藏仍逐步补齐。智利国家图书馆 [Memoria Chilena 馆方说明](https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile) 确认免费 PDF/OCR 下载，公版及授权作品按 [网站权利说明](https://www.memoriachilena.gob.cl/602/w3-article-123834.html) 逐件判断再利用。两处本期仅检查公开网页，未下载馆藏文件。
@@ -15,12 +29,6 @@
 **档案保存（12月30日发布，本期新发现）**：美国国会图书馆 [馆藏保护博客](https://blogs.loc.gov/preservation/2026/12/for-your-eyes-only-exposed-wastepaper-texts-in-book-bindings/) 展示修护19世纪旧书时发现装帧夹衬中的旧广告、地图等印刷碎片。馆方称相关已过版权期的书将进行数字化并通过目录向全球公开；目前是保护与拟数字化计划，并非已全部上线的新馆藏。过去24小时未核实更重大官方开放公告。
 
 **指定 Reddit 社区：** 查看 r/Annas_Archive、r/Piracy、r/trackers 热门及新帖公开索引，并补查12月28日讨论的30日评论；原站恢复仍无独立证据。其余两社区未核实新的合法开放馆藏进展。公开索引约一周或更久的滞后，补查并非实时全量覆盖；不转载未经核实的入口、下载或规避方法。仓库本期未见开放 Issues。
-
-<!-- COMMUNITY_WATCH:END -->
-
-**也会关注：** [本仓库 Issues](https://github.com/zeyuShawn/after-anna/issues)中的来源反馈，以及图书馆和开放馆藏的官方公告。只公开与项目相关的变动，不收录私人邀请、未核实的镜像或下载链接。
-
-## 历史观察
 
 ### 2026-12-31 · 日更观察（北京时间）
 

@@ -416,5 +416,16 @@
     "format": "智利历史文化、书籍、期刊与手稿；PDF（含 OCR）；授权作品再利用核对具体权利",
     "format_en": "Chilean history and culture, books, periodicals and manuscripts; PDFs with OCR; check item rights for reuse of licensed materials",
     "evidence": "https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Svenska tidningar – National Library of Sweden",
+    "url": "https://tidningar.kb.se/",
+    "fee": "免费开放部分／部分馆内访问",
+    "fee_en": "Free open portion / some on-site access",
+    "format": "瑞典历史报刊；单页下载或打印 PDF 供个人使用；超过150年的报刊可通过馆方开放 API 下载，再利用核对具体权利",
+    "format_en": "Swedish historic newspapers; single-page download or print to PDF for personal use; newspapers over 150 years old via open API; verify rights for reuse",
+    "evidence": "https://tidningar.kb.se/om-tjansten/anvandningsvillkor-och-upphovsratt"
   }
 ]

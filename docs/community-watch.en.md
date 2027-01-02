@@ -8,6 +8,20 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2027-01-02 (Beijing time)
+
+**Public Domain Day (January 1):** the [Duke Center for the Study of the Public Domain](https://cspd.law.duke.edu/publicdomainday/2027) explains that works published in 1931 and sound recordings from 1926 generally enter the US public domain. The National Library of Australia published an [institutional collection feature](https://www.library.gov.au/news-media/public-domain-day-2027) highlighting eligible works by authors who died in 1956, anonymous works and government publications from 1976. Copyright terms vary by jurisdiction; check editions, derivative material and item-level rights. Copyright expiration does not mean every digital copy is online.
+
+**Newly catalogued resource (existing collection, not a new launch):** a [December 2022 r/Genealogy discussion](https://www.reddit.com/r/Genealogy/comments/zetzpi) provided a Swedish newspaper lead. The National Library of Sweden's [Svenska tidningar](https://tidningar.kb.se/) provides a free open portion. Its [terms of use](https://tidningar.kb.se/om-tjansten/anvandningsvillkor-och-upphovsratt) explain that newspapers aged 100–150 years are generally publicly accessible with single-page download or printing for personal use; newspapers older than 150 years are available via its [open API](https://data.kb.se/). Newer protected material is generally limited to on-site access; check item rights for reuse. Entrance only checked; no collection files downloaded.
+
+**Designated Reddit communities:** checked public hot and new indexes for r/Annas_Archive, r/Piracy and r/trackers, supplemented by a December 31 preservation discussion and January 1 comments. Commenters questioned discrepancies in aggregate status across dashboards; this does not independently establish original-service restoration or file loss. No new verified lawful open-collection developments were found in the other two communities. Public indexes lagged around one to two weeks; supplemental checks are limited public samples. Unverified entrances, downloads and circumvention guidance are omitted.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2027-01-01 (Beijing time)
 
 **Newly catalogued resources (existing collections, not new launches):** comments on a [July 2022 r/Genealogy discussion](https://www.reddit.com/r/Genealogy/comments/vzpxws) and a [February 2025 r/chile newspaper discussion](https://www.reddit.com/r/chile/comments/1ifatda) provided two Latin American leads. Brazil's National Library [Hemeroteca overview and OCR/printing guidance](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/conheca-a-hemeroteca-digital-brasileira/) documents free access; page image saving and reuse are subject to the [digital resource rights guidance](https://bndigital.bn.gov.br/orientacoes-de-uso-de-arquivos-digitais/), item rights and attribution. An [October 23 announcement, updated December 14](https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/aos-usuarios-da-hemeroteca-digital-brasileira-3/) confirms the portal's restoration and gradual replenishment of online holdings. Chile's National Library [Memoria Chilena overview](https://www.bibliotecanacional.gob.cl/noticias/memoria-chilena-haciendo-accesible-el-conocimiento-y-la-historia-de-chile) documents free PDF/OCR downloads; public-domain and authorized works require [item-specific rights checks](https://www.memoriachilena.gob.cl/602/w3-article-123834.html) for reuse. Only public pages were checked; no collection files were downloaded.
@@ -15,12 +29,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 **Preservation (December 30 publication, newly identified today):** the Library of Congress [Preservation blog](https://blogs.loc.gov/preservation/2026/12/for-your-eyes-only-exposed-wastepaper-texts-in-book-bindings/) shows historic advertisements, maps and other printed fragments exposed in the bindings of deteriorating nineteenth-century books. The library says these out-of-copyright books are to be digitized and made publicly available through its catalog. This is preservation work and a digitization plan, not a completed online release. No more substantial fresh official collection opening was verified in the last 24 hours.
 
 **Designated Reddit communities:** checked hot and new public indexes for r/Annas_Archive, r/Piracy and r/trackers, supplementing with December 30 comments on a December 28 discussion. No independent evidence of the original service's restoration or new verified lawful open-collection developments in the other two communities was established. Public indexes lagged about a week or more; supplemental checks do not imply complete real-time coverage. Unverified entrances, downloads and circumvention instructions are omitted. No open repository Issues were found.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### Daily watch · 2026-12-31 (Beijing time)
 

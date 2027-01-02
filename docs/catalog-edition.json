@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "urls": [
     "https://www.gutenberg.org/",
     "https://librivox.org/",
@@ -65,10 +65,10 @@
     "https://www.coloradohistoricnewspapers.org/",
     "https://digi.kansalliskirjasto.fi/",
     "https://memoria.bn.gov.br/hdb/periodico.aspx",
-    "https://www.memoriachilena.gob.cl/"
+    "https://www.memoriachilena.gob.cl/",
+    "https://tidningar.kb.se/"
   ],
   "added_urls": [
-    "https://memoria.bn.gov.br/hdb/periodico.aspx",
-    "https://www.memoriachilena.gob.cl/"
+    "https://tidningar.kb.se/"
   ]
 }
